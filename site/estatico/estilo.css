@@ -13,7 +13,7 @@
   --titulo: 'Space Grotesk', Inter, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 88px; }
 body { margin: 0; background: var(--fundo); color: var(--tinta); font: 16px/1.5 Inter, system-ui, -apple-system, sans-serif; }
 a { color: var(--acento); }
 a:hover { color: var(--acento-escuro); }
@@ -25,7 +25,7 @@ p { margin: 0; }
 .pular:focus { left: 16px; top: 16px; background: #fff; padding: 8px 12px; z-index: 10; }
 
 /* topo */
-.topo { background: var(--tinta); color: #fff; }
+.topo { background: var(--tinta); color: #fff; position: sticky; top: 0; z-index: 50; box-shadow: 0 1px 0 rgba(255,255,255,.06), 0 6px 16px rgba(21,33,43,.12); }
 .topo-in { max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
 .marca { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-family: var(--titulo); font-weight: 700; font-size: 19px; }
 .marca:hover { color: #fff; }
@@ -36,6 +36,10 @@ p { margin: 0; }
 .menu a:hover { color: #fff; background: #26343F; }
 .menu a[aria-current] { color: #fff; background: #26343F; font-weight: 600; }
 .menu .curto { display: none; }
+.botao-menu { display: none; align-items: center; gap: 8px; font: inherit; font-size: 15px; font-weight: 600; color: #fff; background: #26343F; border: 0; border-radius: 10px; padding: 0 14px; min-height: 42px; cursor: pointer; }
+.botao-menu .xis { display: none; }
+.topo.aberto .botao-menu .xis { display: inline; }
+.topo.aberto .botao-menu .tres { display: none; }
 @media (max-width: 640px) { .menu .longo { display: none; } .menu .curto { display: inline; } }
 
 main { max-width: 1200px; margin: 0 auto; padding: 32px 24px 56px; display: flex; flex-direction: column; gap: 32px; }
@@ -74,6 +78,23 @@ main { max-width: 1200px; margin: 0 auto; padding: 32px 24px 56px; display: flex
   .topo-in { padding: 12px 14px; }
   .menu { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
   .menu a { white-space: nowrap; padding: 9px 4px; text-align: center; font-size: 14px; background: #1F2C36; }
+.botao-menu { display: none; align-items: center; gap: 8px; font: inherit; font-size: 15px; font-weight: 600; color: #fff; background: #26343F; border: 0; border-radius: 10px; padding: 0 14px; min-height: 42px; cursor: pointer; }
+.botao-menu .xis { display: none; }
+.topo.aberto .botao-menu .xis { display: inline; }
+.topo.aberto .botao-menu .tres { display: none; }
+}
+
+/* menu recolhido em telas estreitas */
+@media (max-width: 900px) {
+  html { scroll-padding-top: 72px; }
+  .js .topo-in { padding-top: 10px; padding-bottom: 10px; column-gap: 10px; flex-wrap: wrap; }
+  .marca { white-space: nowrap; }
+  .js .botao-menu { display: inline-flex; }
+  .js .menu { display: none; width: 100%; }
+  .js .topo.aberto .menu { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; padding: 6px 0 4px; max-height: calc(100vh - 70px); overflow-y: auto; }
+  .js .topo.aberto .menu a { text-align: left; padding: 13px 14px; font-size: 16px; background: none; border-radius: 10px; white-space: normal; }
+  .js .topo.aberto .menu a[aria-current] { background: #26343F; }
+  .js .menu .longo { display: inline; } .js .menu .curto { display: none; }
 }
 
 /* abertura */
@@ -273,3 +294,6 @@ a.recurso:hover { border-color: var(--acento); color: var(--tinta); }
   .tab-recursos .c-sit { grid-column: 1 / -1; }
 }
 
+
+@media (max-width: 400px) { .marca { font-size: 17px; gap: 8px; } .marca svg { width: 30px; height: 30px; } .botao-menu { padding: 0 11px; } }
+@media (max-width: 340px) { .botao-menu span { display: none; } }

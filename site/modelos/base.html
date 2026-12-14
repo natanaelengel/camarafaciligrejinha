@@ -18,7 +18,8 @@
 <header class="topo">
 <div class="topo-in">
 <a class="marca" href="{{ raiz }}index.html"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0E6B6B"/><path d="M9 25V14l8-5 8 5v11M13 25v-6h8v6" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Câmara Fácil <span>Igrejinha</span></a>
-<nav class="menu" aria-label="Seções">
+<button class="botao-menu" type="button" aria-expanded="false" aria-controls="menu-principal"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path class="tres" d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="xis" d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Menu</span></button>
+<nav class="menu" id="menu-principal" aria-label="Seções">
 <a href="{{ raiz }}index.html"{% if menu == 'painel' %} aria-current="page"{% endif %}>Painel</a>
 <a href="{{ raiz }}index.html#vereadores"{% if menu == 'vereadores' %} aria-current="page"{% endif %}>Vereadores</a>
 <a href="{{ raiz }}ranking.html"{% if menu == 'ranking' %} aria-current="page"{% endif %}>Ranking</a>
@@ -43,5 +44,17 @@
 </nav>
 </div>
 </footer>
+<script>
+(function () {
+  var topo = document.querySelector('.topo'), botao = topo && topo.querySelector('.botao-menu');
+  if (!botao) return;
+  document.documentElement.classList.add('js');
+  function abrir(sim) { topo.classList.toggle('aberto', sim); botao.setAttribute('aria-expanded', sim ? 'true' : 'false'); botao.setAttribute('aria-label', sim ? 'Fechar menu' : 'Abrir menu'); }
+  botao.addEventListener('click', function () { abrir(!topo.classList.contains('aberto')); });
+  topo.querySelectorAll('.menu a').forEach(function (a) { a.addEventListener('click', function () { abrir(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && topo.classList.contains('aberto')) { abrir(false); botao.focus(); } });
+  document.addEventListener('click', function (e) { if (topo.classList.contains('aberto') && !topo.contains(e.target)) abrir(false); });
+})();
+</script>
 </body>
 </html>
