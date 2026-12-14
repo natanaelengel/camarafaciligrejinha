@@ -9,7 +9,7 @@
 {% for l in K.lideres %}<div class="cartao compacto"><span class="peq" style="font-weight: 600">{{ l.item }}</span><span style="font-family: var(--titulo); font-size: 22px; font-weight: 700; line-height: 1.2">{{ l.quem }}</span><span style="font-size: 14px; color: var(--acento); font-weight: 600">{{ l.valor }}</span>{% if l.nota %}<span class="peq">{{ l.nota }}</span>{% endif %}</div>
 {% endfor %}
 </section>
-<section class="cartao" style="padding: 12px">
+<section class="cartao so-largo" style="padding: 12px">
 <div class="rolagem"><table class="tabela-ranking">
 <thead><tr><th>Vereador</th><th class="d">Presença</th><th class="d">Proposições</th><th class="d">Projetos de lei*</th><th class="d">Leis aprovadas*</th><th class="d">Nomes de rua</th><th class="d">Perguntas oficiais</th><th class="d">Pedidos de conserto</th><th class="d">Homenagens</th><th class="d">Recursos anunciados**</th></tr></thead>
 <tbody>
@@ -21,6 +21,33 @@
 </tbody>
 </table></div>
 </section>
+<section class="cartao ranking-movel" id="ranking-lista">
+<div><h2>Compare os vereadores</h2><p class="sub">Escolha o que comparar.</p></div>
+<div class="escolha" role="tablist" aria-label="O que comparar">
+{% for m in K.metricas %}<button type="button" role="tab" id="aba-{{ m.k }}" aria-controls="painel-{{ m.k }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ m.rotulo }}</button>
+{% endfor %}</div>
+{% for m in K.metricas %}<div class="painel-metrica" id="painel-{{ m.k }}" role="tabpanel" aria-labelledby="aba-{{ m.k }}">
+<h3>{{ m.rotulo }}</h3>
+<p class="peq">{{ m.explica }}</p>
+<ol class="lista-rank">
+{% for it in m.itens %}<li><span class="lugar{{ ' primeiro' if it.pos == 1 and it.c.x else '' }}">{{ it.pos }}º</span><a class="quem" href="vereadores/{{ it.r.slug }}.html"><img src="fotos/{{ fotos[it.r.slug] }}" alt="" width="40" height="40"><span><strong>{{ it.r.nome }}</strong><small>{{ it.r.partido }}</small></span></a><span class="val{{ ' maior' if it.c.topo else '' }}">{{ it.c.txt }}</span><div class="mini"><div style="width: {{ it.c.largura }}; background: {{ cores[m.k] }}"></div></div></li>
+{% endfor %}</ol>
+</div>
+{% endfor %}
+</section>
+<script>
+(function () {
+  var raiz = document.getElementById('ranking-lista'); if (!raiz) return;
+  raiz.classList.add('com-abas');
+  var abas = raiz.querySelectorAll('[role=tab]'), paineis = raiz.querySelectorAll('[role=tabpanel]');
+  function mostrar(i) {
+    abas.forEach(function (a, j) { a.setAttribute('aria-selected', j === i ? 'true' : 'false'); a.tabIndex = j === i ? 0 : -1; });
+    paineis.forEach(function (p, j) { p.hidden = j !== i; });
+  }
+  abas.forEach(function (a, i) { a.addEventListener('click', function () { mostrar(i); }); });
+  mostrar(0);
+})();
+</script>
 <section class="grade g2">
 <div class="cartao compacto peq" style="font-size: 14px"><strong style="color: var(--tinta)">Como ler</strong>
 <span>* Projetos de lei e leis aprovadas não contam os que só dão nome a ruas e locais; esses estão na coluna "Nomes de rua". Leis aprovadas incluem as aprovadas com texto reescrito (substitutivo) e não contam as vetadas pelo prefeito.</span>

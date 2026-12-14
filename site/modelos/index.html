@@ -93,9 +93,9 @@
 {% if G.comp %}
 <div class="cartao">
 <div class="secao-cab"><h3>{{ G.comp.ano_b }} comparado com {{ G.comp.ano_a }}, nos mesmos meses ({{ G.comp.periodo }})</h3><span><strong>{{ G.comp.total_a }}</strong> <span class="peq">→</span> <strong>{{ G.comp.total_b }}</strong> <span class="peq">({{ G.comp.variacao }})</span></span></div>
-<div class="rolagem"><table>
+<div class="rolagem"><table class="empilha comp-gastos">
 <thead><tr><th>Tipo de despesa</th><th class="d">{{ G.comp.rotulo }} {{ G.comp.ano_a }}</th><th class="d">{{ G.comp.rotulo }} {{ G.comp.ano_b }}</th><th class="d">Diferença</th><th>Observação</th></tr></thead>
-<tbody>{% for l in G.comp.linhas %}<tr{% if l.destaque %} class="destaque"{% endif %}><td><strong>{{ l.nome }}</strong></td><td class="d">{{ l.a }}</td><td class="d">{{ l.b }}</td><td class="d"><strong>{{ l.dif }}</strong></td><td class="peq">{{ l.nota }}</td></tr>{% endfor %}</tbody>
+<tbody>{% for l in G.comp.linhas %}<tr{% if l.destaque %} class="destaque"{% endif %}><td><strong>{{ l.nome }}</strong></td><td class="d" data-rotulo="{{ G.comp.rotulo }} {{ G.comp.ano_a }}">{{ l.a }}</td><td class="d" data-rotulo="{{ G.comp.rotulo }} {{ G.comp.ano_b }}">{{ l.b }}</td><td class="d" data-rotulo="Diferença"><strong>{{ l.dif }}</strong></td><td class="peq{{ " vazio" if not l.nota else "" }}">{{ l.nota }}</td></tr>{% endfor %}</tbody>
 </table></div>
 </div>
 {% endif %}

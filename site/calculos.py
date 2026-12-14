@@ -480,7 +480,7 @@ def bloco_ranking(C) -> dict:
             x = f(v)
             txt = (pct(v["presentes"], v["na_lista"]) if k == "pres" else
                    (reais_curto(x).replace(" milhão", " mi").replace(" milhões", " mi") if x else "—") if k == "rec" else br(x))
-            r["cel"][k] = dict(txt=txt, largura=largura(x, mx[k]), topo=(x == mx[k] and x > 0 and k != "rua"))
+            r["cel"][k] = dict(txt=txt, x=x, largura=largura(x, mx[k]), topo=(x == mx[k] and x > 0 and k != "rua"))
         linhas.append(r)
 
     def lider(k, unidade, fmt=br, n_seg=2):
@@ -511,7 +511,31 @@ def bloco_ranking(C) -> dict:
     if C["resp"]["perguntas"]["total"]:
         top = max(vs, key=cols["perg"])
         lideres[3]["nota"] = f"São {top['perguntas']['total']} das {C['resp']['perguntas']['total']} perguntas da Câmara no período."
-    return dict(linhas=linhas, lideres=lideres, licenciados=[v for v in C["vereadores"] if not v["ativo"]])
+    metricas = []
+    for k, rotulo, explica in METRICAS_RANKING:
+        orden = sorted(linhas, key=lambda r: -r["cel"][k]["x"])
+        itens, pos_ant, x_ant = [], 0, None
+        for i, r in enumerate(orden, 1):
+            x = r["cel"][k]["x"]
+            pos = pos_ant if x == x_ant else i
+            pos_ant, x_ant = pos, x
+            itens.append(dict(pos=pos, r=r, c=r["cel"][k]))
+        metricas.append(dict(k=k, rotulo=rotulo, explica=explica, itens=itens))
+    return dict(linhas=linhas, lideres=lideres, metricas=metricas,
+                licenciados=[v for v in C["vereadores"] if not v["ativo"]])
+
+
+METRICAS_RANKING = [
+    ("pres", "Presença", "Sessões em que esteve, entre as que tiveram lista de presença publicada."),
+    ("total", "Proposições", "Tudo o que apresentou: projetos, pedidos, perguntas, homenagens e requerimentos."),
+    ("leis", "Projetos de lei*", "Projetos de lei apresentados, sem contar os que só dão nome a ruas e locais."),
+    ("aprov", "Leis aprovadas*", "Projetos de lei aprovados, sem os nomes de rua e sem os vetados pelo prefeito."),
+    ("perg", "Perguntas oficiais", "Pedidos de informação oficiais à Prefeitura."),
+    ("cons", "Pedidos de conserto", "Indicações e pedidos de providência: obras e serviços pedidos à Prefeitura."),
+    ("hom", "Homenagens", "Votos de congratulação, de pesar e moções."),
+    ("rua", "Nomes de rua", "Projetos que dão nome a ruas, praças e prédios públicos."),
+    ("rec", "Recursos anunciados**", "Valores que o próprio vereador divulgou. Não é dado oficial."),
+]
 
 
 ST_LEI = {"ap": ("✓ Aprovado", "pos"), "sub": ("✓ Aprovado com texto reescrito", "pos"),

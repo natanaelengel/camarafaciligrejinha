@@ -122,7 +122,7 @@ def gerar(saida: Path = SAIDA) -> dict:
             ("perg", "#2C7A9E"), ("cons", "#D08A2E"), ("hom", "#9AA5AE"), ("rec", "#C9A54A")]
     escrever("ranking.html", "ranking.html", titulo="Ranking dos vereadores", menu="ranking",
              descricao="Presença, projetos, leis aprovadas, perguntas e pedidos de cada vereador de Igrejinha, lado a lado.",
-             K=RK, cols=cols, fotos={v["slug"]: v["cfg"]["foto"] for v in C["vereadores"]})
+             K=RK, cols=cols, cores=dict(cols), fotos={v["slug"]: v["cfg"]["foto"] for v in C["vereadores"]})
     escrever("recursos.html", "recursos.html", titulo="Recursos anunciados pelos vereadores", menu="painel",
              descricao="Verbas de deputados e senadores anunciadas pelos vereadores de Igrejinha. Não são dados oficiais.", R=R)
     escrever("termos.html", "termos.html", titulo="Entenda os termos", menu="termos",
