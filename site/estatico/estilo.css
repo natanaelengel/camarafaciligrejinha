@@ -247,12 +247,23 @@ a.recurso:hover { border-color: var(--acento); color: var(--tinta); }
 .campo small { font-size: 13px; color: var(--suave); }
 .botao[disabled] { opacity: .6; cursor: wait; }
 
-/* ranking: tabela em tela larga, lista por assunto em tela estreita */
-.ranking-movel { display: none; }
-@media (max-width: 1140px) {
-  .so-largo { display: none; }
-  .ranking-movel { display: flex; order: -1; }
-  main > .abertura { order: -2; }
+/* ranking: lista por assunto em todas as telas; tabela completa opcional em tela larga */
+.ranking-movel { display: flex; order: -1; }
+main > .abertura { order: -2; }
+.tabela-completa { padding: 0; }
+.tabela-completa summary { cursor: pointer; font-weight: 600; color: var(--acento); padding: 18px 24px; list-style-position: inside; }
+.tabela-completa[open] summary { border-bottom: 1px solid var(--trilho); }
+.tabela-completa .rolagem { padding: 4px 12px 12px; }
+@media (max-width: 1140px) { .tabela-completa { display: none; } }
+@media (min-width: 900px) {
+  .ranking-movel.com-abas { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 20px 32px; align-items: start; padding: 28px; }
+  .ranking-movel.com-abas .rk-cab { grid-column: 1 / -1; }
+  .ranking-movel.com-abas .escolha { grid-column: 1; grid-row: 2; flex-direction: column; flex-wrap: nowrap; gap: 6px; position: sticky; top: 96px; }
+  .ranking-movel.com-abas .escolha button { text-align: left; border-radius: 10px; padding: 10px 14px; min-height: 44px; }
+  .ranking-movel.com-abas .painel-metrica { grid-column: 2; grid-row: 2; max-width: none; }
+  .lista-rank li { grid-template-columns: 36px minmax(0, 1fr) auto; }
+  .lista-rank .quem strong { font-size: 16px; }
+  .lista-rank .val { font-size: 19px; }
 }
 .escolha { display: flex; flex-wrap: wrap; gap: 8px; }
 .escolha button { font: inherit; font-size: 14px; font-weight: 600; color: var(--meio); background: var(--fundo); border: 1px solid var(--linha); border-radius: 999px; padding: 8px 14px; min-height: 40px; cursor: pointer; }
@@ -260,7 +271,7 @@ a.recurso:hover { border-color: var(--acento); color: var(--tinta); }
 .ranking-movel:not(.com-abas) .escolha { display: none; }
 .ranking-movel:not(.com-abas) .painel-metrica + .painel-metrica { border-top: 1px solid var(--linha); padding-top: 16px; }
 .ranking-movel.com-abas .painel-metrica h3 { display: none; }
-.painel-metrica { display: flex; flex-direction: column; gap: 10px; max-width: 760px; }
+.painel-metrica { display: flex; flex-direction: column; gap: 10px; }
 .painel-metrica[hidden] { display: none; }
 .lista-rank { list-style: none; margin: 0; padding: 0; }
 .lista-rank li { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 10px; row-gap: 8px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--trilho); }

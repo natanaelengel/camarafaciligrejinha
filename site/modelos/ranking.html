@@ -3,26 +3,15 @@
 <section class="abertura">
 <div class="sobretitulo">Legislatura 2025–2028 · dados até {{ atualizado }}</div>
 <h1>Ranking dos vereadores</h1>
-<p class="lead">Cada coluna mede uma coisa diferente, por isso não existe nota geral. Em cada coluna, o número em destaque é o maior da Câmara.</p>
+<p class="lead">Cada item mede uma coisa diferente, por isso não existe nota geral. Escolha o que comparar e veja a posição de cada vereador.</p>
 </section>
 <section class="grade g3">
 {% for l in K.lideres %}<div class="cartao compacto"><span class="peq" style="font-weight: 600">{{ l.item }}</span><span style="font-family: var(--titulo); font-size: 22px; font-weight: 700; line-height: 1.2">{{ l.quem }}</span><span style="font-size: 14px; color: var(--acento); font-weight: 600">{{ l.valor }}</span>{% if l.nota %}<span class="peq">{{ l.nota }}</span>{% endif %}</div>
 {% endfor %}
 </section>
-<section class="cartao so-largo" style="padding: 12px">
-<div class="rolagem"><table class="tabela-ranking">
-<thead><tr><th>Vereador</th><th class="d">Presença</th><th class="d">Proposições</th><th class="d">Projetos de lei*</th><th class="d">Leis aprovadas*</th><th class="d">Nomes de rua</th><th class="d">Perguntas oficiais</th><th class="d">Pedidos de conserto</th><th class="d">Homenagens</th><th class="d">Recursos anunciados**</th></tr></thead>
-<tbody>
-{% for r in K.linhas %}<tr>
-<td><a class="quem" href="vereadores/{{ r.slug }}.html"><img src="fotos/{{ fotos[r.slug] }}" alt="" width="40" height="40"><span><strong>{{ r.nome }}</strong><small>{{ r.partido }}</small></span></a></td>
-{% for k, cor in cols %}{% set c = r.cel[k] %}<td class="d"><span class="{{ 'maior' if c.topo else '' }}">{{ c.txt }}</span><div class="mini"><div style="width: {{ c.largura }}; background: {{ cor }}"></div></div></td>{% endfor %}
-</tr>
-{% endfor %}
-</tbody>
-</table></div>
-</section>
+
 <section class="cartao ranking-movel" id="ranking-lista">
-<div><h2>Compare os vereadores</h2><p class="sub">Escolha o que comparar.</p></div>
+<div class="rk-cab"><h2>Compare os vereadores</h2><p class="sub">Escolha o que comparar.</p></div>
 <div class="escolha" role="tablist" aria-label="O que comparar">
 {% for m in K.metricas %}<button type="button" role="tab" id="aba-{{ m.k }}" aria-controls="painel-{{ m.k }}" aria-selected="{{ 'true' if loop.first else 'false' }}">{{ m.rotulo }}</button>
 {% endfor %}</div>
@@ -35,6 +24,19 @@
 </div>
 {% endfor %}
 </section>
+<details class="cartao tabela-completa">
+<summary>Ver tudo numa tabela</summary>
+<div class="rolagem"><table class="tabela-ranking">
+<thead><tr><th>Vereador</th><th class="d">Presença</th><th class="d">Proposições</th><th class="d">Projetos de lei*</th><th class="d">Leis aprovadas*</th><th class="d">Nomes de rua</th><th class="d">Perguntas oficiais</th><th class="d">Pedidos de conserto</th><th class="d">Homenagens</th><th class="d">Recursos anunciados**</th></tr></thead>
+<tbody>
+{% for r in K.linhas %}<tr>
+<td><a class="quem" href="vereadores/{{ r.slug }}.html"><img src="fotos/{{ fotos[r.slug] }}" alt="" width="40" height="40"><span><strong>{{ r.nome }}</strong><small>{{ r.partido }}</small></span></a></td>
+{% for k, cor in cols %}{% set c = r.cel[k] %}<td class="d"><span class="{{ 'maior' if c.topo else '' }}">{{ c.txt }}</span><div class="mini"><div style="width: {{ c.largura }}; background: {{ cor }}"></div></div></td>{% endfor %}
+</tr>
+{% endfor %}
+</tbody>
+</table></div>
+</details>
 <script>
 (function () {
   var raiz = document.getElementById('ranking-lista'); if (!raiz) return;
