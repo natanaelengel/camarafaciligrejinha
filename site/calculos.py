@@ -296,15 +296,52 @@ def calcular() -> dict:
             lista_leis=v["lista_leis"], pedidos=v["pedidos"], presentes=presentes, na_lista=len(na_lista),
             faltas=faltas, quadrados=[x == "presente" for _, x in na_lista], recursos=recs,
             recursos_total=sum(float(r["valor_anunciado"]) for r in recs),
-            ativo=cfg.get("situacao") == "ativo"))
+            ativo=cfg.get("situacao") == "ativo", **_mandato(cfg, n, sessoes, pres)))
 
+    if sessoes:  # a lista de presença da sessão mais recente diz quem está no mandato
+        for v in vereadores:
+            v["ativo"] = v["em_exercicio"]
     ativos = [v for v in vereadores if v["ativo"]]
+    # ranking e presença: todos que exerceram o mandato no período (com o período indicado)
+    no_periodo = [v for v in vereadores if v["na_lista"]] or ativos
 
     return dict(D=D, hoje=hoje, total=total, por_ano=por_ano, anos=anos, leis=leis, substitutivos=substitutivos,
                 rua_camara=rua_camara, resp=resp, mediana=mediana, grupos=grupos, sessoes=sessoes, horas=horas,
                 presenca_media=pct(presentes_total, na_lista_total), faltas_total=na_lista_total - presentes_total,
-                ultima_sessao=ultima_sessao, vereadores=vereadores, ativos=ativos, recursos_ok=recursos_ok,
+                ultima_sessao=ultima_sessao, vereadores=vereadores, ativos=ativos, no_periodo=no_periodo, recursos_ok=recursos_ok,
                 nome_cfg=nome_cfg)
+
+
+def _mandato(cfg, nome, sessoes, pres) -> dict:
+    """Situação de cada vereador a partir das listas de presença (sessões em ordem de data)."""
+    datas = [s["data"] for s in sessoes if s["id"] in pres.get(nome, {})]
+    if not sessoes:
+        return dict(em_exercicio=cfg.get("situacao") == "ativo", periodo_parcial=False, status="", desde=None, ate=None)
+    em = sessoes[-1]["id"] in pres.get(nome, {})
+    desde = None
+    if em:
+        for s in reversed(sessoes):
+            if s["id"] in pres.get(nome, {}):
+                desde = s["data"]
+            else:
+                break
+    ate = datas[-1] if datas else None
+    parcial = bool(datas) and (datas[0] != sessoes[0]["data"] or not em)
+    fem = cfg.get("genero") == "F"
+    if em and desde and desde != sessoes[0]["data"]:
+        status = (f"voltou da licença em {data_br(desde)}" if cfg.get("licenca") else f"no mandato desde {data_br(desde)}")
+    elif em:
+        status = ""
+    elif cfg.get("suplente") and ate:
+        status = f"suplente, no mandato até {data_br(ate)}"
+    elif cfg.get("licenca"):
+        status = f"licenciad{'a' if fem else 'o'} ({cfg['licenca']})"
+    elif ate:
+        status = f"fora do mandato; última sessão em {data_br(ate)}"
+    else:
+        status = cfg.get("nota") or f"licenciad{'a' if fem else 'o'}"
+    return dict(em_exercicio=em, periodo_parcial=parcial, status=status, desde=desde, ate=ate,
+                primeira=datas[0] if datas else None)
 
 
 # ------------------------------------------------------------------ blocos de página
@@ -323,7 +360,7 @@ def bloco_painel(C) -> dict:
     atrasados = rc["atrasados"] + rp["atrasados"]
     ate = C["D"]["execucao"].get("fim", "")[:10] or C["hoje"].isoformat()
     por_ano = " e ".join(f"{br(C['por_ano'][a])} em {a}" for a in C["anos"])
-    pres = sorted(C["ativos"], key=lambda v: (-(v["presentes"] / v["na_lista"] if v["na_lista"] else 0), v["nome"]))
+    pres = sorted(C["no_periodo"], key=lambda v: (-(v["presentes"] / v["na_lista"] if v["na_lista"] else 0), -v["na_lista"], v["nome"]))
     n_sess = len(C["sessoes"])
     media_min = round(60 * C["horas"] / n_sess) if n_sess else 0
     rejeitados = lc["rejeitados"] + lp["rejeitados"]
@@ -371,7 +408,7 @@ def bloco_painel(C) -> dict:
                        pct=pct(v["presentes"], v["na_lista"]), largura=f"{100 * v['presentes'] / v['na_lista']:.1f}%" if v["na_lista"] else "0%",
                        faltas=("sem faltas" if v["presentes"] == v["na_lista"]
                                else f"{v['na_lista'] - v['presentes']} {plural(v['na_lista'] - v['presentes'], 'falta', 'faltas')}"),
-                       sem_faltas=v["presentes"] == v["na_lista"]) for v in pres],
+                       sem_faltas=v["presentes"] == v["na_lista"], status=v["status"]) for v in pres],
     )
 
 
@@ -390,7 +427,7 @@ def bloco_gastos(C) -> dict | None:
     grupos = sorted(g["por_grupo"].items(), key=lambda x: -x[1])
     pessoas = sum(v for k, v in g["por_grupo"].items() if k.startswith(("Salários", "Subsídios")))
     subsidio = sum(v for k, v in g["por_rubrica"].items() if "subsidio" in k.lower() or "subsídio" in k.lower())
-    cadeiras = len([v for v in C["D"]["cfg"] if v.get("situacao") == "ativo"])
+    cadeiras = len(C["ativos"]) or 9
     n_meses = len(g["meses_com_dados"])
     gmax = grupos[0][1] if grupos else 1
     from coletor.gastos import comparar_mesmos_meses
@@ -460,7 +497,7 @@ def bloco_recursos(C) -> dict:
 
 
 def bloco_ranking(C) -> dict:
-    vs = sorted(C["ativos"], key=lambda v: -v["total"])
+    vs = sorted(C["no_periodo"], key=lambda v: -v["total"])
     cols = {
         "pres": lambda v: v["presentes"] / v["na_lista"] if v["na_lista"] else 0,
         "total": lambda v: v["total"],
@@ -475,7 +512,7 @@ def bloco_ranking(C) -> dict:
     mx = {k: max((f(v) for v in vs), default=0) for k, f in cols.items()}
     linhas = []
     for v in vs:
-        r = dict(nome=v["nome"], slug=v["slug"], partido=v["partido"], cel={})
+        r = dict(nome=v["nome"], slug=v["slug"], partido=v["partido"], status=v["status"], cel={})
         for k, f in cols.items():
             x = f(v)
             txt = (pct(v["presentes"], v["na_lista"]) if k == "pres" else
@@ -495,12 +532,14 @@ def bloco_ranking(C) -> dict:
                     valor=f"{fmt(topv)} {unidade}", nota=("Seguida por " if False else "Depois: ") + lista_pt(seg) + "." if seg else "")
 
     lideres = []
-    pres_ord = sorted(vs, key=lambda v: -cols["pres"](v))
+    n_sess = len(C["sessoes"])
+    pres_ord = sorted([v for v in vs if v["na_lista"] * 2 >= n_sess] or vs, key=lambda v: -cols["pres"](v))
     top_p = cols["pres"](pres_ord[0]) if pres_ord else 0
     cheios = [v for v in pres_ord if cols["pres"](v) == top_p]
     lideres.append(dict(item="Presença", quem=lista_pt([v["cfg"]["curto"] for v in cheios]) if len(cheios) > 1 else cheios[0]["nome"],
                         valor=f"{pct(cheios[0]['presentes'], cheios[0]['na_lista'])} das sessões",
-                        nota="Nenhuma falta no período." if top_p == 1 else ""))
+                        nota=("Nenhuma falta no período." if top_p == 1 else "") +
+                             (" Conta quem esteve em ao menos metade das sessões." if len(pres_ord) < len(vs) else "")))
     for k, item, un in (("leis", "Projetos de lei apresentados*", "projetos"), ("aprov", "Leis aprovadas*", "aprovadas"),
                         ("perg", "Perguntas oficiais à Prefeitura", "perguntas"), ("cons", "Pedidos de conserto e serviço", "pedidos")):
         l = lider(k, un)
@@ -522,7 +561,8 @@ def bloco_ranking(C) -> dict:
             itens.append(dict(pos=pos, r=r, c=r["cel"][k]))
         metricas.append(dict(k=k, rotulo=rotulo, explica=explica, itens=itens))
     return dict(linhas=linhas, lideres=lideres, metricas=metricas,
-                licenciados=[v for v in C["vereadores"] if not v["ativo"]])
+                licenciados=[v for v in C["vereadores"] if not v["na_lista"]],
+                parciais=[v for v in vs if v["periodo_parcial"]])
 
 
 METRICAS_RANKING = [
@@ -575,7 +615,14 @@ def bloco_vereador(C, v) -> dict:
                   else f"Não apresentou projetos de lei.")
     if rua:
         frase_leis += f" {rua} {plural(rua, 'dá', 'dão')} nome a ruas e locais públicos."
-    resumo = (f"Desde 2025, {cfg['curto']} apresentou <strong>{br(v['total'])} proposições</strong>. A maior parte são "
+    if v["periodo_parcial"] and v["em_exercicio"] and v["desde"]:
+        inicio = (f"Desde {data_br(v['desde'])}, quando voltou da licença," if cfg.get("licenca")
+                  else f"Desde {data_br(v['desde'])}, quando entrou no mandato,")
+    elif v["periodo_parcial"] and v.get("primeira") and v.get("ate"):
+        inicio = f"De {data_br(v['primeira'])} a {data_br(v['ate'])}, no mandato,"
+    else:
+        inicio = "Desde 2025,"
+    resumo = (f"{inicio} {cfg['curto']} apresentou <strong>{br(v['total'])} proposições</strong>. A maior parte são "
               f"<strong>{MINUSC[k1]}</strong> ({br(n1)}) e <strong>{MINUSC[k2]}</strong> ({br(n2)}). {frase_leis}")
 
     def cartao(c, tipo):

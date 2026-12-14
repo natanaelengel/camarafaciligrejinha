@@ -141,7 +141,7 @@ def gerar(saida: Path = SAIDA) -> dict:
              descricao="Projeto cidadão independente. Sem cookies, sem rastreadores.")
 
     periodo = (f"{anos_sess[0]}–{anos_sess[-1]}" if len(anos_sess) > 1 else (anos_sess[0] if anos_sess else ""))
-    for v in C["ativos"]:
+    for v in [v for v in C["vereadores"] if v["na_lista"] or v["total"]]:
         b = K.bloco_vereador(C, v)
         escrever("vereador.html", f"vereadores/{v['slug']}.html", titulo=v["nome"], menu="vereadores",
                  descricao=f"O que {v['nome']} ({v['partido']}) fez como {b['cargo']} em Igrejinha: projetos, pedidos, presença e recursos anunciados.",

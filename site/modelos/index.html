@@ -61,7 +61,7 @@
 <div><div style="font-family: var(--titulo); font-size: 28px; font-weight: 700; color: var(--neg)">{{ P.faltas_total }}</div><div class="peq">faltas somadas</div></div>
 </div>
 {% for p in P.presenca %}<div style="display: flex; flex-direction: column; gap: 4px">
-<div class="lin"><a href="vereadores/{{ p.slug }}.html" style="color: var(--tinta); text-decoration: none"><b>{{ p.nome }}</b> <span class="peq">{{ p.partido }}</span></a><span class="num"><b>{{ p.pct }}</b> <span class="{{ 't-pos' if p.sem_faltas else 't-neg' }}">{{ p.faltas }}</span></span></div>
+<div class="lin"><a href="vereadores/{{ p.slug }}.html" style="color: var(--tinta); text-decoration: none"><b>{{ p.nome }}</b> <span class="peq">{{ p.partido }}{% if p.status %} · {{ p.status }}{% endif %}</span></a><span class="num"><b>{{ p.pct }}</b> <span class="{{ 't-pos' if p.sem_faltas else 't-neg' }}">{{ p.faltas }}</span></span></div>
 <div class="trilho" style="height: 6px"><div class="b-pos" style="height: 6px; width: {{ p.largura }}"></div></div>
 </div>
 {% endfor %}
@@ -124,9 +124,8 @@
 <section class="secao" id="vereadores">
 <div class="secao-cab"><div><h2>Os vereadores</h2><p class="sub">Clique para ver tudo o que cada um fez.</p></div><a href="ranking.html">Ver o ranking completo</a></div>
 <div class="vereadores">
-{% for v in vereadores %}{% if v.ativo %}<a class="cartao-ver" href="vereadores/{{ v.slug }}.html"><img src="fotos/{{ v.cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600"><div><strong>{{ v.nome }}</strong><small>{{ v.partido }} · presença {{ v.pres }}</small></div></a>
-{% else %}<div class="cartao-ver"><img src="fotos/{{ v.cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600"><div><strong>{{ v.nome }}</strong><small>{{ v.partido }} · {{ v.cfg.nota or 'licenciado' }}</small></div></div>
-{% endif %}{% endfor %}
+{% for v in vereadores|sort(attribute='ativo', reverse=true) %}{% if v.na_lista or v.total %}<a class="cartao-ver{{ '' if v.ativo else ' fora' }}" href="vereadores/{{ v.slug }}.html">{% else %}<div class="cartao-ver fora">{% endif %}<img src="fotos/{{ v.cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600"><div><strong>{{ v.nome }}</strong><small>{{ v.partido }} · {{ v.status if v.status else 'presença ' ~ v.pres }}</small></div>{% if v.na_lista or v.total %}</a>{% else %}</div>{% endif %}
+{% endfor %}
 </div>
 </section>
 

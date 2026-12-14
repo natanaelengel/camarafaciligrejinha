@@ -308,3 +308,4 @@ main > .abertura { order: -2; }
 
 @media (max-width: 400px) { .marca { font-size: 17px; gap: 8px; } .marca svg { width: 30px; height: 30px; } .botao-menu { padding: 0 11px; } }
 @media (max-width: 340px) { .botao-menu span { display: none; } }
+.cartao-ver.fora img { filter: grayscale(.6); opacity: .85; }

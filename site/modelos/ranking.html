@@ -19,7 +19,7 @@
 <h3>{{ m.rotulo }}</h3>
 <p class="peq">{{ m.explica }}</p>
 <ol class="lista-rank">
-{% for it in m.itens %}<li><span class="lugar{{ ' primeiro' if it.pos == 1 and it.c.x else '' }}">{{ it.pos }}º</span><a class="quem" href="vereadores/{{ it.r.slug }}.html"><img src="fotos/{{ fotos[it.r.slug] }}" alt="" width="40" height="40"><span><strong>{{ it.r.nome }}</strong><small>{{ it.r.partido }}</small></span></a><span class="val{{ ' maior' if it.c.topo else '' }}">{{ it.c.txt }}</span><div class="mini"><div style="width: {{ it.c.largura }}; background: {{ cores[m.k] }}"></div></div></li>
+{% for it in m.itens %}<li><span class="lugar{{ ' primeiro' if it.pos == 1 and it.c.x else '' }}">{{ it.pos }}º</span><a class="quem" href="vereadores/{{ it.r.slug }}.html"><img src="fotos/{{ fotos[it.r.slug] }}" alt="" width="40" height="40"><span><strong>{{ it.r.nome }}</strong><small>{{ it.r.partido }}{% if it.r.status %} · {{ it.r.status }}{% endif %}</small></span></a><span class="val{{ ' maior' if it.c.topo else '' }}">{{ it.c.txt }}</span><div class="mini"><div style="width: {{ it.c.largura }}; background: {{ cores[m.k] }}"></div></div></li>
 {% endfor %}</ol>
 </div>
 {% endfor %}
@@ -30,7 +30,7 @@
 <thead><tr><th>Vereador</th><th class="d">Presença</th><th class="d">Proposições</th><th class="d">Projetos de lei*</th><th class="d">Leis aprovadas*</th><th class="d">Nomes de rua</th><th class="d">Perguntas oficiais</th><th class="d">Pedidos de conserto</th><th class="d">Homenagens</th><th class="d">Recursos anunciados**</th></tr></thead>
 <tbody>
 {% for r in K.linhas %}<tr>
-<td><a class="quem" href="vereadores/{{ r.slug }}.html"><img src="fotos/{{ fotos[r.slug] }}" alt="" width="40" height="40"><span><strong>{{ r.nome }}</strong><small>{{ r.partido }}</small></span></a></td>
+<td><a class="quem" href="vereadores/{{ r.slug }}.html"><img src="fotos/{{ fotos[r.slug] }}" alt="" width="40" height="40"><span><strong>{{ r.nome }}</strong><small>{{ r.partido }}{% if r.status %} · {{ r.status }}{% endif %}</small></span></a></td>
 {% for k, cor in cols %}{% set c = r.cel[k] %}<td class="d"><span class="{{ 'maior' if c.topo else '' }}">{{ c.txt }}</span><div class="mini"><div style="width: {{ c.largura }}; background: {{ cor }}"></div></div></td>{% endfor %}
 </tr>
 {% endfor %}
@@ -53,7 +53,8 @@
 <section class="grade g2">
 <div class="cartao compacto peq" style="font-size: 14px"><strong style="color: var(--tinta)">Como ler</strong>
 <span>* Projetos de lei e leis aprovadas não contam os que só dão nome a ruas e locais; esses estão na coluna "Nomes de rua". Leis aprovadas incluem as aprovadas com texto reescrito (substitutivo) e não contam as vetadas pelo prefeito.</span>
+{% if K.parciais %}<span>Nem todos estiveram no mandato o período inteiro: {% for v in K.parciais %}{{ v.cfg.curto }} ({{ v.status }}){{ ', ' if not loop.last else '' }}{% endfor %}. Os números contam só o tempo de cada um no mandato.</span>{% endif %}
 <span>Quando um documento tem mais de um autor, ele conta para cada um. Presença: sessões e reuniões com lista publicada; cada vereador é medido pelas sessões em que constou na lista.</span></div>
-<div class="aviso" style="flex-direction: column; gap: 6px"><strong>** Recursos anunciados não são dados oficiais</strong><span>São valores que os próprios vereadores divulgaram, em notícias do site da Câmara. O dinheiro vem de deputados e senadores. Um anúncio não garante que o valor foi pago.</span>{% for v in K.licenciados %}<span>{{ v.nome }} está {{ v.cfg.nota or 'licenciado' }} e fica fora do ranking.</span>{% endfor %}</div>
+<div class="aviso" style="flex-direction: column; gap: 6px"><strong>** Recursos anunciados não são dados oficiais</strong><span>São valores que os próprios vereadores divulgaram, em notícias do site da Câmara. O dinheiro vem de deputados e senadores. Um anúncio não garante que o valor foi pago.</span>{% for v in K.licenciados %}<span>{{ v.nome }}: {{ v.status }}. Não participou de sessões no período e fica fora do ranking.</span>{% endfor %}</div>
 </section>
 {% endblock %}

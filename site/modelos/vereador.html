@@ -6,13 +6,14 @@
 <img class="foto-perfil" src="{{ raiz }}fotos/{{ cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600">
 <div style="padding: 20px; display: flex; flex-direction: column; gap: 6px">
 <h1 style="font-size: 28px; line-height: 1.1">{{ v.nome }}</h1>
-<div style="color: var(--meio)">{{ v.partido }} · {{ cargo }}, mandato 2025–2028</div>
+<div style="color: var(--meio)">{{ v.partido }} · {{ cargo }}{{ ' suplente' if cfg.suplente else '' }}, mandato 2025–2028</div>
+{% if v.status %}<div class="selo forte" style="align-self: flex-start; font-size: 13px">{{ v.status[:1]|upper }}{{ v.status[1:] }}</div>{% endif %}
 <a href="https://igrejinha.rs.leg.br/vereadores" style="font-weight: 600; margin-top: 6px">Página oficial na Câmara</a>
 </div>
 </div>
 <div class="cartao compacto">
 <div class="lin" style="align-items: baseline; font-size: 15px"><b>Presença {{ periodo_sessoes }}</b><span style="font-family: var(--titulo); font-size: 28px; font-weight: 700; color: {{ 'var(--pos)' if pres_boa else 'var(--neg)' }}">{{ pres_pct }}</span></div>
-<p class="peq">Foi a {{ v.presentes }} das {{ v.na_lista }} sessões em que constou na lista. Cada quadrado é uma sessão, em ordem de data.</p>
+<p class="peq">{% if v.na_lista == 1 %}Constou na lista de 1 sessão{{ " e foi" if v.presentes else " e faltou" }}.{% else %}Foi a {{ v.presentes }} das {{ v.na_lista }} sessões em que constou na lista.{% endif %} Cada quadrado é uma sessão, em ordem de data.</p>
 <div class="quadrados" role="img" aria-label="Presença: {{ v.presentes }} de {{ v.na_lista }} sessões">{% for q in v.quadrados %}<i{% if not q %} class="f"{% endif %}></i>{% endfor %}</div>
 <div class="legenda" style="font-size: 12px"><span><i style="background: var(--acento)"></i>presente</span><span><i style="background: var(--falta)"></i>faltou</span></div>
 <p style="font-size: 13px; color: var(--meio)">{{ faltas_txt }}</p>

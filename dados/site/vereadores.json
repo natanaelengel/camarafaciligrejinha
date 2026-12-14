@@ -1,5 +1,5 @@
 {
- "_leia": "Vereadores mostrados no site. 'situacao': ativo ou licenciado. Licenciado aparece no painel, mas fica fora do ranking e não ganha perfil.",
+ "_leia": "Vereadores mostrados no site. Quem está no mandato é descoberto sozinho pela lista de presença da sessão mais recente: quem está na lista está em exercício. 'suplente': true marca quem assumiu como suplente. 'licenca': motivo de licença, mostrado quando a pessoa não está na lista. 'situacao' só vale se ainda não houver lista de presença.",
  "vereadores": [
   {
    "slug": "eliton",
@@ -71,7 +71,8 @@
    "curto": "Ana Maria",
    "genero": "F",
    "foto": "ana-maria.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "suplente": true
   },
   {
    "slug": "dirceu",
@@ -80,7 +81,7 @@
    "genero": "M",
    "foto": "dirceu.jpg",
    "situacao": "licenciado",
-   "nota": "licenciado (secretário municipal)"
+   "licenca": "secretário municipal"
   }
  ]
 }
