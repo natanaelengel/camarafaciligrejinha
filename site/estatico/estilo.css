@@ -207,3 +207,12 @@ a.recurso:hover { border-color: var(--acento); color: var(--tinta); }
 .botao { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 10px; background: var(--acento); color: #fff; text-decoration: none; font-weight: 600; font-size: 15px; }
 .botao:hover { background: var(--acento-escuro); color: #fff; }
 .botao.claro { background: #fff; color: var(--acento); border: 1px solid var(--linha); }
+
+/* formulário */
+.campo { display: flex; flex-direction: column; gap: 6px; }
+.campo label { font-weight: 600; font-size: 15px; }
+.campo input, .campo textarea, .campo select { font: inherit; font-size: 16px; color: var(--tinta); background: #fff; border: 1px solid #C9C5B8; border-radius: 10px; padding: 11px 12px; min-height: 44px; width: 100%; }
+.campo textarea { resize: vertical; }
+.campo input:focus, .campo textarea:focus, .campo select:focus { outline: 2px solid var(--acento); outline-offset: 1px; border-color: var(--acento); }
+.campo small { font-size: 13px; color: var(--suave); }
+.botao[disabled] { opacity: .6; cursor: wait; }

@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<h1>Pedir correção</h1>
+<p class="lead">Encontrou um número, nome ou texto errado? Conte aqui. Todo pedido é lido e, se estiver certo, o site é corrigido.</p>
+</section>
+{% if chave_form %}
+<form id="form-correcao" class="cartao" action="https://api.web3forms.com/submit" method="POST" style="max-width: 760px">
+<input type="hidden" name="access_key" value="{{ chave_form }}">
+<input type="hidden" name="subject" value="Câmara Fácil: pedido de correção">
+<input type="hidden" name="from_name" value="Site Câmara Fácil Igrejinha">
+<input type="hidden" name="redirect" value="{{ (site_url or '') }}/correcao-enviada.html">
+<input type="checkbox" name="botcheck" class="pular" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="campo"><label for="pagina">Em qual página está o erro? *</label><input id="pagina" name="Página" required placeholder="Ex.: perfil da vereadora Neidi, ranking, painel"></div>
+<div class="campo"><label for="erro">O que está errado? *</label><textarea id="erro" name="O que está errado" required rows="6" placeholder="No site aparece... mas o correto é..."></textarea></div>
+<div class="campo"><label for="fonte">Link do documento oficial (se tiver)</label><input id="fonte" name="Link oficial" type="text" inputmode="url" placeholder="https://igrejinha.rs.leg.br/..."><small>Página da Câmara, notícia ou documento que mostra a informação correta. Ajuda a corrigir mais rápido.</small></div>
+<div class="campo"><label for="quem">Você é</label><select id="quem" name="Quem envia"><option>Cidadão</option><option>Vereador ou assessoria</option><option>Servidor da Câmara ou da Prefeitura</option><option>Imprensa</option><option>Prefiro não dizer</option></select></div>
+<div class="campo"><label for="email">Seu e-mail (opcional)</label><input id="email" name="email" type="email" autocomplete="email" placeholder="Só se quiser receber resposta"><small>Usado apenas para responder a este pedido. Não é publicado nem guardado no site.</small></div>
+<div style="display: flex; align-items: center; gap: 14px; flex-wrap: wrap"><button class="botao" type="submit">Enviar pedido</button><span id="form-status" class="peq" role="status"></span></div>
+<p class="peq">O envio passa pelo serviço Web3Forms, que entrega a mensagem por e-mail ao responsável pelo projeto. <a href="{{ raiz }}sobre.html#privacidade">Privacidade</a></p>
+</form>
+<script>
+(function () {
+  var f = document.getElementById('form-correcao'), st = document.getElementById('form-status');
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var b = f.querySelector('button'); b.disabled = true; st.textContent = 'Enviando…';
+    fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j.success) { f.innerHTML = '<h2>Pedido enviado. Obrigado!</h2><p class="sub">Vamos conferir com a fonte oficial e corrigir o site se for o caso.</p><p><a href="{{ raiz }}index.html">Voltar ao painel</a></p>'; }
+        else { st.textContent = 'Não foi possível enviar agora. Tente de novo em alguns minutos.'; b.disabled = false; }
+      })
+      .catch(function () { st.textContent = 'Não foi possível enviar agora. Verifique a internet e tente de novo.'; b.disabled = false; });
+  });
+})();
+</script>
+<p class="peq">Prefere que o pedido e a correção fiquem registrados em público? Use o <a href="{{ correcao_github }}">formulário no GitHub</a> (precisa de conta gratuita).</p>
+{% else %}
+<div class="cartao" style="max-width: 760px"><p>Envie o pedido pelo <a href="{{ correcao_github }}">formulário no GitHub</a>. É preciso ter uma conta gratuita.</p></div>
+{% endif %}
+{% endblock %}

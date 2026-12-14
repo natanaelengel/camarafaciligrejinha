@@ -101,12 +101,16 @@ def gerar(saida: Path = SAIDA) -> dict:
         v["pres"] = K.pct(v["presentes"], v["na_lista"]) if v["na_lista"] else "—"
     sess = C["sessoes"]
     anos_sess = sorted({s["data"][:4] for s in sess})
+    form_cfg = K._ler_json(config.DADOS / "site" / "formulario.json", {}) or {}
+    chave_form = (form_cfg.get("web3forms_access_key") or "").strip()
+    raiz_correcao = "{raiz}correcao.html"
     comum = dict(atualizado=P["atualizado"], versao=versao, site_url=SITE_URL, repo_url=REPO_URL,
-                 correcao_url=REPO_URL + "/issues/new?template=correcao.yml", total=K.br(C["total"]))
+                 correcao_url=raiz_correcao, correcao_github=REPO_URL + "/issues/new?template=correcao.yml", total=K.br(C["total"]))
 
     def escrever(modelo, caminho, **ctx):
         raiz = "../" * caminho.count("/")
-        html = env.get_template(modelo).render(**comum, raiz=raiz, caminho=caminho, **ctx)
+        dados_pag = dict(comum, correcao_url=comum["correcao_url"].format(raiz=raiz))
+        html = env.get_template(modelo).render(**dados_pag, raiz=raiz, caminho=caminho, **ctx)
         (saida / caminho).write_text(html, encoding="utf-8")
 
     termos = [dict(termo=t, def_=d) for t, d in TERMOS]
@@ -128,6 +132,10 @@ def gerar(saida: Path = SAIDA) -> dict:
              descricao="De onde vem cada número do Câmara Fácil Igrejinha e como contamos.",
              fontes=[dict(nome=n, desc=d, site=s, status=st, tipo=t) for n, d, s, st, t in FONTES],
              regras=[dict(nome=n, regra=r) for n, r in REGRAS])
+    escrever("correcao.html", "correcao.html", titulo="Pedir correção", menu="",
+             descricao="Encontrou um erro no Câmara Fácil Igrejinha? Peça a correção.", chave_form=chave_form)
+    escrever("correcao-enviada.html", "correcao-enviada.html", titulo="Pedido enviado", menu="",
+             descricao="Pedido de correção recebido.")
     escrever("sobre.html", "sobre.html", titulo="Sobre e privacidade", menu="",
              descricao="Projeto cidadão independente. Sem cookies, sem rastreadores.")
 
