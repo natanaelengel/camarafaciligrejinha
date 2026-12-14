@@ -102,7 +102,7 @@ def gerar(saida: Path = SAIDA) -> dict:
     sess = C["sessoes"]
     anos_sess = sorted({s["data"][:4] for s in sess})
     comum = dict(atualizado=P["atualizado"], versao=versao, site_url=SITE_URL, repo_url=REPO_URL,
-                 correcao_url=REPO_URL + "/issues/new", total=K.br(C["total"]))
+                 correcao_url=REPO_URL + "/issues/new?template=correcao.yml", total=K.br(C["total"]))
 
     def escrever(modelo, caminho, **ctx):
         raiz = "../" * caminho.count("/")

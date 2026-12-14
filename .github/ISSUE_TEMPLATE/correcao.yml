@@ -1,0 +1,42 @@
+name: Pedir correção
+description: Encontrou um número, nome ou texto errado no site? Conte aqui.
+title: "Correção: "
+labels: ["correção"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar! Todo pedido é lido e a correção fica registrada aqui, em público.
+        Este é o espaço de correções do **Câmara Fácil Igrejinha**, um projeto cidadão independente (não é a Câmara de Vereadores).
+  - type: input
+    id: pagina
+    attributes:
+      label: "Em qual página está o erro?"
+      description: "Copie o endereço da página ou diga o nome (ex.: perfil da vereadora Neidi, ranking, painel)."
+      placeholder: "https://camarafaciligrejinha.com/..."
+    validations:
+      required: true
+  - type: textarea
+    id: erro
+    attributes:
+      label: "O que está errado?"
+      description: "Diga o que aparece no site e o que deveria aparecer."
+      placeholder: "No site aparece... mas o correto é..."
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: "Link do documento oficial (se tiver)"
+      description: "Página da Câmara, notícia ou documento que mostra a informação correta. Ajuda a corrigir mais rápido."
+      placeholder: "https://igrejinha.rs.leg.br/..."
+  - type: dropdown
+    id: quem
+    attributes:
+      label: "Você é"
+      options:
+        - Cidadão
+        - Vereador ou assessoria
+        - Servidor da Câmara ou da Prefeitura
+        - Imprensa
+        - Prefiro não dizer
