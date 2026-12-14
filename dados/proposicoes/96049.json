@@ -1,0 +1,86 @@
+{
+  "id": 96049,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96049",
+  "titulo": "REQ 503/2025 - Requer envio de ofício a RGE, solicitando o conserto de um poste que está pendido na Rua da República, número 528, esquina com a Travessa Liberdade, Bairro Centro.",
+  "sigla": "REQ",
+  "numero": 503,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a RGE, solicitando o conserto de um poste que está pendido na Rua da República, número 528, esquina com a Travessa Liberdade, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-05-29",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558091&md5=ad785732a97329acdf4132b8c51d12aa"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17598.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18746.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-29",
+      "texto": "Cadastrado no Sistema em: 29/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558091&md5=ad785732a97329acdf4132b8c51d12aa"
+      ]
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Protocolado em: 30/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Apreciação em Plenário em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17598.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18746.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:16:16"
+}

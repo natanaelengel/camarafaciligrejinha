@@ -1,0 +1,86 @@
+{
+  "id": 97810,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97810",
+  "titulo": "IND 540/2026 - Sugere ao Executivo viabilizar a construção de um Ginásio de Esportes Municipal.",
+  "sigla": "IND",
+  "numero": 540,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo viabilizar a construção de um Ginásio de Esportes Municipal.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-05-19",
+  "ultima_movimentacao": "2026-06-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568368&md5=8b3a9011d8532154a566227269861b90"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20942.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21136.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-19",
+      "texto": "Cadastrado no Sistema em: 19/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568368&md5=8b3a9011d8532154a566227269861b90"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20942.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21136.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:57:43"
+}

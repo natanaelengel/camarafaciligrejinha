@@ -1,0 +1,111 @@
+{
+  "id": 98109,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98109",
+  "titulo": "VC 744/2026 - Ao Grupo Passarela e ao Via Atacadista, pela inauguração da nova unidade no município.",
+  "sigla": "VC",
+  "numero": 744,
+  "ano": 2026,
+  "ementa": "Ao Grupo Passarela e ao Via Atacadista, pela inauguração da nova unidade no município.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-07-30",
+  "ultima_movimentacao": "2026-08-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570146&md5=87975814dcc2f3e259bdb0293a6f017d"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21469.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-30",
+      "texto": "Cadastrado no Sistema em: 30/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570146&md5=87975814dcc2f3e259bdb0293a6f017d"
+      ]
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Protocolado em: 03/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21469.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:44:33"
+}

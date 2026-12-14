@@ -1,0 +1,70 @@
+{
+  "id": 96752,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96752",
+  "titulo": "PV 059/2025 - Dispõe sobre a validade permanente de laudo pericial para pessoas com deficiências irreversíveis e doenças incuráveis no Município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 59,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a validade permanente de laudo pericial para pessoas com deficiências irreversíveis e doenças incuráveis no Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-09-29",
+  "ultima_movimentacao": "2025-12-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18830.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-29",
+      "texto": "Cadastrado no Sistema em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562037&md5=0ed7065d9082c270bf6db6b5d4c9afbf",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18830.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Protocolado em: 29/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Retirado via Ofícios: Req. 1206/25 e Req. 1206/25 por Ana de Oliveira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1206/25 e Req. 1206/25 por Ana de Oliveira",
+  "situacao_data": "2025-12-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:59"
+}

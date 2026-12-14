@@ -1,0 +1,142 @@
+{
+  "id": 97089,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97089",
+  "titulo": "PV 073/2025 - Fixa os subsídios dos Vereadores do Município de Igrejinha para a Legislatura 2029/2032.",
+  "sigla": "PV",
+  "numero": 73,
+  "ano": 2025,
+  "ementa": "Fixa os subsídios dos Vereadores do Município de Igrejinha para a Legislatura 2029/2032.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-12-15",
+  "ultima_movimentacao": "2025-12-19",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19543.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564353&md5=564a051c31c4e9335ffb12ea48503913"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-15",
+      "texto": "Cadastrado no Sistema em: 15/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564180&md5=bd2f929120dabff4a89c3f7d92863c32",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19543.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Protocolado em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-16",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer e Comissão de Constituição e Justiça em: 19/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97103"
+      ]
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564353&md5=564a051c31c4e9335ffb12ea48503913"
+      ]
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Apreciação em Plenário em: 19/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Retirado via Ofício: plenário por Maxwel de Matos",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por Maxwel de Matos",
+  "situacao_data": "2025-12-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-15",
+    "2025-12-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:29:37"
+}

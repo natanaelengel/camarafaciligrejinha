@@ -1,0 +1,65 @@
+{
+  "id": 98647,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98647",
+  "titulo": "PV 083/2026 - Estabelece diretrizes para a priorização do atendimento telefônico no agendamento do transporte municipal de saúde às mães, pais e responsáveis por pessoas com deficiência no Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 83,
+  "ano": 2026,
+  "ementa": "Estabelece diretrizes para a priorização do atendimento telefônico no agendamento do transporte municipal de saúde às mães, pais e responsáveis por pessoas com deficiência no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-12-07",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22504.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-07",
+      "texto": "Cadastrado no Sistema em: 07/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573469&md5=c280a50bbcf379a593e4bf051b20a8bc",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22504.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Protocolado em: 07/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:20:05"
+}

@@ -1,0 +1,128 @@
+{
+  "id": 98061,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98061",
+  "titulo": "PV 059/2026 - Institui o Programa de Educação em Defesa Civil nas Escolas do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 59,
+  "ano": 2026,
+  "ementa": "Institui o Programa de Educação em Defesa Civil nas Escolas do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-20",
+  "ultima_movimentacao": "2026-10-27",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21330.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22157.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/22158.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/22159.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-20",
+      "texto": "Cadastrado no Sistema em: 20/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569830&md5=80a7b3f34704830978556dae7483e295",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21330.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Propõe Substitutivo ao Projeto por Ver.ª Patricia Silvana Wallauer em: 09/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98414"
+      ]
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572396&md5=d6da208363b0770d21dc443f81f6b21f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22157.docx"
+      ]
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572398&md5=02ac615d8ea6176eb0042ff6f19a4cf4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22158.doc"
+      ]
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22159.docx"
+      ]
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Prejudicado por Aprovação do Substitutivo 010",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21",
+    "2026-10-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:46:43"
+}

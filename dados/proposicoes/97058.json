@@ -1,0 +1,86 @@
+{
+  "id": 97058,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97058",
+  "titulo": "IND 1247/2025 - Sugere ao Executivo instalar uma lixeira coletiva junto a Rua da Independência, na altura da estrada que dá acesso a ponte que liga o Loteamento Müller ao Bairro Garibaldi.",
+  "sigla": "IND",
+  "numero": 1247,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo instalar uma lixeira coletiva junto a Rua da Independência, na altura da estrada que dá acesso a ponte que liga o Loteamento Müller ao Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-12-12",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564046&md5=674aee032c0d0eafdfe2564bfe22ae2f"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19577.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19639.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-12",
+      "texto": "Cadastrado no Sistema em: 12/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564046&md5=674aee032c0d0eafdfe2564bfe22ae2f"
+      ]
+    },
+    {
+      "data": "2025-12-12",
+      "texto": "Protocolado em: 12/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-12",
+      "texto": "Apreciação em Plenário em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19577.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19639.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:31:11"
+}

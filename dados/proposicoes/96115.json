@@ -1,0 +1,86 @@
+{
+  "id": 96115,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96115",
+  "titulo": "PDP 553/2025 - Solicita ao Executivo o recapeamento asfáltico da Rua dos Feller, a partir da rótula até a esquina com a Rua João Alfredo Renck, Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 553,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o recapeamento asfáltico da Rua dos Feller, a partir da rótula até a esquina com a Rua João Alfredo Renck, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-11",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558440&md5=a387ce673fbf8e324e96bb0918fae807"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17732.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17860.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-11",
+      "texto": "Cadastrado no Sistema em: 11/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558440&md5=a387ce673fbf8e324e96bb0918fae807"
+      ]
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Protocolado em: 11/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17732.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17860.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:13:20"
+}

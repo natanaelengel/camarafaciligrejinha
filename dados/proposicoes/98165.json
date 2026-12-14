@@ -1,0 +1,104 @@
+{
+  "id": 98165,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98165",
+  "titulo": "VTT 001/2026 - Veto Parcial ao Substitutivo 003 do PLL 071/25, que Altera e inclui dispositivos na Lei Municipal nº 4.183, de 14 de julho de 2010, que “Dispõe sobre o desenvolvimento de política antibullying por instituições de ensino e de educação infantil, públicas ou privadas, com ou sem fins lucrativos”.",
+  "sigla": "VTT",
+  "numero": 1,
+  "ano": 2026,
+  "ementa": "Veto Parcial ao Substitutivo 003 do PLL 071/25, que Altera e inclui dispositivos na Lei Municipal nº 4.183, de 14 de julho de 2010, que “Dispõe sobre o desenvolvimento de política antibullying por instituições de ensino e de educação infantil, públicas ou privadas, com ou sem fins lucrativos”.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Veto (VTT)",
+  "inicio_tramitacao": "2026-08-10",
+  "ultima_movimentacao": "2026-08-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21544.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21673.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21674.doc"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-10",
+      "texto": "Cadastrado no Sistema em: 10/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21544.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Protocolado em: 10/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Apreciação em Plenário em: 11/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570922&md5=e05200eba19c2bd595f6509b51ac6548",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21673.docx"
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570924&md5=d50a48a6f1afac4cb83b3960d8b15129",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21674.doc"
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Apreciação em Plenário em: 25/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-26",
+      "texto": "Veto Acatado por 7X1",
+      "links": []
+    }
+  ],
+  "situacao": "vetada",
+  "situacao_texto": "Veto Acatado por 7X1",
+  "situacao_data": "2026-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": "7x1",
+  "datas_plenario": [
+    "2026-08-11",
+    "2026-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:41:59"
+}

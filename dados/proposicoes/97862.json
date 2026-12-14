@@ -1,0 +1,72 @@
+{
+  "id": 97862,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97862",
+  "titulo": "PV 049/2026 - Dispõe sobre a divulgação de informações relativas à coleta e destinação de resíduos sólidos urbanos no site oficial do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 49,
+  "ano": 2026,
+  "ementa": "Dispõe sobre a divulgação de informações relativas à coleta e destinação de resíduos sólidos urbanos no site oficial do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-06-01",
+  "ultima_movimentacao": "2026-06-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20959.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-01",
+      "texto": "Cadastrado no Sistema em: 01/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568704&md5=cc370673b13d6bfc2d40e497288d3080",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20959.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Protocolado em: 01/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Apreciação em Plenário em: 02/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-05",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 05/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98407"
+      ]
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:23"
+}

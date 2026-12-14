@@ -1,0 +1,64 @@
+{
+  "id": 97564,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97564",
+  "titulo": "VC 354/2026 - Ao Grupo Crisdu, pela inauguração do novo Centro Logístico no Distrito Industrial de Igrejinha.",
+  "sigla": "VC",
+  "numero": 354,
+  "ano": 2026,
+  "ementa": "Ao Grupo Crisdu, pela inauguração do novo Centro Logístico no Distrito Industrial de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-04-06",
+  "ultima_movimentacao": "2026-04-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567020&md5=fd4030e10581781816b180c13d494bf0"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-06",
+      "texto": "Cadastrado no Sistema em: 06/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567020&md5=fd4030e10581781816b180c13d494bf0"
+      ]
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Protocolado em: 06/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Retirado",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado",
+  "situacao_data": "2026-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:08:23"
+}

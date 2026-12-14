@@ -1,0 +1,87 @@
+{
+  "id": 97930,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97930",
+  "titulo": "VP 618/2026 - Aos familiares de Marlene Strauss, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "sigla": "VP",
+  "numero": 618,
+  "ano": 2026,
+  "ementa": "Aos familiares de Marlene Strauss, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-06-23",
+  "ultima_movimentacao": "2026-07-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569125&md5=550629259c5b84d4905347efe5085ede"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21192.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-23",
+      "texto": "Cadastrado no Sistema em: 23/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569125&md5=550629259c5b84d4905347efe5085ede"
+      ]
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Protocolado em: 29/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Apreciação em Plenário em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-02",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21192.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:52:19"
+}

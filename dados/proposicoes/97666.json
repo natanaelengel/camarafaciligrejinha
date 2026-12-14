@@ -1,0 +1,70 @@
+{
+  "id": 97666,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97666",
+  "titulo": "EM 013/2026 - Emenda Modificativa 013 ao PLL 024/26, que Denomina Espaço Público no Loteamento Jasmim, Bairro Invernada.",
+  "sigla": "EM",
+  "numero": 13,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 013 ao PLL 024/26, que Denomina Espaço Público no Loteamento Jasmim, Bairro Invernada.",
+  "autores": [
+    {
+      "nome": "Comissão de Constituição e Justiça",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-04-22",
+  "ultima_movimentacao": "2026-04-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567517&md5=4499950fe93deca9d842bf772533266b"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-22",
+      "texto": "Cadastrado no Sistema em: 22/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567517&md5=4499950fe93deca9d842bf772533266b"
+      ]
+    },
+    {
+      "data": "2026-04-22",
+      "texto": "Protocolado em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-22",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:54:55"
+}

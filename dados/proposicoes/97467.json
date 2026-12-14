@@ -1,0 +1,70 @@
+{
+  "id": 97467,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97467",
+  "titulo": "EM 003/2026 - Emenda Modificativa 003 ao PLL 010/26, que Denomina o Centro Municipal de Atividades Educacionais– CEMAE (Turno Inverso), a futura escola localizada no Bairro Bom Pastor.",
+  "sigla": "EM",
+  "numero": 3,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 003 ao PLL 010/26, que Denomina o Centro Municipal de Atividades Educacionais– CEMAE (Turno Inverso), a futura escola localizada no Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-03-13",
+  "ultima_movimentacao": "2026-03-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566420&md5=cffff69ecb4e2894b53eb11d14cd9dd4"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-13",
+      "texto": "Cadastrado no Sistema em: 13/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566420&md5=cffff69ecb4e2894b53eb11d14cd9dd4"
+      ]
+    },
+    {
+      "data": "2026-03-13",
+      "texto": "Protocolado em: 13/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-13",
+      "texto": "Apreciação em Plenário em: 17/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-20",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-17",
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:12:24"
+}

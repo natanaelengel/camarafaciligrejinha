@@ -1,0 +1,86 @@
+{
+  "id": 95802,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95802",
+  "titulo": "IND 320/2025 - Sugere ao Executivo que estude a possibilidade de instalar bocas de lobo na Rua Arlindo Adolfo Muller, no Bairro Garibaldi.",
+  "sigla": "IND",
+  "numero": 320,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de instalar bocas de lobo na Rua Arlindo Adolfo Muller, no Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-09",
+  "ultima_movimentacao": "2025-04-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556661&md5=dcd290e489fd78c5a159abfec7b873e3"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17182.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17368.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-09",
+      "texto": "Cadastrado no Sistema em: 09/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556661&md5=dcd290e489fd78c5a159abfec7b873e3"
+      ]
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Protocolado em: 09/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17182.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17368.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:27:05"
+}

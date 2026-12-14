@@ -1,0 +1,76 @@
+{
+  "id": 98164,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98164",
+  "titulo": "REQ 779/2026 - Informam à Mesa Diretora o nome do agraciado com o Prêmio Jurídico Alexandre Fidélis de Araújo, referente ao ano de 2026, sendo Alberto Vinícius Petry.",
+  "sigla": "REQ",
+  "numero": 779,
+  "ano": 2026,
+  "ementa": "Informam à Mesa Diretora o nome do agraciado com o Prêmio Jurídico Alexandre Fidélis de Araújo, referente ao ano de 2026, sendo Alberto Vinícius Petry.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-08-10",
+  "ultima_movimentacao": "2026-08-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570489&md5=aee7e70f922c73a2f64d63d1b6766de8"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-10",
+      "texto": "Cadastrado no Sistema em: 10/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570489&md5=aee7e70f922c73a2f64d63d1b6766de8"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Protocolado em: 10/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Apreciação em Plenário em: 11/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-12",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:42:03"
+}

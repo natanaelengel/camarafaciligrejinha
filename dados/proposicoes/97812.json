@@ -1,0 +1,70 @@
+{
+  "id": 97812,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97812",
+  "titulo": "EM 015/2026 - Emenda - PV 19/2026 Altera a Lei Municipal nº 5.590, de 23 de dezembro de 2022, para incluir o Dia Municipal da Mulher Trabalhadora Rural no Compilado de Datas Comemorativas do Município de Igrejinha.",
+  "sigla": "EM",
+  "numero": 15,
+  "ano": 2026,
+  "ementa": "Emenda - PV 19/2026 Altera a Lei Municipal nº 5.590, de 23 de dezembro de 2022, para incluir o Dia Municipal da Mulher Trabalhadora Rural no Compilado de Datas Comemorativas do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Comissão de Educação, Cidadania e Direitos Humanos",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-05-19",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568370&md5=b43ba8a0d599fe93163e660d260704ee"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-19",
+      "texto": "Cadastrado no Sistema em: 19/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568370&md5=b43ba8a0d599fe93163e660d260704ee"
+      ]
+    },
+    {
+      "data": "2026-05-19",
+      "texto": "Protocolado em: 19/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-19",
+      "texto": "Apreciação em Plenário em: 19/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:54:52"
+}

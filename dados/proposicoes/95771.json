@@ -1,0 +1,86 @@
+{
+  "id": 95771,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95771",
+  "titulo": "IND 290/2025 - Sugere ao Executivo que estude a possibilidade de realizar a pavimentação da Estrada Alcindo Schmitt, localizada na Localidade de Solitária Alta.",
+  "sigla": "IND",
+  "numero": 290,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de realizar a pavimentação da Estrada Alcindo Schmitt, localizada na Localidade de Solitária Alta.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-03",
+  "ultima_movimentacao": "2025-04-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556438&md5=a55eeca49691123a6e2928139189a78e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17087.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17253.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-03",
+      "texto": "Cadastrado no Sistema em: 03/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556438&md5=a55eeca49691123a6e2928139189a78e"
+      ]
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Protocolado em: 03/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17087.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17253.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:28:37"
+}

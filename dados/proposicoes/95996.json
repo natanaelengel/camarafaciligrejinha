@@ -1,0 +1,75 @@
+{
+  "id": 95996,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95996",
+  "titulo": "VP 458/2025 - Aos familiares de Rosemari Dias, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "sigla": "VP",
+  "numero": 458,
+  "ano": 2025,
+  "ementa": "Aos familiares de Rosemari Dias, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-05-15",
+  "ultima_movimentacao": "2025-05-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557808&md5=89cb865aacdce76fc2fc98a68badc912"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17520.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-15",
+      "texto": "Cadastrado no Sistema em: 15/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557808&md5=89cb865aacdce76fc2fc98a68badc912"
+      ]
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Protocolado em: 15/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17520.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-20",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:18:48"
+}

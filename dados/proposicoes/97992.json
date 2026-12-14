@@ -1,0 +1,143 @@
+{
+  "id": 97992,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97992",
+  "titulo": "PV 054/2026 - Denomina a Sede do Conselho Tutelar do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 54,
+  "ano": 2026,
+  "ementa": "Denomina a Sede do Conselho Tutelar do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-09",
+  "ultima_movimentacao": "2026-10-02",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21257.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21614.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21615.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/21616.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21650.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/22000.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-09",
+      "texto": "Cadastrado no Sistema em: 09/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569559&md5=abfe87f7b3041efc8d8afb0c49f2b473",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21257.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Protocolado em: 09/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570733&md5=17af12761c99451d12e801035c3d43b7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21614.docx"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570735&md5=021ca106a57e73c527912b9ad37f33ea",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21615.doc"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21616.docx"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21650.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-02",
+      "texto": "Sancionado em: 01/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22000.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 01/09/2026",
+  "situacao_data": "2026-10-02",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14",
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:49:32"
+}

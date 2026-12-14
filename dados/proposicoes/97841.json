@@ -1,0 +1,86 @@
+{
+  "id": 97841,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97841",
+  "titulo": "IND 558/2026 - Sugere ao Executivo implantar rede de esgoto nos lotes localizados na Rua Taquara, Bairro Figueira.",
+  "sigla": "IND",
+  "numero": 558,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo implantar rede de esgoto nos lotes localizados na Rua Taquara, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-05-29",
+  "ultima_movimentacao": "2026-06-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568644&md5=fe82c96bf1443d8968ded55acbff510d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21001.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21157.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-29",
+      "texto": "Cadastrado no Sistema em: 29/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568644&md5=fe82c96bf1443d8968ded55acbff510d"
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Protocolado em: 01/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Apreciação em Plenário em: 02/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21001.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21157.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-06-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:56:16"
+}

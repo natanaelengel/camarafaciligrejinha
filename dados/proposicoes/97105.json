@@ -1,0 +1,70 @@
+{
+  "id": 97105,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97105",
+  "titulo": "ME 081/2025 - Mensagem Retificativa ao PLC 004/25, que Estabelece o Plano de Benefícios do Regime Próprio de Previdência Social dos Servidores Públicos Efetivos do Município de Igrejinha.",
+  "sigla": "ME",
+  "numero": 81,
+  "ano": 2025,
+  "ementa": "Mensagem Retificativa ao PLC 004/25, que Estabelece o Plano de Benefícios do Regime Próprio de Previdência Social dos Servidores Públicos Efetivos do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2025-12-19",
+  "ultima_movimentacao": "2025-12-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19595.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-19",
+      "texto": "Cadastrado no Sistema em: 19/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19595.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Protocolado em: 19/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-19",
+      "texto": "Apreciação em Plenário em: 19/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Apreciação em Plenário em: 23/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-12-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-19",
+    "2025-12-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:28:50"
+}

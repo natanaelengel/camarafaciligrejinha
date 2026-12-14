@@ -1,0 +1,70 @@
+{
+  "id": 96158,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96158",
+  "titulo": "PV 032/2025 - Dispõe sobre a inclusão do ensino da Educação Financeira, de forma transversal, nos anos finais do Ensino Fundamental da rede de educação pública do Município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 32,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a inclusão do ensino da Educação Financeira, de forma transversal, nos anos finais do Ensino Fundamental da rede de educação pública do Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-06-18",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17741.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-18",
+      "texto": "Cadastrado no Sistema em: 18/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558677&md5=ca26d9f1c4d522f3c5ac0a4c53a5d167",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17741.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Protocolado em: 18/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Retirado via Ofício: 785 por Ana de Oliveira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: 785 por Ana de Oliveira",
+  "situacao_data": "2025-10-07",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:11:38"
+}

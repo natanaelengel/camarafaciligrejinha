@@ -1,0 +1,75 @@
+{
+  "id": 96152,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96152",
+  "titulo": "VC 580/2025 - À Invernada Mirim do CTG Sentinela da Tradição, pela participação e prêmio de 4º lugar no 42º Rodeio Crioulo Interestadual de Terra de Areia/RS.",
+  "sigla": "VC",
+  "numero": 580,
+  "ano": 2025,
+  "ementa": "À Invernada Mirim do CTG Sentinela da Tradição, pela participação e prêmio de 4º lugar no 42º Rodeio Crioulo Interestadual de Terra de Areia/RS.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-06-17",
+  "ultima_movimentacao": "2025-06-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558622&md5=d6a9d9755f233fa424fdf4e59b1bb73a"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17805.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-17",
+      "texto": "Cadastrado no Sistema em: 17/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558622&md5=d6a9d9755f233fa424fdf4e59b1bb73a"
+      ]
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Protocolado em: 18/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17805.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:11:52"
+}

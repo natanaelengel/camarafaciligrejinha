@@ -1,0 +1,75 @@
+{
+  "id": 95568,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95568",
+  "titulo": "REQ 135/2025 - Requer envio de ofício ao COMTRA, solicitando a retirada de placa de carga e descarga em frente à Loja TAQI.",
+  "sigla": "REQ",
+  "numero": 135,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a retirada de placa de carga e descarga em frente à Loja TAQI.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-02-28",
+  "ultima_movimentacao": "2025-03-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555308&md5=97eb1b03fa80acb9f67e0bb2453c907e"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16720.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-02-28",
+      "texto": "Cadastrado no Sistema em: 28/02/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555308&md5=97eb1b03fa80acb9f67e0bb2453c907e"
+      ]
+    },
+    {
+      "data": "2025-02-28",
+      "texto": "Protocolado em: 28/02/2025",
+      "links": []
+    },
+    {
+      "data": "2025-02-28",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16720.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:37:41"
+}

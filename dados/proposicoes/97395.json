@@ -1,0 +1,86 @@
+{
+  "id": 97395,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97395",
+  "titulo": "PDP 245/2026 - Solicita ao Executivo a instalação de uma lixeira na antiga Estrada do Aviário, após o sítio Darci Becker.",
+  "sigla": "PDP",
+  "numero": 245,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a instalação de uma lixeira na antiga Estrada do Aviário, após o sítio Darci Becker.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-23",
+  "ultima_movimentacao": "2026-03-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565780&md5=7dd6b16e92e28b6d6dd9d1371d9e5bae"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20169.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20253.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-23",
+      "texto": "Cadastrado no Sistema em: 23/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565780&md5=7dd6b16e92e28b6d6dd9d1371d9e5bae"
+      ]
+    },
+    {
+      "data": "2026-02-26",
+      "texto": "Protocolado em: 26/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-26",
+      "texto": "Apreciação em Plenário em: 03/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20169.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20253.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:15:33"
+}

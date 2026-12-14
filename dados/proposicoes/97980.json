@@ -1,0 +1,65 @@
+{
+  "id": 97980,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97980",
+  "titulo": "PV 053/2026 - Inclui dispositivo na Lei Municipal 3.942/2008 que “Dispõe sobre o Transporte Coletivo de Escolares no Município de Igrejinha”.",
+  "sigla": "PV",
+  "numero": 53,
+  "ano": 2026,
+  "ementa": "Inclui dispositivo na Lei Municipal 3.942/2008 que “Dispõe sobre o Transporte Coletivo de Escolares no Município de Igrejinha”.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-06",
+  "ultima_movimentacao": "2026-07-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21198.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-06",
+      "texto": "Cadastrado no Sistema em: 06/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569409&md5=bb72e123bcad91a49755b8478729917f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21198.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Protocolado em: 06/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:50:09"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 98502,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98502",
+  "titulo": "REQ 1041/2026 - Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente, solicitando providências quanto a um poste, que apresenta grande inclinação, localizado na Estrada Velha para o Lajeadinho, nas proximidades do nº 545, Bairro Viaduto.",
+  "sigla": "REQ",
+  "numero": 1041,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente, solicitando providências quanto a um poste, que apresenta grande inclinação, localizado na Estrada Velha para o Lajeadinho, nas proximidades do nº 545, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-11-06",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22236.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22266.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-06",
+      "texto": "Cadastrado no Sistema em: 06/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572616&md5=b0ff4946ed4ba103dd23136353e2bf25",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22236.jpeg"
+      ]
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Protocolado em: 06/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22266.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:26:26"
+}

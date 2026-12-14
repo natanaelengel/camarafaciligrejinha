@@ -1,0 +1,86 @@
+{
+  "id": 97038,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97038",
+  "titulo": "PDP 1226/2025 - Solicita ao Executivo que seja realizado o recapeamento do restante da Rua Rui Barbosa, no trecho próximo ao campo de futebol.",
+  "sigla": "PDP",
+  "numero": 1226,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que seja realizado o recapeamento do restante da Rua Rui Barbosa, no trecho próximo ao campo de futebol.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-12-08",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563870&md5=e83e8cd4b6e465e27568cf5d4d0a2848"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19496.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19660.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-08",
+      "texto": "Cadastrado no Sistema em: 08/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563870&md5=e83e8cd4b6e465e27568cf5d4d0a2848"
+      ]
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Protocolado em: 08/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19496.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19660.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:32:07"
+}

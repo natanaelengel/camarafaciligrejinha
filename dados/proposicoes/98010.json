@@ -1,0 +1,86 @@
+{
+  "id": 98010,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98010",
+  "titulo": "PDP 671/2026 - Solicita ao Executivo a instalação de um sistema de drenagem na Rua Rosalina Amélia de Farias, na Localidade de Sanga Funda.",
+  "sigla": "PDP",
+  "numero": 671,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a instalação de um sistema de drenagem na Rua Rosalina Amélia de Farias, na Localidade de Sanga Funda.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-13",
+  "ultima_movimentacao": "2026-08-18",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569604&md5=94e3b28100f75970cb005bbb769854b6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21304.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21592.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-13",
+      "texto": "Cadastrado no Sistema em: 13/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569604&md5=94e3b28100f75970cb005bbb769854b6"
+      ]
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Protocolado em: 13/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21304.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21592.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:48:54"
+}

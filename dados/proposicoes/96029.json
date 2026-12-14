@@ -1,0 +1,64 @@
+{
+  "id": 96029,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96029",
+  "titulo": "REQ 487/2025 - Solicita à Mesa Diretora a retirada do Projeto de Lei do Legislativo n° 026/25.",
+  "sigla": "REQ",
+  "numero": 487,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a retirada do Projeto de Lei do Legislativo n° 026/25.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-05-23",
+  "ultima_movimentacao": "2025-05-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557971&md5=1460e338263d1155104994a8c6844dbc"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-23",
+      "texto": "Cadastrado no Sistema em: 23/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557971&md5=1460e338263d1155104994a8c6844dbc"
+      ]
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Protocolado em: 23/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Apreciação em Plenário em: 26/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:17:13"
+}

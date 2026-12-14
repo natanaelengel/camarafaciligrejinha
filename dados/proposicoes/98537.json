@@ -1,0 +1,75 @@
+{
+  "id": 98537,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98537",
+  "titulo": "VC 1072/2026 - À nova chapa eleita da Cooperativa Escolar COOEDOM, da EMEF Dom Pedro II, pela eleição para o ano de 2027.",
+  "sigla": "VC",
+  "numero": 1072,
+  "ano": 2026,
+  "ementa": "À nova chapa eleita da Cooperativa Escolar COOEDOM, da EMEF Dom Pedro II, pela eleição para o ano de 2027.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-11-13",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572809&md5=16207cd1f18ba50cd80b6116ece7cccb"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22326.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-13",
+      "texto": "Cadastrado no Sistema em: 13/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572809&md5=16207cd1f18ba50cd80b6116ece7cccb"
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Protocolado em: 13/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22326.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:24:56"
+}

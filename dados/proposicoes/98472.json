@@ -1,0 +1,86 @@
+{
+  "id": 98472,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98472",
+  "titulo": "PDP 1024/2026 - Solicita ao Executivo limpeza e desobstrução das bocas de lobo, bem como a capina e a remoção da vegetação na Rua Dona Lídia, no trecho localizado após o SESI.",
+  "sigla": "PDP",
+  "numero": 1024,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo limpeza e desobstrução das bocas de lobo, bem como a capina e a remoção da vegetação na Rua Dona Lídia, no trecho localizado após o SESI.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-28",
+  "ultima_movimentacao": "2026-12-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572476&md5=e1d894ac571f141c4b1c44599bfde775"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22212.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22501.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-28",
+      "texto": "Cadastrado no Sistema em: 28/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572476&md5=e1d894ac571f141c4b1c44599bfde775"
+      ]
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Protocolado em: 28/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22212.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22501.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:27:38"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 95750,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95750",
+  "titulo": "REQ 273/2025 - Solicita à Mesa Diretora a retirada do Substitutivo 002 e do PLL 014/25.",
+  "sigla": "REQ",
+  "numero": 273,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a retirada do Substitutivo 002 e do PLL 014/25.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-03-31",
+  "ultima_movimentacao": "2025-04-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556343&md5=c3ba92ba4876b95eb434666ccaa93fe5"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-31",
+      "texto": "Cadastrado no Sistema em: 31/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556343&md5=c3ba92ba4876b95eb434666ccaa93fe5"
+      ]
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Protocolado em: 01/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:29:37"
+}

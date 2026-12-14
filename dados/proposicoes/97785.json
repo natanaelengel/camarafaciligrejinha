@@ -1,0 +1,81 @@
+{
+  "id": 97785,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97785",
+  "titulo": "PV 041/2026 - Proíbe pessoas definitivamente condenadas, por decisão judicial transitada em julgado, pelos crimes de feminicídio, estupro e organização criminosa de assumirem cargos públicos municipais, celebrarem contratos com o Poder Público Municipal, participarem de programas sociais e receberem homenagens ou honrarias no âmbito do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 41,
+  "ano": 2026,
+  "ementa": "Proíbe pessoas definitivamente condenadas, por decisão judicial transitada em julgado, pelos crimes de feminicídio, estupro e organização criminosa de assumirem cargos públicos municipais, celebrarem contratos com o Poder Público Municipal, participarem de programas sociais e receberem homenagens ou honrarias no âmbito do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-05-13",
+  "ultima_movimentacao": "2026-10-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20793.pdf"
+    },
+    {
+      "nome": "Solicita Arquivamento",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571761&md5=c2a10788c77a612e5ebaa12f228c5e2a"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-13",
+      "texto": "Cadastrado no Sistema em: 13/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568248&md5=1ba87620a7e6414d0983688503e7f31f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20793.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Protocolado em: 15/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Apreciação em Plenário em: 19/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Solicita Arquivamento",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571761&md5=c2a10788c77a612e5ebaa12f228c5e2a"
+      ]
+    },
+    {
+      "data": "2026-10-08",
+      "texto": "Retirado por Atila de Souza",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado por Atila de Souza",
+  "situacao_data": "2026-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:58:37"
+}

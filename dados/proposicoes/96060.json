@@ -1,0 +1,70 @@
+{
+  "id": 96060,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96060",
+  "titulo": "EM 008/2025 - Emenda Supressiva 008 ao Substitutivo 004 do PLL 019/25, que Dispõe sobre o tombamento das Feiras do Produtor Rural “Bauernmarkt” do Município de Igrejinha como Patrimônio Cultural Imaterial, e dá outras providências.",
+  "sigla": "EM",
+  "numero": 8,
+  "ano": 2025,
+  "ementa": "Emenda Supressiva 008 ao Substitutivo 004 do PLL 019/25, que Dispõe sobre o tombamento das Feiras do Produtor Rural “Bauernmarkt” do Município de Igrejinha como Patrimônio Cultural Imaterial, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-06-02",
+  "ultima_movimentacao": "2025-06-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558126&md5=210d8ac2f0853ce0fbe6b60ac356cee8"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-02",
+      "texto": "Cadastrado no Sistema em: 02/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558126&md5=210d8ac2f0853ce0fbe6b60ac356cee8"
+      ]
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Protocolado em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Apreciação em Plenário em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:15:47"
+}

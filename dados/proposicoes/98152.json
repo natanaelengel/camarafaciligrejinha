@@ -1,0 +1,126 @@
+{
+  "id": 98152,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98152",
+  "titulo": "PL 050/2026 - Altera a Lei Municipal nº 4.057, de 05 de junho de 2009, que estabelece condições para instalação e funcionamento de postos de combustíveis no Município de Igrejinha.",
+  "sigla": "PL",
+  "numero": 50,
+  "ano": 2026,
+  "ementa": "Altera a Lei Municipal nº 4.057, de 05 de junho de 2009, que estabelece condições para instalação e funcionamento de postos de combustíveis no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-08-10",
+  "ultima_movimentacao": "2026-10-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21540.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21724.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21725.doc"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21769.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/22001.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-10",
+      "texto": "Cadastrado no Sistema em: 10/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21540.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Protocolado em: 10/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Apreciação em Plenário em: 11/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571106&md5=fe304fa4e77e0a94c058763cc2145036",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21724.docx"
+      ]
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571108&md5=6f8c6de82449023f070815ee5de6a2c8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21725.doc"
+      ]
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Apreciação em Plenário em: 01/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-02",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-03",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21769.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-02",
+      "texto": "Sancionado em: 03/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22001.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 03/09/2026",
+  "situacao_data": "2026-10-02",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-11",
+    "2026-09-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:42:32"
+}

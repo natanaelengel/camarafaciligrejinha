@@ -1,0 +1,75 @@
+{
+  "id": 97760,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97760",
+  "titulo": "VC 500/2026 - Ao Grupo de Danças Wiedergeburt, pela passagem de seus 26 anos de história, cultura e dedicação.",
+  "sigla": "VC",
+  "numero": 500,
+  "ano": 2026,
+  "ementa": "Ao Grupo de Danças Wiedergeburt, pela passagem de seus 26 anos de história, cultura e dedicação.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-05-11",
+  "ultima_movimentacao": "2026-05-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568107&md5=e01f34b1148a3983dfd5a4b3e06d71d3"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20803.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-11",
+      "texto": "Cadastrado no Sistema em: 11/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568107&md5=e01f34b1148a3983dfd5a4b3e06d71d3"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Protocolado em: 11/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-05-14",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20803.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:59:48"
+}

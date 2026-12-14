@@ -1,0 +1,75 @@
+{
+  "id": 96844,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96844",
+  "titulo": "REQ 1095/2025 - Requer envio de ofício ao COMTRA, sugerindo um acesso para entrada e saída da Área Industrial, localizada na Avenida Presidente Castelo Branco, 816.",
+  "sigla": "REQ",
+  "numero": 1095,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, sugerindo um acesso para entrada e saída da Área Industrial, localizada na Avenida Presidente Castelo Branco, 816.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-10-20",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562627&md5=029512fbe77a61a5cf672f782a4395ee"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19053.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-20",
+      "texto": "Cadastrado no Sistema em: 20/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562627&md5=029512fbe77a61a5cf672f782a4395ee"
+      ]
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Protocolado em: 20/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19053.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-22",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:47"
+}

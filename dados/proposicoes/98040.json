@@ -1,0 +1,70 @@
+{
+  "id": 98040,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98040",
+  "titulo": "PV 058/2026 - Dispõe sobre o incentivo à arrecadação e à destinação voluntária de fraldas descartáveis infantis e geriátricas no Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 58,
+  "ano": 2026,
+  "ementa": "Dispõe sobre o incentivo à arrecadação e à destinação voluntária de fraldas descartáveis infantis e geriátricas no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-20",
+  "ultima_movimentacao": "2026-10-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21319.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-20",
+      "texto": "Cadastrado no Sistema em: 20/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569763&md5=0e05aee2577cae95fbc5ce14ace3f9f0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21319.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-08",
+      "texto": "Retirado por Ana de Oliveira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado por Ana de Oliveira",
+  "situacao_data": "2026-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:47:33"
+}

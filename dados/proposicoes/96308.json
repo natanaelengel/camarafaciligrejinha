@@ -1,0 +1,87 @@
+{
+  "id": 96308,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96308",
+  "titulo": "PDP 715/2025 - Solicita ao Executivo a instalação de uma tela ou grade de proteção na ponte localizada na Rua 5 de Maio, próxima ao viaduto.",
+  "sigla": "PDP",
+  "numero": 715,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a instalação de uma tela ou grade de proteção na ponte localizada na Rua 5 de Maio, próxima ao viaduto.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-14",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17974.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18127.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18271.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-14",
+      "texto": "Cadastrado no Sistema em: 14/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559439&md5=eb0bd39d4d79a86aa3c5739e049a0716",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17974.jpeg"
+      ]
+    },
+    {
+      "data": "2025-07-16",
+      "texto": "Protocolado em: 16/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-16",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18127.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18271.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:04:35"
+}

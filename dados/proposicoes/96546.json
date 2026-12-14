@@ -1,0 +1,86 @@
+{
+  "id": 96546,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96546",
+  "titulo": "IND 884/2025 - Sugere ao Executivo a pavimentação asfáltica da Rua Arthur Wallauer, do Mercado do Paulinho até o quebra-molas em frente à Fruteira Central.",
+  "sigla": "IND",
+  "numero": 884,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a pavimentação asfáltica da Rua Arthur Wallauer, do Mercado do Paulinho até o quebra-molas em frente à Fruteira Central.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-08-21",
+  "ultima_movimentacao": "2025-09-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560911&md5=9d072676beac1f69d92c1144ad3541d6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18461.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18669.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-21",
+      "texto": "Cadastrado no Sistema em: 21/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560911&md5=9d072676beac1f69d92c1144ad3541d6"
+      ]
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Protocolado em: 22/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18461.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18669.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:53:54"
+}

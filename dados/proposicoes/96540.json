@@ -1,0 +1,75 @@
+{
+  "id": 96540,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96540",
+  "titulo": "REQ 880/2025 - Requer envio de ofício ao COMTRA, solicitando a instalação de um quebra-molas ou redutor de velocidade na Avenida Theodoro Júlio Ritter, Bairro Casa de Pedra, nas proximidades da EMEI Vovô Ritter.",
+  "sigla": "REQ",
+  "numero": 880,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a instalação de um quebra-molas ou redutor de velocidade na Avenida Theodoro Júlio Ritter, Bairro Casa de Pedra, nas proximidades da EMEI Vovô Ritter.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-21",
+  "ultima_movimentacao": "2025-08-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560889&md5=9bb2b559dd8430a60ed799d30f52b530"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18467.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-21",
+      "texto": "Cadastrado no Sistema em: 21/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560889&md5=9bb2b559dd8430a60ed799d30f52b530"
+      ]
+    },
+    {
+      "data": "2025-08-21",
+      "texto": "Protocolado em: 21/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-21",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18467.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-26",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:54:12"
+}

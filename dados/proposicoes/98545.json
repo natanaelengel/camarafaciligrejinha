@@ -1,0 +1,123 @@
+{
+  "id": 98545,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98545",
+  "titulo": "MOC 1083/2026 - Moção de Apoio à iniciativa de criação do Curso Técnico de Turismo na Escola Estadual Berthalina Kirsch.",
+  "sigla": "MOC",
+  "numero": 1083,
+  "ano": 2026,
+  "ementa": "Moção de Apoio à iniciativa de criação do Curso Técnico de Turismo na Escola Estadual Berthalina Kirsch.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2026-11-16",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572835&md5=839189d7f48fa582e5f703d338fea9ce"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22439.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-16",
+      "texto": "Cadastrado no Sistema em: 16/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572835&md5=839189d7f48fa582e5f703d338fea9ce"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Protocolado em: 23/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22439.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:24:34"
+}

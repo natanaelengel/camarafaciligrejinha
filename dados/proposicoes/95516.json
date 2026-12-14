@@ -1,0 +1,87 @@
+{
+  "id": 95516,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95516",
+  "titulo": "PDP 096/2025 - Solicita à Secretaria de Obras que providencie o reparo na Rua Hilda Geib, em frente ao número 179.",
+  "sigla": "PDP",
+  "numero": 96,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que providencie o reparo na Rua Hilda Geib, em frente ao número 179.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-24",
+  "ultima_movimentacao": "2025-02-26",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16578.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16627.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16658.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-24",
+      "texto": "Cadastrado no Sistema em: 24/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555009&md5=ebce77e8ae4d6726337d6d2069a740f8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16578.jpeg"
+      ]
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Protocolado em: 24/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16627.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-26",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16658.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-28",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:40:06"
+}

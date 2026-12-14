@@ -1,0 +1,83 @@
+{
+  "id": 97618,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97618",
+  "titulo": "PV 025/2026 - Reconhece o Rotary Club de Igrejinha como entidade de Utilidade Pública Municipal.",
+  "sigla": "PV",
+  "numero": 25,
+  "ano": 2026,
+  "ementa": "Reconhece o Rotary Club de Igrejinha como entidade de Utilidade Pública Municipal.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-04-15",
+  "ultima_movimentacao": "2026-09-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20513.pdf"
+    },
+    {
+      "nome": "Retirado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=retirado&url=uploads/21739.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-15",
+      "texto": "Cadastrado no Sistema em: 15/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567323&md5=ed9f564a2f0e2db667020ef124ae4f9e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20513.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Protocolado em: 15/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Emenda por Ver. Neimar Parreira em: 25/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97815"
+      ]
+    },
+    {
+      "data": "2026-09-03",
+      "texto": "Retirado via Ofícios: Req. 846 e Req. 846 por Neimar Parreira",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21739.pdf"
+      ]
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 846 e Req. 846 por Neimar Parreira",
+  "situacao_data": "2026-09-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:06:13"
+}

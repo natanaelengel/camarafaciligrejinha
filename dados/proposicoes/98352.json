@@ -1,0 +1,86 @@
+{
+  "id": 98352,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98352",
+  "titulo": "PDP 927/2026 - Solicita ao Executivo o desentupimento e a limpeza dos canos localizados às margens da Estrada da Picada Francesa, no trecho de acesso ao Sítio dos Schirmers.",
+  "sigla": "PDP",
+  "numero": 927,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o desentupimento e a limpeza dos canos localizados às margens da Estrada da Picada Francesa, no trecho de acesso ao Sítio dos Schirmers.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-22",
+  "ultima_movimentacao": "2026-10-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571641&md5=d2d1ed23bc77f00b7c0e49e1395fc60d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21974.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22116.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-22",
+      "texto": "Cadastrado no Sistema em: 22/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571641&md5=d2d1ed23bc77f00b7c0e49e1395fc60d"
+      ]
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Protocolado em: 23/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21974.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22116.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:33:06"
+}

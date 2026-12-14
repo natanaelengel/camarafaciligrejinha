@@ -1,0 +1,75 @@
+{
+  "id": 98346,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98346",
+  "titulo": "VP 923/2026 - Aos familiares de Nilo Roberto Heidrich, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 923,
+  "ano": 2026,
+  "ementa": "Aos familiares de Nilo Roberto Heidrich, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-09-22",
+  "ultima_movimentacao": "2026-09-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571635&md5=6df1e1d7cdaeff4224ab9a2f0ac2d246"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21978.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-22",
+      "texto": "Cadastrado no Sistema em: 22/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571635&md5=6df1e1d7cdaeff4224ab9a2f0ac2d246"
+      ]
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Protocolado em: 23/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21978.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-30",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:33:21"
+}

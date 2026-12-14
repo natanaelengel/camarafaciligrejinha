@@ -1,0 +1,86 @@
+{
+  "id": 98196,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98196",
+  "titulo": "PINF 799/2026 - Questiona ao Executivo sobre qual legislação é utilizada na aprovação de loteamentos na cidade de Igrejinha.",
+  "sigla": "PINF",
+  "numero": 799,
+  "ano": 2026,
+  "ementa": "Questiona ao Executivo sobre qual legislação é utilizada na aprovação de loteamentos na cidade de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-08-14",
+  "ultima_movimentacao": "2026-09-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570638&md5=f591288bd78eef5d85f9a6aca6fc8afd"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21627.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21888.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-14",
+      "texto": "Cadastrado no Sistema em: 14/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570638&md5=f591288bd78eef5d85f9a6aca6fc8afd"
+      ]
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Protocolado em: 17/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21627.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21888.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:40:35"
+}

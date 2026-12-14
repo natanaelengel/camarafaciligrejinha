@@ -1,0 +1,87 @@
+{
+  "id": 95476,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95476",
+  "titulo": "PDP 064/2025 - Solicita à Secretaria de Obras o reparo dos buracos na Rua Lili Kunst, próximo ao nº 182.",
+  "sigla": "PDP",
+  "numero": 64,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras o reparo dos buracos na Rua Lili Kunst, próximo ao nº 182.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-17",
+  "ultima_movimentacao": "2025-02-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16499.mp4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16544.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16652.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-17",
+      "texto": "Cadastrado no Sistema em: 17/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554771&md5=e482958f8ee56f70eb51f1e25fc5de73",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16499.mp4"
+      ]
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Protocolado em: 17/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16544.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16652.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:01"
+}

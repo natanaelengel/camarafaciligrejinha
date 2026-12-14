@@ -1,0 +1,72 @@
+{
+  "id": 1383,
+  "url": "https://igrejinha.rs.leg.br/plenaria/visualizar/id/1383/?42o-reuniao-ordinaria.html",
+  "titulo": "42º Reunião Ordinária",
+  "tipo": "Reunião Ordinária",
+  "numero": 42,
+  "data": "2025-11-19",
+  "hora_inicial": "17h",
+  "hora_final": "18h29min",
+  "pauta_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19737/pauta_da_42_reunio.pdf",
+  "ata_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19745/ata_042.pdf",
+  "video": "https://www.youtube.com/embed/GR_8q9L54hI",
+  "presencas": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neimar Luiz Parreira",
+      "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    }
+  ],
+  "presentes_resumo": "9/9",
+  "legislatura": "2025-2028",
+  "coletado_em": "2026-12-10T11:39:25"
+}

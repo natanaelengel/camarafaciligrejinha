@@ -1,0 +1,64 @@
+{
+  "id": 96616,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96616",
+  "titulo": "REQ 926/2025 - Solicita à Mesa Diretora que seja realizada Sessão Solene alusiva aos 20 anos do Corpo de Bombeiros Voluntários de Igrejinha no dia 17 de novembro.",
+  "sigla": "REQ",
+  "numero": 926,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora que seja realizada Sessão Solene alusiva aos 20 anos do Corpo de Bombeiros Voluntários de Igrejinha no dia 17 de novembro.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-09-04",
+  "ultima_movimentacao": "2025-09-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561334&md5=d9d92fa23222e8477457a1543924d84f"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-04",
+      "texto": "Cadastrado no Sistema em: 04/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561334&md5=d9d92fa23222e8477457a1543924d84f"
+      ]
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Protocolado em: 05/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Apreciação em Plenário em: 09/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Retirado via Ofício: plenário por autor",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por autor",
+  "situacao_data": "2025-09-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:50:57"
+}

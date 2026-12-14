@@ -1,0 +1,70 @@
+{
+  "id": 97106,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97106",
+  "titulo": "ME 082/2025 - Mensagem Modificativa 082 ao PL 094/25, que Dispõe sobre o Plano de Custeio do Regime Próprio de Previdência Social dos Servidores Efetivos do Município de Igrejinha.",
+  "sigla": "ME",
+  "numero": 82,
+  "ano": 2025,
+  "ementa": "Mensagem Modificativa 082 ao PL 094/25, que Dispõe sobre o Plano de Custeio do Regime Próprio de Previdência Social dos Servidores Efetivos do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2025-12-23",
+  "ultima_movimentacao": "2025-12-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19601.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-23",
+      "texto": "Cadastrado no Sistema em: 23/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19601.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Protocolado em: 23/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Apreciação em Plenário em: 23/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Apreciação em Plenário em: 23/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Aprovado por 7X1",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por 7X1",
+  "situacao_data": "2025-12-23",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": "7x1",
+  "datas_plenario": [
+    "2025-12-23",
+    "2025-12-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:28:47"
+}

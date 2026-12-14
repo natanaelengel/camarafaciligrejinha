@@ -1,0 +1,70 @@
+{
+  "id": 95751,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95751",
+  "titulo": "PV 017/2025 - Institui a Política Municipal de Inovação de Igrejinha, cria o Sistema Municipal de Inovação, estabelece incentivos e mecanismos de fomento à inovação e à pesquisa científica e tecnológica, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 17,
+  "ano": 2025,
+  "ementa": "Institui a Política Municipal de Inovação de Igrejinha, cria o Sistema Municipal de Inovação, estabelece incentivos e mecanismos de fomento à inovação e à pesquisa científica e tecnológica, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-03-31",
+  "ultima_movimentacao": "2025-05-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16988.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-31",
+      "texto": "Cadastrado no Sistema em: 31/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556344&md5=6d48926d0cb7a34beecf7803fe01816b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16988.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Protocolado em: 01/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Retirado via Ofícios: Req. 415/25 e Req. 415/25 por autor",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 415/25 e Req. 415/25 por autor",
+  "situacao_data": "2025-05-07",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:29:34"
+}

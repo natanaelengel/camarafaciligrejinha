@@ -1,0 +1,64 @@
+{
+  "id": 97293,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97293",
+  "titulo": "REQ 160/2026 - Requer envio de ofício à Secretaria de Planejamento, para que notifiquem o proprietário do terreno localizado na esquina das Ruas Pedro Trott e Fritz Robinson, a fim de que sejam adotadas as medidas cabíveis para a limpeza do local.",
+  "sigla": "REQ",
+  "numero": 160,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à Secretaria de Planejamento, para que notifiquem o proprietário do terreno localizado na esquina das Ruas Pedro Trott e Fritz Robinson, a fim de que sejam adotadas as medidas cabíveis para a limpeza do local.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-02-09",
+  "ultima_movimentacao": "2026-02-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565226&md5=08393762c3e1d3e50d576b3c2ee95436"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-09",
+      "texto": "Cadastrado no Sistema em: 09/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565226&md5=08393762c3e1d3e50d576b3c2ee95436"
+      ]
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Protocolado em: 09/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Retirado via Ofício: plenário por Maxwel de Matos",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por Maxwel de Matos",
+  "situacao_data": "2026-02-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:20:11"
+}

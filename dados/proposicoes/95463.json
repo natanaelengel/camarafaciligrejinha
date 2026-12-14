@@ -1,0 +1,87 @@
+{
+  "id": 95463,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95463",
+  "titulo": "PDP 055/2025 - Solicita ao Executivo que providencie a reparação das margens do arroio localizado em frente à casa 266, na Rua Albino Meinhart, Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 55,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a reparação das margens do arroio localizado em frente à casa 266, na Rua Albino Meinhart, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-16",
+  "ultima_movimentacao": "2025-02-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16467.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16540.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16648.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-16",
+      "texto": "Cadastrado no Sistema em: 16/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554682&md5=7207ea8df022bdbd46a1e7f16f79ce96",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16467.jpeg"
+      ]
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Protocolado em: 17/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16540.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16648.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:39"
+}

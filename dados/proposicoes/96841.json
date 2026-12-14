@@ -1,0 +1,141 @@
+{
+  "id": 96841,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96841",
+  "titulo": "PL 080/2025 - Altera dispositivo na Lei nº 3.898, de 31 de julho de 2007 que “Dispõe sobre a implantação do Plano de Carreira, estabelece o Quadro de Cargos, Remunerações e Funções Públicas do Município.”",
+  "sigla": "PL",
+  "numero": 80,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei nº 3.898, de 31 de julho de 2007 que “Dispõe sobre a implantação do Plano de Carreira, estabelece o Quadro de Cargos, Remunerações e Funções Públicas do Município.”",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-10-16",
+  "ultima_movimentacao": "2025-12-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19029.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19094.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19095.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19096.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19097.docx"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/19445.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-16",
+      "texto": "Cadastrado no Sistema em: 16/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19029.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Protocolado em: 16/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562833&md5=0f038086584e1ef69892f2d582319d82",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19094.docx"
+      ]
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Encaminhado à",
+      "links": []
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19095.docx"
+      ]
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19096.docx"
+      ]
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19097.docx"
+      ]
+    },
+    {
+      "data": "2025-10-28",
+      "texto": "Apreciação em Plenário em: 28/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": []
+    },
+    {
+      "data": "2025-12-04",
+      "texto": "Sancionado em: 04/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19445.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 04/11/2025",
+  "situacao_data": "2025-12-04",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21",
+    "2025-10-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:56"
+}

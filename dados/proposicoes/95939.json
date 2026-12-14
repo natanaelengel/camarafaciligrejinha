@@ -1,0 +1,87 @@
+{
+  "id": 95939,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95939",
+  "titulo": "IND 422/2025 - Sugere ao Executivo que envie Projeto de Lei que institua a ‘Política Municipal de Inovação de Igrejinha, cria o Sistema Municipal de Inovação, estabelece incentivos e mecanismos de fomento à inovação e à pesquisa científica e tecnológica’.",
+  "sigla": "IND",
+  "numero": 422,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que envie Projeto de Lei que institua a ‘Política Municipal de Inovação de Igrejinha, cria o Sistema Municipal de Inovação, estabelece incentivos e mecanismos de fomento à inovação e à pesquisa científica e tecnológica’.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-30",
+  "ultima_movimentacao": "2025-05-19",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17374.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17384.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17494.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-30",
+      "texto": "Cadastrado no Sistema em: 30/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557466&md5=79a4e87285126be160657d63032d3aaa",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17374.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Protocolado em: 30/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17384.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-19",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17494.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-06",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-05"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:21:07"
+}

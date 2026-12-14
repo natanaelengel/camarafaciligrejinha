@@ -1,0 +1,87 @@
+{
+  "id": 97049,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97049",
+  "titulo": "PDP 1234/2025 - Solicita ao Executivo a limpeza do terreno localizado nos fundos da Escola Princesa Isabel, no Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 1234,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a limpeza do terreno localizado nos fundos da Escola Princesa Isabel, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-12-11",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19491.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19585.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19646.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-11",
+      "texto": "Cadastrado no Sistema em: 11/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563996&md5=a25abc9355b6312d181f567a6514844f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19491.jpeg"
+      ]
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Protocolado em: 11/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Apreciação em Plenário em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19585.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19646.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:31:35"
+}

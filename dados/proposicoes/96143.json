@@ -1,0 +1,86 @@
+{
+  "id": 96143,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96143",
+  "titulo": "REQ 574/2025 - Requer envio de ofício à RGE, solicitando a retirada dos fios soltos e/ou arrebentados em postes localizados na Rua Pedro Kehl, Bairro Viaduto, nas proximidades do Supermercado Strutzki.",
+  "sigla": "REQ",
+  "numero": 574,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício à RGE, solicitando a retirada dos fios soltos e/ou arrebentados em postes localizados na Rua Pedro Kehl, Bairro Viaduto, nas proximidades do Supermercado Strutzki.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-06-16",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558587&md5=873ae21dd48f2a1a5e064955a165ece8"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17811.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18748.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558587&md5=873ae21dd48f2a1a5e064955a165ece8"
+      ]
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Protocolado em: 17/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17811.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18748.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:10"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 98462,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98462",
+  "titulo": "IND 1020/2026 - Sugere ao Executivo realizar a pavimentação asfáltica de toda a extensão da Rua Elvira Sohne, Bairro Saibreira II.",
+  "sigla": "IND",
+  "numero": 1020,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar a pavimentação asfáltica de toda a extensão da Rua Elvira Sohne, Bairro Saibreira II.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-10-26",
+  "ultima_movimentacao": "2026-12-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572385&md5=db96a35f6fd8b140a99e3d18d5ee4abe"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22215.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22502.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-26",
+      "texto": "Cadastrado no Sistema em: 26/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572385&md5=db96a35f6fd8b140a99e3d18d5ee4abe"
+      ]
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Protocolado em: 28/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22215.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22502.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:28:02"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97565,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97565",
+  "titulo": "VC 355/2026 - Ao grupo Legendários Vale do Paranhana, pela inspiradora subida ao Monte da Fé realizada na Sexta-Feira Santa.",
+  "sigla": "VC",
+  "numero": 355,
+  "ano": 2026,
+  "ementa": "Ao grupo Legendários Vale do Paranhana, pela inspiradora subida ao Monte da Fé realizada na Sexta-Feira Santa.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-04-06",
+  "ultima_movimentacao": "2026-04-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567023&md5=bee76b50593fc2a55fe2e299664e94ec"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20473.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-06",
+      "texto": "Cadastrado no Sistema em: 06/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567023&md5=bee76b50593fc2a55fe2e299664e94ec"
+      ]
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Protocolado em: 06/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20473.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:08:20"
+}

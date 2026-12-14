@@ -1,0 +1,72 @@
+{
+  "id": 1355,
+  "url": "https://igrejinha.rs.leg.br/plenaria/visualizar/id/1355/?16o-reuniao-ordinaria.html",
+  "titulo": "16º Reunião Ordinária",
+  "tipo": "Reunião Ordinária",
+  "numero": 16,
+  "data": "2025-05-19",
+  "hora_inicial": "19h",
+  "hora_final": "21h24min",
+  "pauta_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19467/pauta_da_16_reunio.pdf",
+  "ata_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19468/ATA_16.pdf",
+  "video": "https://www.youtube.com/embed/kq3dRAVshzM",
+  "presencas": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neimar Luiz Parreira",
+      "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    }
+  ],
+  "presentes_resumo": "9/9",
+  "legislatura": "2025-2028",
+  "coletado_em": "2026-12-10T11:43:43"
+}

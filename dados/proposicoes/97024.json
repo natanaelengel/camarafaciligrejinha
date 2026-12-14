@@ -1,0 +1,77 @@
+{
+  "id": 97024,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97024",
+  "titulo": "PV 070/2025 - Reconhece como serviço essencial os serviços civis e auxiliares de combate ao fogo, prevenção de incêndios e atividades de defesa civil prestados pelos Bombeiros Voluntários no Município de Igrejinha/RS.",
+  "sigla": "PV",
+  "numero": 70,
+  "ano": 2025,
+  "ementa": "Reconhece como serviço essencial os serviços civis e auxiliares de combate ao fogo, prevenção de incêndios e atividades de defesa civil prestados pelos Bombeiros Voluntários no Município de Igrejinha/RS.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-12-05",
+  "ultima_movimentacao": "2026-12-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19458.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-05",
+      "texto": "Cadastrado no Sistema em: 05/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563816&md5=00d68306739e7f6a632658be657125a7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19458.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Protocolado em: 05/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Emenda por Ver. Maxwel Luis de Matos em: 13/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98018"
+      ]
+    },
+    {
+      "data": "2026-12-03",
+      "texto": "Retirado",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado",
+  "situacao_data": "2026-12-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:32:48"
+}

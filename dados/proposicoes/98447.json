@@ -1,0 +1,86 @@
+{
+  "id": 98447,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98447",
+  "titulo": "PDP 1010/2026 - Solicita ao Executivo patrolamento e ensaibramento na Estrada Frederico Fülber, Localidade de Morro Mico.",
+  "sigla": "PDP",
+  "numero": 1010,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo patrolamento e ensaibramento na Estrada Frederico Fülber, Localidade de Morro Mico.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-22",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572334&md5=6a094ec99548c0f19d2532f4ff304d37"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22186.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22448.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-22",
+      "texto": "Cadastrado no Sistema em: 22/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572334&md5=6a094ec99548c0f19d2532f4ff304d37"
+      ]
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Protocolado em: 23/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22186.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22448.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:28:43"
+}

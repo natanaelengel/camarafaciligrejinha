@@ -1,0 +1,86 @@
+{
+  "id": 95646,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95646",
+  "titulo": "PDP 196/2025 - Solicita ao Executivo que providencie a avaliação das condições da passarela que liga a Rua da Independência com a Rua Arlindo Geis.",
+  "sigla": "PDP",
+  "numero": 196,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a avaliação das condições da passarela que liga a Rua da Independência com a Rua Arlindo Geis.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-03-14",
+  "ultima_movimentacao": "2025-04-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555785&md5=bb5f9fed80a1e96594d6636d0c6fc37e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16846.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17045.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-14",
+      "texto": "Cadastrado no Sistema em: 14/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555785&md5=bb5f9fed80a1e96594d6636d0c6fc37e"
+      ]
+    },
+    {
+      "data": "2025-03-14",
+      "texto": "Protocolado em: 14/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-14",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16846.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17045.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-18",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:34:02"
+}

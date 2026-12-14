@@ -1,0 +1,70 @@
+{
+  "id": 97763,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97763",
+  "titulo": "PV 033/2026 - Altera a Lei Municipal nº 5225/2019 referente a coleta de resíduos volumosos e entulhos.",
+  "sigla": "PV",
+  "numero": 33,
+  "ano": 2026,
+  "ementa": "Altera a Lei Municipal nº 5225/2019 referente a coleta de resíduos volumosos e entulhos.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-05-11",
+  "ultima_movimentacao": "2026-07-20",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20764.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-11",
+      "texto": "Cadastrado no Sistema em: 11/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568110&md5=6f8648bf2dd13c3023fbfc4408fadb2c",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20764.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Protocolado em: 11/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Retirado via Ofícios: Req. 694 e Req. 694 por Douglas Percoski",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 694 e Req. 694 por Douglas Percoski",
+  "situacao_data": "2026-07-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:59:39"
+}

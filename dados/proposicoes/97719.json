@@ -1,0 +1,75 @@
+{
+  "id": 97719,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97719",
+  "titulo": "VC 467/2026 - Ao Grupo de Idosos Flor da Esperança, pelos seus 38 anos de história, dedicação e contribuição à nossa comunidade.",
+  "sigla": "VC",
+  "numero": 467,
+  "ano": 2026,
+  "ementa": "Ao Grupo de Idosos Flor da Esperança, pelos seus 38 anos de história, dedicação e contribuição à nossa comunidade.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-04-28",
+  "ultima_movimentacao": "2026-05-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567764&md5=0206098c361dc56ec4b71cb1a08ef119"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20740.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-28",
+      "texto": "Cadastrado no Sistema em: 28/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567764&md5=0206098c361dc56ec4b71cb1a08ef119"
+      ]
+    },
+    {
+      "data": "2026-04-30",
+      "texto": "Protocolado em: 30/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-05-07",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20740.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:01:32"
+}

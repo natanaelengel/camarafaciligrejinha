@@ -1,0 +1,86 @@
+{
+  "id": 98215,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98215",
+  "titulo": "PDP 819/2026 - Solicita ao Executivo o desassoreamento do arroio localizado nas proximidades da Empresa Nino Viagens, Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 819,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o desassoreamento do arroio localizado nas proximidades da Empresa Nino Viagens, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-08-18",
+  "ultima_movimentacao": "2026-09-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570742&md5=be4553e6d3b0c6925b1f7b02ee8d7eb9"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21703.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21942.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-18",
+      "texto": "Cadastrado no Sistema em: 18/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570742&md5=be4553e6d3b0c6925b1f7b02ee8d7eb9"
+      ]
+    },
+    {
+      "data": "2026-08-20",
+      "texto": "Protocolado em: 20/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-26",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-26",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21703.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21942.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-25"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:39:44"
+}

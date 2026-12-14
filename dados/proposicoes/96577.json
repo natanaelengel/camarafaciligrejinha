@@ -1,0 +1,152 @@
+{
+  "id": 96577,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96577",
+  "titulo": "PL 067/2025 - Aprova o Plano Municipal de Saneamento Básico de Igrejinha/RS.",
+  "sigla": "PL",
+  "numero": 67,
+  "ano": 2025,
+  "ementa": "Aprova o Plano Municipal de Saneamento Básico de Igrejinha/RS.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-08-28",
+  "ultima_movimentacao": "2026-04-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18522.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19934.docx"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/20176.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/20177.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/20414.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-28",
+      "texto": "Cadastrado no Sistema em: 28/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18522.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Protocolado em: 28/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-03",
+      "texto": "Emenda por Ver. Atila Rodrigo de Souza em: 03/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96891"
+      ]
+    },
+    {
+      "data": "2025-11-13",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 13/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96951"
+      ]
+    },
+    {
+      "data": "2025-12-01",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 01/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96998"
+      ]
+    },
+    {
+      "data": "2026-02-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565768&md5=1cb788b50c123f1c2500848eac68e8c0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19934.docx"
+      ]
+    },
+    {
+      "data": "2026-02-23",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-02",
+      "texto": "Apreciação em Plenário em: 03/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Aprovado por unanimidade com emendas",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20176.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20177.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-02",
+      "texto": "Sancionado em: 19/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20414.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 19/03/2026",
+  "situacao_data": "2026-04-02",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02",
+    "2026-02-23",
+    "2026-03-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:52:46"
+}

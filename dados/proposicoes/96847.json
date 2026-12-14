@@ -1,0 +1,134 @@
+{
+  "id": 96847,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96847",
+  "titulo": "PS 013/2025 - Substitutivo 013 ao PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "PS",
+  "numero": 13,
+  "ano": 2025,
+  "ementa": "Substitutivo 013 ao PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2025-10-20",
+  "ultima_movimentacao": "2026-02-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19033.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19216.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19217.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19218.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19272.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-20",
+      "texto": "Cadastrado no Sistema em: 20/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19033.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Protocolado em: 20/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563220&md5=974f7ae206db262eb143f1e5b6031e79",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19216.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19217.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19218.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-11-13",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19272.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Vetado por Executivo Municipal em: 03/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97007"
+      ]
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Vetado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id="
+      ]
+    }
+  ],
+  "situacao": "vetada",
+  "situacao_texto": "Vetado",
+  "situacao_data": "2026-02-25",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21",
+    "2025-11-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:41"
+}

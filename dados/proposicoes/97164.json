@@ -1,0 +1,86 @@
+{
+  "id": 97164,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97164",
+  "titulo": "PINF 058/2026 - Solicita informações ao Poder Executivo acerca dos contratos emergenciais de professores e dos critérios adotados para a escolha de quais profissionais permanecem em exercício.",
+  "sigla": "PINF",
+  "numero": 58,
+  "ano": 2026,
+  "ementa": "Solicita informações ao Poder Executivo acerca dos contratos emergenciais de professores e dos critérios adotados para a escolha de quais profissionais permanecem em exercício.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-01-15",
+  "ultima_movimentacao": "2026-03-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564472&md5=6b7072d8785ef246acb3de953c5bd39b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19760.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20096.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-01-15",
+      "texto": "Cadastrado no Sistema em: 15/01/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564472&md5=6b7072d8785ef246acb3de953c5bd39b"
+      ]
+    },
+    {
+      "data": "2026-01-26",
+      "texto": "Protocolado em: 26/01/2026",
+      "links": []
+    },
+    {
+      "data": "2026-01-26",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19760.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20096.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:26:03"
+}

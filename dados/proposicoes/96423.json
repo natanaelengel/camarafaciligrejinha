@@ -1,0 +1,75 @@
+{
+  "id": 96423,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96423",
+  "titulo": "VC 790/2025 - Ao jovem Igrejinhense Kauã Ávila, por conquistar o título de Campeão Brasileiro de Bolão na categoria Juniores, durante o Campeonato Brasileiro de Juniores de Bolão.",
+  "sigla": "VC",
+  "numero": 790,
+  "ano": 2025,
+  "ementa": "Ao jovem Igrejinhense Kauã Ávila, por conquistar o título de Campeão Brasileiro de Bolão na categoria Juniores, durante o Campeonato Brasileiro de Juniores de Bolão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-08-05",
+  "ultima_movimentacao": "2025-08-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560243&md5=537da4ab17f34889d18f511c69531945"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18338.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-05",
+      "texto": "Cadastrado no Sistema em: 05/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560243&md5=537da4ab17f34889d18f511c69531945"
+      ]
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Protocolado em: 06/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18338.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-12",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:26"
+}

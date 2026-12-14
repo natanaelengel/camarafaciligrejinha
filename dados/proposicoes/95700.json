@@ -1,0 +1,64 @@
+{
+  "id": 95700,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95700",
+  "titulo": "REQ 236/2025 - Solicita à Mesa Diretora a retirada do PLL 008/25.",
+  "sigla": "REQ",
+  "numero": 236,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a retirada do PLL 008/25.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-03-21",
+  "ultima_movimentacao": "2025-03-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556049&md5=9a128e644178b59afa8a59f78df617f8"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-21",
+      "texto": "Cadastrado no Sistema em: 21/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556049&md5=9a128e644178b59afa8a59f78df617f8"
+      ]
+    },
+    {
+      "data": "2025-03-21",
+      "texto": "Protocolado em: 21/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-21",
+      "texto": "Apreciação em Plenário em: 24/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:31:46"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95526,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95526",
+  "titulo": "IND 101/2025 - Sugere ao Executivo que estude a possibilidade de realizar a pavimentação asfáltica das Ruas Caldas Júnior e José de Anchieta, bem como, de sua travessa Rua Jorge Wallauer, no Bairro Centro.",
+  "sigla": "IND",
+  "numero": 101,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de realizar a pavimentação asfáltica das Ruas Caldas Júnior e José de Anchieta, bem como, de sua travessa Rua Jorge Wallauer, no Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-27",
+  "ultima_movimentacao": "2025-03-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555070&md5=fb6931a31a800f5ea6247e8a42607d25"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16752.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16902.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-27",
+      "texto": "Cadastrado no Sistema em: 27/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555070&md5=fb6931a31a800f5ea6247e8a42607d25"
+      ]
+    },
+    {
+      "data": "2025-01-29",
+      "texto": "Protocolado em: 29/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-29",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16752.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16902.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-06",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:39:36"
+}

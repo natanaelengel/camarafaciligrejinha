@@ -1,0 +1,86 @@
+{
+  "id": 95452,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95452",
+  "titulo": "PDP 044/2025 - Solicita ao Executivo que providencie a recolocação das lixeiras na Rua da Independência, nº 116, Bairro Centro.",
+  "sigla": "PDP",
+  "numero": 44,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a recolocação das lixeiras na Rua da Independência, nº 116, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-13",
+  "ultima_movimentacao": "2025-02-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554612&md5=823fc43433fccf6a2003ec53a2f0fc49"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16535.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16643.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-13",
+      "texto": "Cadastrado no Sistema em: 13/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554612&md5=823fc43433fccf6a2003ec53a2f0fc49"
+      ]
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Protocolado em: 16/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16535.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16643.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:43:07"
+}

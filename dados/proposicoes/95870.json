@@ -1,0 +1,75 @@
+{
+  "id": 95870,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95870",
+  "titulo": "VP 367/2025 - Aos familiares de Wanderlei Fernando Laufer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 367,
+  "ano": 2025,
+  "ementa": "Aos familiares de Wanderlei Fernando Laufer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-04-22",
+  "ultima_movimentacao": "2025-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557033&md5=d49f9a274e4ad45c5b819fcdf65a3be2"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17345.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-22",
+      "texto": "Cadastrado no Sistema em: 22/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557033&md5=d49f9a274e4ad45c5b819fcdf65a3be2"
+      ]
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Protocolado em: 23/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17345.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:24:07"
+}

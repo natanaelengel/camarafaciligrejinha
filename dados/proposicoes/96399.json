@@ -1,0 +1,127 @@
+{
+  "id": 96399,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96399",
+  "titulo": "PV 037/2025 - Altera dispositivo na Lei Municipal nº 5.794, de 15 de julho de 2025, que “Denomina Praça Pública no Bairro Bom Pastor”.",
+  "sigla": "PV",
+  "numero": 37,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei Municipal nº 5.794, de 15 de julho de 2025, que “Denomina Praça Pública no Bairro Bom Pastor”.",
+  "autores": [
+    {
+      "nome": "Bancada do Progressistas",
+      "partido": "PP",
+      "tipo": "bancada",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-01",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18232.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560426&md5=3b4593f7604b5ef76514c9e8066cbeb0"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18344.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18931.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-01",
+      "texto": "Cadastrado no Sistema em: 01/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560102&md5=94bd6d59792bddac6b5f2a55449ec677",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18232.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Protocolado em: 01/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-11",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560426&md5=3b4593f7604b5ef76514c9e8066cbeb0"
+      ]
+    },
+    {
+      "data": "2025-08-11",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18344.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 14/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18931.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 14/08/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04",
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:00:28"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95474,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95474",
+  "titulo": "IND 062/2025 - Sugere ao Executivo que verifique a possibilidade de subsidiar com algum auxílio os alunos que cursam ensino médio/técnico em escolas públicas de outros municípios, como IFRS, IFSUL, Cimol, entre outras.",
+  "sigla": "IND",
+  "numero": 62,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que verifique a possibilidade de subsidiar com algum auxílio os alunos que cursam ensino médio/técnico em escolas públicas de outros municípios, como IFRS, IFSUL, Cimol, entre outras.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-17",
+  "ultima_movimentacao": "2025-02-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554769&md5=b3665014650222122edab807d0ef21b0"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16531.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16640.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-17",
+      "texto": "Cadastrado no Sistema em: 17/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554769&md5=b3665014650222122edab807d0ef21b0"
+      ]
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Protocolado em: 17/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16531.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16640.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:07"
+}

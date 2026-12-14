@@ -1,0 +1,98 @@
+{
+  "id": 98045,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98045",
+  "titulo": "PDP 703/2026 - Solicitam ao Executivo a limpeza do bueiro, bem como a extensão da rede de tubulação pluvial na Estrada Lotar Michaelsen, próximo ao número 915.",
+  "sigla": "PDP",
+  "numero": 703,
+  "ano": 2026,
+  "ementa": "Solicitam ao Executivo a limpeza do bueiro, bem como a extensão da rede de tubulação pluvial na Estrada Lotar Michaelsen, próximo ao número 915.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-20",
+  "ultima_movimentacao": "2026-08-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569780&md5=263faee586521b6d1dd66539c9864eff"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21365.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21662.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-20",
+      "texto": "Cadastrado no Sistema em: 20/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569780&md5=263faee586521b6d1dd66539c9864eff"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21365.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21662.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:47:18"
+}

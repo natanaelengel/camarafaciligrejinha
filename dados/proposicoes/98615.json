@@ -1,0 +1,75 @@
+{
+  "id": 98615,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98615",
+  "titulo": "IND 1139/2026 - Sugere ao Executivo providenciar os reparos necessários no consultório odontológico da Unidade Básica de Saúde do Bairro Vila Nova.",
+  "sigla": "IND",
+  "numero": 1139,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo providenciar os reparos necessários no consultório odontológico da Unidade Básica de Saúde do Bairro Vila Nova.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-11-30",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573283&md5=19bb1b0d116c88bc1ece03b59307e272"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22458.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-30",
+      "texto": "Cadastrado no Sistema em: 30/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573283&md5=19bb1b0d116c88bc1ece03b59307e272"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Protocolado em: 30/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22458.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-12-02",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:26"
+}

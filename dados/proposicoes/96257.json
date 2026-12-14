@@ -1,0 +1,75 @@
+{
+  "id": 96257,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96257",
+  "titulo": "REQ 671/2025 - Requer envio de ofício à Secretaria de Planejamento, para que encaminhe à concessionária RGE uma solicitação de religamento da energia elétrica na Praça Venilda Hiller dos Santos, localizada no Loteamento Cohab.",
+  "sigla": "REQ",
+  "numero": 671,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício à Secretaria de Planejamento, para que encaminhe à concessionária RGE uma solicitação de religamento da energia elétrica na Praça Venilda Hiller dos Santos, localizada no Loteamento Cohab.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-07-04",
+  "ultima_movimentacao": "2025-07-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559178&md5=337ed7576357320071975779eb64d0fa"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17907.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-04",
+      "texto": "Cadastrado no Sistema em: 04/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559178&md5=337ed7576357320071975779eb64d0fa"
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "texto": "Protocolado em: 04/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-04",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17907.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:07:03"
+}

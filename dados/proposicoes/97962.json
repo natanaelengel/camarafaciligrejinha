@@ -1,0 +1,75 @@
+{
+  "id": 97962,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97962",
+  "titulo": "VP 635/2026 - Aos familiares de Ricardo Paulo Hoppen, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 635,
+  "ano": 2026,
+  "ementa": "Aos familiares de Ricardo Paulo Hoppen, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-07-03",
+  "ultima_movimentacao": "2026-07-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569351&md5=e98ffc97ff06fc6fa887609f3a602df8"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21239.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-03",
+      "texto": "Cadastrado no Sistema em: 03/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569351&md5=e98ffc97ff06fc6fa887609f3a602df8"
+      ]
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Protocolado em: 06/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21239.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:50:58"
+}

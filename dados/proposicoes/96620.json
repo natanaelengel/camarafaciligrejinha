@@ -1,0 +1,86 @@
+{
+  "id": 96620,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96620",
+  "titulo": "PINF 933/2025 - Questiona ao Executivo se pretende fazer alguma ampliação na UBS Lajeadinho ou a construção de uma nova sede nessa localidade",
+  "sigla": "PINF",
+  "numero": 933,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo se pretende fazer alguma ampliação na UBS Lajeadinho ou a construção de uma nova sede nessa localidade",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-09-04",
+  "ultima_movimentacao": "2025-09-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561338&md5=437ed074e8184aa9491ffa148f3d79b6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18639.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18817.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-04",
+      "texto": "Cadastrado no Sistema em: 04/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561338&md5=437ed074e8184aa9491ffa148f3d79b6"
+      ]
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Protocolado em: 05/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Apreciação em Plenário em: 09/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18639.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18817.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:50:46"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97002,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97002",
+  "titulo": "MOC 1197/2025 - Moção de Repúdio à decisão do Governo do Estado do Rio Grande do Sul de autorizar a instalação de 23 novas praças de pedágios no sistema free flow nas rodovias que compõem o Bloco 1 da Concessão de Rodovias.",
+  "sigla": "MOC",
+  "numero": 1197,
+  "ano": 2025,
+  "ementa": "Moção de Repúdio à decisão do Governo do Estado do Rio Grande do Sul de autorizar a instalação de 23 novas praças de pedágios no sistema free flow nas rodovias que compõem o Bloco 1 da Concessão de Rodovias.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2025-12-02",
+  "ultima_movimentacao": "2025-12-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563663&md5=881ea70c68a48a8e5f9b314e41b7d284"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19416.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-02",
+      "texto": "Cadastrado no Sistema em: 02/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563663&md5=881ea70c68a48a8e5f9b314e41b7d284"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Protocolado em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19416.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-12-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:33:49"
+}

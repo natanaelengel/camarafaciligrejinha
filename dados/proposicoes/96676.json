@@ -1,0 +1,70 @@
+{
+  "id": 96676,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96676",
+  "titulo": "REQ 972/2025 - Solicitam à Mesa Diretora que seja realizada Sessão Solene alusiva aos 20 anos do Corpo de Bombeiros Voluntários de Igrejinha no dia 17 de novembro.",
+  "sigla": "REQ",
+  "numero": 972,
+  "ano": 2025,
+  "ementa": "Solicitam à Mesa Diretora que seja realizada Sessão Solene alusiva aos 20 anos do Corpo de Bombeiros Voluntários de Igrejinha no dia 17 de novembro.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-09-12",
+  "ultima_movimentacao": "2025-09-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561615&md5=3b82af1819cf7676ba4bdb7355b5a114"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-12",
+      "texto": "Cadastrado no Sistema em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561615&md5=3b82af1819cf7676ba4bdb7355b5a114"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Protocolado em: 15/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:22"
+}

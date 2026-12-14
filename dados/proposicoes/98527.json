@@ -1,0 +1,93 @@
+{
+  "id": 98527,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98527",
+  "titulo": "VC 1074/2026 - À Sociedade 10 de Novembro, pela passagem de seus 86 anos de fundação.",
+  "sigla": "VC",
+  "numero": 1074,
+  "ano": 2026,
+  "ementa": "À Sociedade 10 de Novembro, pela passagem de seus 86 anos de fundação.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-11-10",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572713&md5=a7c7f112aedd23746ce06a3df05021d0"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22333.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-10",
+      "texto": "Cadastrado no Sistema em: 10/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572713&md5=a7c7f112aedd23746ce06a3df05021d0"
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Protocolado em: 13/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22333.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:22"
+}

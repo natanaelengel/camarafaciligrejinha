@@ -1,0 +1,86 @@
+{
+  "id": 96952,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96952",
+  "titulo": "PINF 1170/2025 - Solicita ao Executivo que envie cópia das planilhas de quilometragem dos veículos das empresas terceirizadas que prestam serviço de transporte de pacientes para a Secretaria de Saúde, do período de 11/03/25 a 30/10/25.",
+  "sigla": "PINF",
+  "numero": 1170,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que envie cópia das planilhas de quilometragem dos veículos das empresas terceirizadas que prestam serviço de transporte de pacientes para a Secretaria de Saúde, do período de 11/03/25 a 30/10/25.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-11-13",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563279&md5=5be14b995f0943f2ef1135fcdead38ea"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19337.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19468.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-13",
+      "texto": "Cadastrado no Sistema em: 13/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563279&md5=5be14b995f0943f2ef1135fcdead38ea"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19337.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19468.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:36:06"
+}

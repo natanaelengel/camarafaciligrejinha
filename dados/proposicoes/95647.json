@@ -1,0 +1,76 @@
+{
+  "id": 95647,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95647",
+  "titulo": "REQ 197/2025 - Solicita envio de ofício ao COMTRA, requerendo que seja estudada a possibilidade de colocar uma placa que limite o tempo de estacionamento em frente ao estabelecimento comercial TOP CELL e no Centro de Atendimento da UNIMED.",
+  "sigla": "REQ",
+  "numero": 197,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, requerendo que seja estudada a possibilidade de colocar uma placa que limite o tempo de estacionamento em frente ao estabelecimento comercial TOP CELL e no Centro de Atendimento da UNIMED.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-03-14",
+  "ultima_movimentacao": "2025-03-18",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16806.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16845.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-14",
+      "texto": "Cadastrado no Sistema em: 14/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555786&md5=ff51df2c72ff8e19707ed3e71b2c2264",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16806.jpeg"
+      ]
+    },
+    {
+      "data": "2025-03-14",
+      "texto": "Protocolado em: 14/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-14",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16845.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-18",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:33:59"
+}

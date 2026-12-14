@@ -1,0 +1,64 @@
+{
+  "id": 98422,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98422",
+  "titulo": "REQ 987/2026 - Apresenta justificativa da sua ausência na reunião das comissões realizada na quinta-feira, dia 08 de outubro de 2026.",
+  "sigla": "REQ",
+  "numero": 987,
+  "ano": 2026,
+  "ementa": "Apresenta justificativa da sua ausência na reunião das comissões realizada na quinta-feira, dia 08 de outubro de 2026.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-10-13",
+  "ultima_movimentacao": "2026-10-20",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572138&md5=4677b8145af505e9815e50912ed15f3b"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-13",
+      "texto": "Cadastrado no Sistema em: 13/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572138&md5=4677b8145af505e9815e50912ed15f3b"
+      ]
+    },
+    {
+      "data": "2026-10-15",
+      "texto": "Protocolado em: 15/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-15",
+      "texto": "Apreciação em Plenário em: 19/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-20",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-10-20",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:29:55"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 98631,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98631",
+  "titulo": "REQ 1146/2026 - Solicita à Mesa Diretora a retirada do Projeto de Lei do Legislativo n° 070/25.",
+  "sigla": "REQ",
+  "numero": 1146,
+  "ano": 2026,
+  "ementa": "Solicita à Mesa Diretora a retirada do Projeto de Lei do Legislativo n° 070/25.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-12-03",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573411&md5=60e2f37659e06d025ef8d53564983964"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-03",
+      "texto": "Cadastrado no Sistema em: 03/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573411&md5=60e2f37659e06d025ef8d53564983964"
+      ]
+    },
+    {
+      "data": "2026-12-04",
+      "texto": "Protocolado em: 04/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-04",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-12-09",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:20:48"
+}

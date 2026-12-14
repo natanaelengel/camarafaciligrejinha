@@ -1,0 +1,86 @@
+{
+  "id": 98036,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98036",
+  "titulo": "PDP 690/2026 - Solicita ao Executivo a pintura da passarela localizada no Bairro Figueira, junto à Prainha do Juca.",
+  "sigla": "PDP",
+  "numero": 690,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a pintura da passarela localizada no Bairro Figueira, junto à Prainha do Juca.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-17",
+  "ultima_movimentacao": "2026-08-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569757&md5=31dd1d8c6ccb674caa03ce98e098fe72"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21371.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21668.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-17",
+      "texto": "Cadastrado no Sistema em: 17/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569757&md5=31dd1d8c6ccb674caa03ce98e098fe72"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21371.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21668.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:47:42"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 98203,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98203",
+  "titulo": "IND 810/2026 - Sugere ao Executivo que estude a possibilidade de criar e implantar Programa Municipal de Proteção e Defesa do Consumidor – PROCON Municipal de Igrejinha.",
+  "sigla": "IND",
+  "numero": 810,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de criar e implantar Programa Municipal de Proteção e Defesa do Consumidor – PROCON Municipal de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-08-17",
+  "ultima_movimentacao": "2026-09-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570675&md5=5d95e60f62b7967d9561ed2e4cca3cea"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21621.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21885.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-17",
+      "texto": "Cadastrado no Sistema em: 17/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570675&md5=5d95e60f62b7967d9561ed2e4cca3cea"
+      ]
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Protocolado em: 17/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21621.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21885.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:40:15"
+}

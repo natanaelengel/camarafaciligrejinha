@@ -1,0 +1,110 @@
+{
+  "id": 96912,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96912",
+  "titulo": "VTT 004/2025 - Veto 004 ao Substitutivo 011 do PLL 052/25, que Institui o Dia do CAC – Caçador, Atirador e Colecionador no âmbito do Município de Igrejinha e dá outras providências.",
+  "sigla": "VTT",
+  "numero": 4,
+  "ano": 2025,
+  "ementa": "Veto 004 ao Substitutivo 011 do PLL 052/25, que Institui o Dia do CAC – Caçador, Atirador e Colecionador no âmbito do Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Veto (VTT)",
+  "inicio_tramitacao": "2025-11-06",
+  "ultima_movimentacao": "2025-12-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19183.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19393.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/19394.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-06",
+      "texto": "Cadastrado no Sistema em: 06/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19183.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Protocolado em: 06/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563669&md5=6d9f9d9d8998946151cd65b50383c2d4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19393.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563671&md5=ab70a47abfa7936d188aee147f2c4bdc",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19394.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Veto Acatado por 7X1",
+      "links": []
+    }
+  ],
+  "situacao": "vetada",
+  "situacao_texto": "Veto Acatado por 7X1",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": "7x1",
+  "datas_plenario": [
+    "2025-11-11",
+    "2025-12-02",
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:37:59"
+}

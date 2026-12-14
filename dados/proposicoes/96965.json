@@ -1,0 +1,75 @@
+{
+  "id": 96965,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96965",
+  "titulo": "VC 1178/2025 - À equipe Bears Football, pela histórica conquista do título nacional da Divisão 3 de Futebol Americano.",
+  "sigla": "VC",
+  "numero": 1178,
+  "ano": 2025,
+  "ementa": "À equipe Bears Football, pela histórica conquista do título nacional da Divisão 3 de Futebol Americano.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-11-17",
+  "ultima_movimentacao": "2025-11-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563421&md5=6c60cb884190e24419083dd13249fdaf"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19328.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-17",
+      "texto": "Cadastrado no Sistema em: 17/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563421&md5=6c60cb884190e24419083dd13249fdaf"
+      ]
+    },
+    {
+      "data": "2025-11-18",
+      "texto": "Protocolado em: 18/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-18",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19328.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:29"
+}

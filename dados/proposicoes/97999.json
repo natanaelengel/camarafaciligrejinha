@@ -1,0 +1,126 @@
+{
+  "id": 97999,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97999",
+  "titulo": "PV 057/2026 - Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "sigla": "PV",
+  "numero": 57,
+  "ano": 2026,
+  "ementa": "Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-10",
+  "ultima_movimentacao": "2026-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21260.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21950.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/21951.doc"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-10",
+      "texto": "Cadastrado no Sistema em: 10/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569576&md5=ad90138758e1e85198baefb49c4e6bb3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21260.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-10",
+      "texto": "Protocolado em: 10/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-10",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-30",
+      "texto": "Emenda por Ver.ª Neidi Ione Roos Zeni em: 30/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98103"
+      ]
+    },
+    {
+      "data": "2026-07-30",
+      "texto": "Emenda por Ver.ª Neidi Ione Roos Zeni em: 30/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98104"
+      ]
+    },
+    {
+      "data": "2026-09-04",
+      "texto": "Propõe Substitutivo ao Projeto por Ver.ª Neidi Ione Roos Zeni em: 04/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98288"
+      ]
+    },
+    {
+      "data": "2026-09-29",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571811&md5=2edeba8d684fbc0411abf35fcb754007",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21950.docx"
+      ]
+    },
+    {
+      "data": "2026-09-29",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21951.doc"
+      ]
+    },
+    {
+      "data": "2026-09-29",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-06",
+      "texto": "Apreciação em Plenário em: 06/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Prejudicado por Aprovação do Substitutivo 009",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14",
+    "2026-09-29",
+    "2026-10-06"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:49:12"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95409,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95409",
+  "titulo": "PDP 018/2025 - Solicita à Secretaria de Obras que providencie o reparo da Estrada João Darcy Rheinheimer, no trecho em frente ao Loteamento Parque do Sol.",
+  "sigla": "PDP",
+  "numero": 18,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que providencie o reparo da Estrada João Darcy Rheinheimer, no trecho em frente ao Loteamento Parque do Sol.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-08",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554467&md5=ec9360606d9d1944a8e64f2c03a43872"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16488.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16569.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-08",
+      "texto": "Cadastrado no Sistema em: 08/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554467&md5=ec9360606d9d1944a8e64f2c03a43872"
+      ]
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Protocolado em: 10/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16488.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16569.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:45:05"
+}

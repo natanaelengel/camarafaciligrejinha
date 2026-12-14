@@ -1,0 +1,86 @@
+{
+  "id": 96961,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96961",
+  "titulo": "IND 1176/2025 - Sugere ao Executivo que estude a possibilidade de executar a pavimentação na Rua Fernando Hebert, Bairro Lajeadinho.",
+  "sigla": "IND",
+  "numero": 1176,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de executar a pavimentação na Rua Fernando Hebert, Bairro Lajeadinho.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-11-17",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563413&md5=439e23ee49be686a69d46e9e6df72715"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19330.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19463.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-17",
+      "texto": "Cadastrado no Sistema em: 17/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563413&md5=439e23ee49be686a69d46e9e6df72715"
+      ]
+    },
+    {
+      "data": "2025-11-18",
+      "texto": "Protocolado em: 18/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-18",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19330.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19463.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:42"
+}

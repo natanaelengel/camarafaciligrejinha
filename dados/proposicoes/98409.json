@@ -1,0 +1,86 @@
+{
+  "id": 98409,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98409",
+  "titulo": "PDP 976/2026 - Solicita ao Executivo a concessão de um ponto de táxi adaptado, destinado a suprir a vaga existente no Ponto nº 03.",
+  "sigla": "PDP",
+  "numero": 976,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a concessão de um ponto de táxi adaptado, destinado a suprir a vaga existente no Ponto nº 03.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-07",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572052&md5=4319a1c892f2bf1528a50d51b14f372a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22090.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22288.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-07",
+      "texto": "Cadastrado no Sistema em: 07/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572052&md5=4319a1c892f2bf1528a50d51b14f372a"
+      ]
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Protocolado em: 09/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Apreciação em Plenário em: 13/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22090.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22288.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-14",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:30:34"
+}

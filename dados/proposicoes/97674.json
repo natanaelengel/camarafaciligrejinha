@@ -1,0 +1,87 @@
+{
+  "id": 97674,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97674",
+  "titulo": "EM 014/2026 - Emenda Modificativa 014 ao PLL 027/26, que Denomina via pública na localidade de Serra Grande.",
+  "sigla": "EM",
+  "numero": 14,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 014 ao PLL 027/26, que Denomina via pública na localidade de Serra Grande.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-04-22",
+  "ultima_movimentacao": "2026-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567557&md5=02e58b49c7efd73bb6a0b55c22453034"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/20782.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-22",
+      "texto": "Cadastrado no Sistema em: 22/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567557&md5=02e58b49c7efd73bb6a0b55c22453034"
+      ]
+    },
+    {
+      "data": "2026-04-24",
+      "texto": "Protocolado em: 24/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-29",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-05-12",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568177&md5=8520cdcfd49336a3747087ee175bb523",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20782.docx"
+      ]
+    },
+    {
+      "data": "2026-05-12",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-28",
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:03:43"
+}

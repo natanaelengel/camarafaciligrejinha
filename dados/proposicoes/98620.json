@@ -1,0 +1,65 @@
+{
+  "id": 98620,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98620",
+  "titulo": "REQ 1140/2026 - Solicita que seja apresentada ao plenário e submetida à votação a justificativa de ausência na sessão realizada no dia 24 de novembro de 2026.",
+  "sigla": "REQ",
+  "numero": 1140,
+  "ano": 2026,
+  "ementa": "Solicita que seja apresentada ao plenário e submetida à votação a justificativa de ausência na sessão realizada no dia 24 de novembro de 2026.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-11-30",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22443.jpeg"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-30",
+      "texto": "Cadastrado no Sistema em: 30/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573302&md5=afe3feb054702a5aabeeb56037ec53f7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22443.jpeg"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Protocolado em: 30/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-02",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:18"
+}

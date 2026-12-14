@@ -1,0 +1,123 @@
+{
+  "id": 97834,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97834",
+  "titulo": "PV 045/2026 - Altera a Lei Municipal nº 4.167, de 28 de maio de 2010, para instituir o Prêmio \"Relevância Histórica Desportiva Carlos Alberto Werb\" de Mérito Esportivo Histórico.",
+  "sigla": "PV",
+  "numero": 45,
+  "ano": 2026,
+  "ementa": "Altera a Lei Municipal nº 4.167, de 28 de maio de 2010, para instituir o Prêmio \"Relevância Histórica Desportiva Carlos Alberto Werb\" de Mérito Esportivo Histórico.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-05-25",
+  "ultima_movimentacao": "2026-08-05",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20868.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21397.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21398.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-25",
+      "texto": "Cadastrado no Sistema em: 25/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568467&md5=d2fd2b7f1b402375de67e0feee4c4fba",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20868.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Atila Rodrigo de Souza em: 20/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98060"
+      ]
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570054&md5=2e9130364bc711f3b9b85382f95649fa",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21397.docx"
+      ]
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570056&md5=5bfdf7e58f885929828e0576f4028b62",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21398.docx"
+      ]
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Pedido de Vistas por Atila de Souza",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Prejudicado por Aprovação do Substitutivo 005",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26",
+    "2026-07-28",
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:56:34"
+}

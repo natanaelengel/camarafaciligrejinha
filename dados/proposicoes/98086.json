@@ -1,0 +1,86 @@
+{
+  "id": 98086,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98086",
+  "titulo": "IND 729/2026 - Sugere ao Executivo realizar um estudo de viabilidade técnica para implantação de um acesso à Rua Herbert Evald Muller, nas proximidades do Posto do Cristian.",
+  "sigla": "IND",
+  "numero": 729,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar um estudo de viabilidade técnica para implantação de um acesso à Rua Herbert Evald Muller, nas proximidades do Posto do Cristian.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-07-27",
+  "ultima_movimentacao": "2026-08-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570008&md5=d2fe408fd786b48ba255e0ce7587dc45"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21406.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21523.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-27",
+      "texto": "Cadastrado no Sistema em: 27/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570008&md5=d2fe408fd786b48ba255e0ce7587dc45"
+      ]
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Protocolado em: 27/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21406.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21523.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:45:32"
+}

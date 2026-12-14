@@ -1,0 +1,75 @@
+{
+  "id": 98251,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98251",
+  "titulo": "VC 843/2026 - Aos estudantes, professores e equipes das escolas participantes da Mostra de Iniciação Científica de Igrejinha, especialmente aos destaques da Categoria 4 – 7º, 8º e 9º anos.",
+  "sigla": "VC",
+  "numero": 843,
+  "ano": 2026,
+  "ementa": "Aos estudantes, professores e equipes das escolas participantes da Mostra de Iniciação Científica de Igrejinha, especialmente aos destaques da Categoria 4 – 7º, 8º e 9º anos.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-08-28",
+  "ultima_movimentacao": "2026-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571020&md5=cd6312995b96da50eb7f7a97f6e9146f"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21756.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-28",
+      "texto": "Cadastrado no Sistema em: 28/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571020&md5=cd6312995b96da50eb7f7a97f6e9146f"
+      ]
+    },
+    {
+      "data": "2026-08-28",
+      "texto": "Protocolado em: 28/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-28",
+      "texto": "Apreciação em Plenário em: 01/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-02",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-03",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21756.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-02",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:37:59"
+}

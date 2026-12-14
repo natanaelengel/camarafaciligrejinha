@@ -1,0 +1,75 @@
+{
+  "id": 97517,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97517",
+  "titulo": "VC 328/2026 - Ao casal Anemarie Böttger Secchi e Elio Luis Secchi, pela conquista do 3º lugar no Concurso Nacional ‘O Jardim Mais Bonito do Brasil’.",
+  "sigla": "VC",
+  "numero": 328,
+  "ano": 2026,
+  "ementa": "Ao casal Anemarie Böttger Secchi e Elio Luis Secchi, pela conquista do 3º lugar no Concurso Nacional ‘O Jardim Mais Bonito do Brasil’.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-03-24",
+  "ultima_movimentacao": "2026-04-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566679&md5=45eebb11af927d75cf479706e45f2155"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20442.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-24",
+      "texto": "Cadastrado no Sistema em: 24/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566679&md5=45eebb11af927d75cf479706e45f2155"
+      ]
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Protocolado em: 26/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Apreciação em Plenário em: 31/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-02",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20442.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-31"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:10:14"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 96981,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96981",
+  "titulo": "REQ 1183/2025 - Requer envio de ofício ao COMTRA, solicitando que estudem a possibilidade de instalar um quebra-molas na Rua Alameda das Flores, na altura do número 128.",
+  "sigla": "REQ",
+  "numero": 1183,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando que estudem a possibilidade de instalar um quebra-molas na Rua Alameda das Flores, na altura do número 128.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-11-27",
+  "ultima_movimentacao": "2025-12-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563592&md5=8021e6020c47dc4420bb0b8340450d59"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19427.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-27",
+      "texto": "Cadastrado no Sistema em: 27/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563592&md5=8021e6020c47dc4420bb0b8340450d59"
+      ]
+    },
+    {
+      "data": "2025-11-28",
+      "texto": "Protocolado em: 28/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-28",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19427.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-12-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:34:45"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 97638,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97638",
+  "titulo": "PDP 415/2026 - Solicita ao Executivo a manutenção da rede pluvial que passa sob a calçada em frente ao Campo do Esporte Clube 15 de Novembro, na Rua Olavo Bilac.",
+  "sigla": "PDP",
+  "numero": 415,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a manutenção da rede pluvial que passa sob a calçada em frente ao Campo do Esporte Clube 15 de Novembro, na Rua Olavo Bilac.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-04-20",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567406&md5=aebb61ac999fb51d4b0393a843301cb8"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20602.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20886.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-20",
+      "texto": "Cadastrado no Sistema em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567406&md5=aebb61ac999fb51d4b0393a843301cb8"
+      ]
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Protocolado em: 20/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20602.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20886.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:05:17"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 96774,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96774",
+  "titulo": "PV 063/2025 - Institui o \"Prêmio Melhores do Esporte de Igrejinha\" e dá outras providências.",
+  "sigla": "PV",
+  "numero": 63,
+  "ano": 2025,
+  "ementa": "Institui o \"Prêmio Melhores do Esporte de Igrejinha\" e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-10-01",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18848.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-01",
+      "texto": "Cadastrado no Sistema em: 01/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562167&md5=e798a46e6445e38510cc5be14d22efef",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18848.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Protocolado em: 02/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Retirado via Ofícios: Req. 1116/25 e Req. 1116/25 por Atila de Souza",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1116/25 e Req. 1116/25 por Atila de Souza",
+  "situacao_data": "2025-10-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:43:58"
+}

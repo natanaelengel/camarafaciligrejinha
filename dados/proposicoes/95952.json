@@ -1,0 +1,142 @@
+{
+  "id": 95952,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95952",
+  "titulo": "PL 044/2025 - Denomina Praça Pública no Bairro Figueira, em homenagem à cidadã Vicensia Pereira Dias dos Santos.",
+  "sigla": "PL",
+  "numero": 44,
+  "ano": 2025,
+  "ementa": "Denomina Praça Pública no Bairro Figueira, em homenagem à cidadã Vicensia Pereira Dias dos Santos.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-05-07",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17417.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17540.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17541.docx"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/17587.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17588.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18055.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-07",
+      "texto": "Cadastrado no Sistema em: 07/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17417.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-05-26",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer, Selecione o Proponente e Comissão de Constituição e Justiça em: 26/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96032"
+      ]
+    },
+    {
+      "data": "2025-05-22",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17540.docx"
+      ]
+    },
+    {
+      "data": "2025-05-22",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17541.docx"
+      ]
+    },
+    {
+      "data": "2025-05-26",
+      "texto": "Apreciação em Plenário em: 26/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17587.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17588.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 30/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18055.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 30/05/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12",
+    "2025-05-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:32"
+}

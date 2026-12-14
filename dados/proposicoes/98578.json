@@ -1,0 +1,75 @@
+{
+  "id": 98578,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98578",
+  "titulo": "PDP 1108/2026 - Solicita ao Executivo que verifique a situação envolvendo a presença de cães agressivos na Rua Jorge Camargo, no Loteamento COHAB, nas proximidades do número 358.",
+  "sigla": "PDP",
+  "numero": 1108,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo que verifique a situação envolvendo a presença de cães agressivos na Rua Jorge Camargo, no Loteamento COHAB, nas proximidades do número 358.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-11-23",
+  "ultima_movimentacao": "2026-11-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573035&md5=3187bf400a4bc9b3973d08dc417f5f4c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22404.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-23",
+      "texto": "Cadastrado no Sistema em: 23/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573035&md5=3187bf400a4bc9b3973d08dc417f5f4c"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Protocolado em: 23/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-26",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22404.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:22:56"
+}

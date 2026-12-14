@@ -1,0 +1,75 @@
+{
+  "id": 97188,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97188",
+  "titulo": "VP 076/2026 - Aos familiares de Lucas Renan Schaefer, pelo falecimento no dia 20/01/26.",
+  "sigla": "VP",
+  "numero": 76,
+  "ano": 2026,
+  "ementa": "Aos familiares de Lucas Renan Schaefer, pelo falecimento no dia 20/01/26.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-01-29",
+  "ultima_movimentacao": "2026-02-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564688&md5=c583abaa9016eff44fb2f5271612a89b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19738.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-01-29",
+      "texto": "Cadastrado no Sistema em: 29/01/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564688&md5=c583abaa9016eff44fb2f5271612a89b"
+      ]
+    },
+    {
+      "data": "2026-01-30",
+      "texto": "Protocolado em: 30/01/2026",
+      "links": []
+    },
+    {
+      "data": "2026-01-30",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19738.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-02-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:24:54"
+}

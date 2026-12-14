@@ -1,0 +1,64 @@
+{
+  "id": 97931,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97931",
+  "titulo": "REQ 617/2026 - Solicita à Mesa Diretora concessão de espaço na reunião do dia 14 de julho para a realização da entrega de Voto de Congratulação em homenagem aos 50 anos de fundação da Empresa Calçados Status.",
+  "sigla": "REQ",
+  "numero": 617,
+  "ano": 2026,
+  "ementa": "Solicita à Mesa Diretora concessão de espaço na reunião do dia 14 de julho para a realização da entrega de Voto de Congratulação em homenagem aos 50 anos de fundação da Empresa Calçados Status.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-06-23",
+  "ultima_movimentacao": "2026-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569126&md5=3e4253556ca59161373613f28e3fe5d1"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-23",
+      "texto": "Cadastrado no Sistema em: 23/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569126&md5=3e4253556ca59161373613f28e3fe5d1"
+      ]
+    },
+    {
+      "data": "2026-06-26",
+      "texto": "Protocolado em: 26/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-26",
+      "texto": "Apreciação em Plenário em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:52:16"
+}

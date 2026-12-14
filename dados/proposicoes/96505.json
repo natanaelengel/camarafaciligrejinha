@@ -1,0 +1,136 @@
+{
+  "id": 96505,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96505",
+  "titulo": "PV 045/2025 - Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 45,
+  "ano": 2025,
+  "ementa": "Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-18",
+  "ultima_movimentacao": "2025-11-12",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18363.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19213.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19214.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19215.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-18",
+      "texto": "Cadastrado no Sistema em: 18/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560668&md5=7557a86e6572ec899d2ee1f32e9f855b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18363.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Douglas Rodrigues Percoski em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96674"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Douglas Rodrigues Percoski em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96759"
+      ]
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Douglas Rodrigues Percoski em: 20/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96847"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563215&md5=974f7ae206db262eb143f1e5b6031e79",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19213.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19214.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19215.docx"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Prejudicado por Aprovação do Substitutivo 013/25",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25",
+    "2025-11-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:55:44"
+}

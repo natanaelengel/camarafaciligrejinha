@@ -1,0 +1,86 @@
+{
+  "id": 96468,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96468",
+  "titulo": "PDP 823/2025 - Solicita ao Executivo que providencie o término da obra da Passarela do Figueira, localizada na Prainha do Juca.",
+  "sigla": "PDP",
+  "numero": 823,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie o término da obra da Passarela do Figueira, localizada na Prainha do Juca.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-08-12",
+  "ultima_movimentacao": "2025-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560483&md5=f383adf98fef239b6fe55ddd99bc8f28"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18393.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18567.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-12",
+      "texto": "Cadastrado no Sistema em: 12/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560483&md5=f383adf98fef239b6fe55ddd99bc8f28"
+      ]
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Protocolado em: 13/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18393.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18567.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:57:24"
+}

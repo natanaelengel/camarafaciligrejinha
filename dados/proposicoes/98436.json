@@ -1,0 +1,132 @@
+{
+  "id": 98436,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98436",
+  "titulo": "PV 076/2026 - Denomina via pública no Bairro Invernada - Loteamento Jardim das Extremosas.",
+  "sigla": "PV",
+  "numero": 76,
+  "ano": 2026,
+  "ementa": "Denomina via pública no Bairro Invernada - Loteamento Jardim das Extremosas.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-10-16",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22099.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22394.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/22395.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/22396.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-16",
+      "texto": "Cadastrado no Sistema em: 16/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572239&md5=9df2770e82f476a34165ca002ef5f7b0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22099.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Protocolado em: 16/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Apreciação em Plenário em: 19/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-20",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573109&md5=288784341ecebbd689a7f44d18a81029",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22394.docx"
+      ]
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573111&md5=22f139e648081ce1fafa7bc39e0f08ce",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22395.doc"
+      ]
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22396.docx"
+      ]
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Pedido de Vistas por Neimar Parreira",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-09",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-19",
+    "2026-11-24",
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:29:16"
+}

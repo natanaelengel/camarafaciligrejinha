@@ -1,0 +1,86 @@
+{
+  "id": 95997,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95997",
+  "titulo": "PDP 459/2025 - Solicita ao Executivo a instalação de uma parada de ônibus escolar na Estrada Oscar Alvicio Ritter, na entrada da Estrada Edgar Wingert, Solitária.",
+  "sigla": "PDP",
+  "numero": 459,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a instalação de uma parada de ônibus escolar na Estrada Oscar Alvicio Ritter, na entrada da Estrada Edgar Wingert, Solitária.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-05-15",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557809&md5=9783873c90046ea0ecde3699ae7c660a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17519.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17627.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-15",
+      "texto": "Cadastrado no Sistema em: 15/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557809&md5=9783873c90046ea0ecde3699ae7c660a"
+      ]
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Protocolado em: 15/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17519.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17627.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:18:46"
+}

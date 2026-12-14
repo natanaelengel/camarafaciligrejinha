@@ -1,0 +1,75 @@
+{
+  "id": 95466,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95466",
+  "titulo": "REQ 056/2025 - Solicita envio de ofício ao COMTRA, requerendo a instalação de redutores de velocidade ou tacões na Rua Jacob Korndorfer, nas proximidades da Escola Princesa Isabel, Bairro Viaduto.",
+  "sigla": "REQ",
+  "numero": 56,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, requerendo a instalação de redutores de velocidade ou tacões na Rua Jacob Korndorfer, nas proximidades da Escola Princesa Isabel, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-16",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554723&md5=028bc85b924aa5dc673eb311e09dc004"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16522.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-16",
+      "texto": "Cadastrado no Sistema em: 16/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554723&md5=028bc85b924aa5dc673eb311e09dc004"
+      ]
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Protocolado em: 17/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16522.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-21",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:30"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 96845,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96845",
+  "titulo": "VC 1096/2025 - À Escola Prefeito João Darcy Rheinheimer, às alunas Isabela Horlle e Julia Mariana Roos e à Professora Juliana Soares da Silva Mundstock, pelo excelente resultado conquistado na Feira de Ciência e Tecnologia do Instituto Federal de Bragança Paulista.",
+  "sigla": "VC",
+  "numero": 1096,
+  "ano": 2025,
+  "ementa": "À Escola Prefeito João Darcy Rheinheimer, às alunas Isabela Horlle e Julia Mariana Roos e à Professora Juliana Soares da Silva Mundstock, pelo excelente resultado conquistado na Feira de Ciência e Tecnologia do Instituto Federal de Bragança Paulista.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-10-20",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562628&md5=cda95ba76f02a860b31395f58ccd5619"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19052.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-20",
+      "texto": "Cadastrado no Sistema em: 20/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562628&md5=cda95ba76f02a860b31395f58ccd5619"
+      ]
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Protocolado em: 20/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19052.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-22",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:44"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95404,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95404",
+  "titulo": "IND 009/2025 - Sugere ao Executivo que estude a possibilidade de instalar uma parada de ônibus na Rua dos Renck, próximo ao nº 2078, Bairro Figueira.",
+  "sigla": "IND",
+  "numero": 9,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de instalar uma parada de ônibus na Rua dos Renck, próximo ao nº 2078, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-07",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554435&md5=9f70ceb9b8fad6b5e777d160cd7ae4dd"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16471.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16552.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-07",
+      "texto": "Cadastrado no Sistema em: 07/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554435&md5=9f70ceb9b8fad6b5e777d160cd7ae4dd"
+      ]
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Protocolado em: 08/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16471.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16552.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:45:17"
+}

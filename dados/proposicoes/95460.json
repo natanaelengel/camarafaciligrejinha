@@ -1,0 +1,75 @@
+{
+  "id": 95460,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95460",
+  "titulo": "REQ 051/2025 - Solicita envio de ofício ao COMTRA, requerendo a análise e providências necessárias para a instalação de placas de advertência de entrada e saída de automóveis na Estrada Carlos Dreyer, localizada na localidade de Serra Grande.",
+  "sigla": "REQ",
+  "numero": 51,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, requerendo a análise e providências necessárias para a instalação de placas de advertência de entrada e saída de automóveis na Estrada Carlos Dreyer, localizada na localidade de Serra Grande.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-15",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554655&md5=0bc12567d989b9ddbe87140061a8108f"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16520.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-15",
+      "texto": "Cadastrado no Sistema em: 15/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554655&md5=0bc12567d989b9ddbe87140061a8108f"
+      ]
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Protocolado em: 16/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16520.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-21",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:45"
+}

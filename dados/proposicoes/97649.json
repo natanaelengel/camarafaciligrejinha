@@ -1,0 +1,86 @@
+{
+  "id": 97649,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97649",
+  "titulo": "PDP 421/2026 - Solicita à Secretaria de Meio Ambiente a verificação das instalações da empresa Brisa, localizada na Rua Tristão Monteiro.",
+  "sigla": "PDP",
+  "numero": 421,
+  "ano": 2026,
+  "ementa": "Solicita à Secretaria de Meio Ambiente a verificação das instalações da empresa Brisa, localizada na Rua Tristão Monteiro.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-04-20",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567417&md5=b0a33a15f2927d307bce870917c40f24"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20591.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20876.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-20",
+      "texto": "Cadastrado no Sistema em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567417&md5=b0a33a15f2927d307bce870917c40f24"
+      ]
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Protocolado em: 20/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20591.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20876.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:04:45"
+}

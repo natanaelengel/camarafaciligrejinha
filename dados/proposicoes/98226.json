@@ -1,0 +1,106 @@
+{
+  "id": 98226,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98226",
+  "titulo": "PV 066/2026 - Dispõe sobre a criação da Carteira de Identificação da Pessoa com Fibromialgia no Município de Igrejinha/RS, garantindo atendimento prioritário às pessoas diagnosticadas com a doença, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 66,
+  "ano": 2026,
+  "ementa": "Dispõe sobre a criação da Carteira de Identificação da Pessoa com Fibromialgia no Município de Igrejinha/RS, garantindo atendimento prioritário às pessoas diagnosticadas com a doença, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-08-20",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21652.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22246.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-20",
+      "texto": "Cadastrado no Sistema em: 20/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570854&md5=95e17c12c83e84f9b7c27222b8e1329f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21652.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-20",
+      "texto": "Protocolado em: 20/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-26",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-11-05",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Neimar Parreira em: 05/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98488"
+      ]
+    },
+    {
+      "data": "2026-11-10",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572701&md5=31bae2c7d5584bfa39b7db864dcc51be",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22246.docx"
+      ]
+    },
+    {
+      "data": "2026-11-10",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-11-10",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-16",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Prejudicado por Aprovação do Substitutivo 011",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-25",
+    "2026-11-10",
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:39:10"
+}

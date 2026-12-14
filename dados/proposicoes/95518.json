@@ -1,0 +1,130 @@
+{
+  "id": 95518,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95518",
+  "titulo": "PV 002/2025 - Reconhece atividade religiosa como atividade essencial no município de Igrejinha/RS.",
+  "sigla": "PV",
+  "numero": 2,
+  "ano": 2025,
+  "ementa": "Reconhece atividade religiosa como atividade essencial no município de Igrejinha/RS.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-01-24",
+  "ultima_movimentacao": "2025-04-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16579.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16699.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/16700.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/16762.pdf"
+    },
+    {
+      "nome": "Promulgado pelo Legislativo Municipal",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=promulgado_pelo_legislativo_municipal&url=uploads/17139.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-24",
+      "texto": "Cadastrado no Sistema em: 24/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555021&md5=f5c18df2b287bc307e8e46da695b9fa8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16579.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Protocolado em: 24/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16699.docx"
+      ]
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16700.docx"
+      ]
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16762.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-02",
+      "texto": "Não Promulgado pelo Executivo dentro do prazo regimental em: 02/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-02",
+      "texto": "Encaminhado para Promulgação pelo Legislativo",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 03/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17139.pdf"
+      ]
+    }
+  ],
+  "situacao": "promulgada",
+  "situacao_texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 03/04/2025",
+  "situacao_data": "2025-04-09",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27",
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:40:00"
+}

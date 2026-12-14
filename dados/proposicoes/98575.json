@@ -1,0 +1,75 @@
+{
+  "id": 98575,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98575",
+  "titulo": "PDP 1106/2026 - Solicita ao Executivo a limpeza e manutenção da Rua Alziro Arlindo Schenkel, no Bairro 15 de Novembro.",
+  "sigla": "PDP",
+  "numero": 1106,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a limpeza e manutenção da Rua Alziro Arlindo Schenkel, no Bairro 15 de Novembro.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-11-23",
+  "ultima_movimentacao": "2026-11-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573023&md5=23c6ac6049a288202d49c717cb0fdb37"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22407.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-23",
+      "texto": "Cadastrado no Sistema em: 23/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573023&md5=23c6ac6049a288202d49c717cb0fdb37"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Protocolado em: 23/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-26",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22407.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:23:04"
+}

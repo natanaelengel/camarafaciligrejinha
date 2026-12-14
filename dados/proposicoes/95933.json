@@ -1,0 +1,64 @@
+{
+  "id": 95933,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95933",
+  "titulo": "REQ 416/2025 - Solicita à Mesa Diretora a convocação do Secretário Municipal de Administração e Desenvolvimento Econômico, para que o mesmo possa estar nos passando informações acerca do Processo Judicial envolvendo os tributos da Cervejaria Heineken.",
+  "sigla": "REQ",
+  "numero": 416,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a convocação do Secretário Municipal de Administração e Desenvolvimento Econômico, para que o mesmo possa estar nos passando informações acerca do Processo Judicial envolvendo os tributos da Cervejaria Heineken.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-30",
+  "ultima_movimentacao": "2025-05-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557421&md5=c7541385970cab042e840c377e69dec6"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-30",
+      "texto": "Cadastrado no Sistema em: 30/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557421&md5=c7541385970cab042e840c377e69dec6"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Protocolado em: 30/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:21:22"
+}

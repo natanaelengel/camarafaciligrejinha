@@ -1,0 +1,126 @@
+{
+  "id": 98019,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98019",
+  "titulo": "PL 042/2026 - Altera o Anexo III da Lei Municipal nº 5.846, de 23 de dezembro de 2025, que dispõe sobre o Plano de Carreira dos Servidores que integram o Magistério Público Municipal de Igrejinha, para ampliar o número de cargos de Educador Multimeios.",
+  "sigla": "PL",
+  "numero": 42,
+  "ano": 2026,
+  "ementa": "Altera o Anexo III da Lei Municipal nº 5.846, de 23 de dezembro de 2025, que dispõe sobre o Plano de Carreira dos Servidores que integram o Magistério Público Municipal de Igrejinha, para ampliar o número de cargos de Educador Multimeios.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-07-14",
+  "ultima_movimentacao": "2026-08-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21268.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21393.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21394.doc"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21427.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/21494.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-14",
+      "texto": "Cadastrado no Sistema em: 14/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21268.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Protocolado em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570046&md5=2e9130364bc711f3b9b85382f95649fa",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21393.docx"
+      ]
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570048&md5=5bfdf7e58f885929828e0576f4028b62",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21394.doc"
+      ]
+    },
+    {
+      "data": "2026-07-28",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21427.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-07",
+      "texto": "Sancionado em: 30/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21494.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 30/07/2026",
+  "situacao_data": "2026-08-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14",
+    "2026-07-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:48:30"
+}

@@ -1,0 +1,148 @@
+{
+  "id": 96969,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96969",
+  "titulo": "PL 087/2025 - Altera dispositivo na Lei nº 5.594 de 27 de fevereiro de 2023 que “Autoriza o Poder Executivo a repassar recursos pecuniários aos médicos participantes do Programa Médicos pelo Brasil - PMpB, a título de ajuda de custo.”, que especifica.”",
+  "sigla": "PL",
+  "numero": 87,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei nº 5.594 de 27 de fevereiro de 2023 que “Autoriza o Poder Executivo a repassar recursos pecuniários aos médicos participantes do Programa Médicos pelo Brasil - PMpB, a título de ajuda de custo.”, que especifica.”",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-11-19",
+  "ultima_movimentacao": "2026-02-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19311.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19404.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/19405.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19406.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19407.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19434.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/19693.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-19",
+      "texto": "Cadastrado no Sistema em: 19/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19311.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Protocolado em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563688&md5=6d9f9d9d8998946151cd65b50383c2d4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19404.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563690&md5=ab70a47abfa7936d188aee147f2c4bdc",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19405.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19406.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19407.docx"
+      ]
+    },
+    {
+      "data": "2025-12-02",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19434.pdf"
+      ]
+    },
+    {
+      "data": "2026-02-05",
+      "texto": "Sancionado em: 04/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19693.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 04/12/2025",
+  "situacao_data": "2026-02-05",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19",
+    "2025-12-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:20"
+}

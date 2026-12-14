@@ -1,0 +1,86 @@
+{
+  "id": 98517,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98517",
+  "titulo": "PDP 1061/2026 - Solicita ao Executivo a pavimentação da Rua Sargento José Pereira Martins, no trecho inicial da via.",
+  "sigla": "PDP",
+  "numero": 1061,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a pavimentação da Rua Sargento José Pereira Martins, no trecho inicial da via.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-11-09",
+  "ultima_movimentacao": "2026-11-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572673&md5=c44c1dc543cc17b2a2118726f2e58a4d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22253.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22353.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-09",
+      "texto": "Cadastrado no Sistema em: 09/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572673&md5=c44c1dc543cc17b2a2118726f2e58a4d"
+      ]
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Protocolado em: 09/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22253.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22353.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:46"
+}

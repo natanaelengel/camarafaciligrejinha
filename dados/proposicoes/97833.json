@@ -1,0 +1,65 @@
+{
+  "id": 97833,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97833",
+  "titulo": "PV 044/2026 - Inclui dispositivo na Lei Municipal nº 4.801, de 08 de dezembro de 2015, que “Dispõe sobre a Política Municipal de Incentivos Fiscais e Econômicos para empresas e institui o Programa Municipal de Desenvolvimento Econômico de Igrejinha”.",
+  "sigla": "PV",
+  "numero": 44,
+  "ano": 2026,
+  "ementa": "Inclui dispositivo na Lei Municipal nº 4.801, de 08 de dezembro de 2015, que “Dispõe sobre a Política Municipal de Incentivos Fiscais e Econômicos para empresas e institui o Programa Municipal de Desenvolvimento Econômico de Igrejinha”.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-05-25",
+  "ultima_movimentacao": "2026-05-27",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20867.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-25",
+      "texto": "Cadastrado no Sistema em: 25/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568458&md5=6c14cf7eb63375ee8f074c62675acefa",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20867.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:56:37"
+}

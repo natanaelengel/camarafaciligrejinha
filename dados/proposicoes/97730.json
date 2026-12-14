@@ -1,0 +1,87 @@
+{
+  "id": 97730,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97730",
+  "titulo": "PDP 487/2026 - Solicita ao Executivo a substituição da lâmpada do refletor localizado no Monumento à Bíblia da Praça Dona Luísa.",
+  "sigla": "PDP",
+  "numero": 487,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a substituição da lâmpada do refletor localizado no Monumento à Bíblia da Praça Dona Luísa.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-05-05",
+  "ultima_movimentacao": "2026-06-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20713.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20820.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21072.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-05",
+      "texto": "Cadastrado no Sistema em: 05/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567977&md5=454b88beb2234d83a4560eb9225e3895",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20713.jpeg"
+      ]
+    },
+    {
+      "data": "2026-05-08",
+      "texto": "Protocolado em: 08/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-08",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20820.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21072.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-13",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:01:01"
+}

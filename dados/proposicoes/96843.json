@@ -1,0 +1,87 @@
+{
+  "id": 96843,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96843",
+  "titulo": "PDP 1097/2025 - Solicita ao Executivo reparo no calçamento da Rua Fernando Ferrari, em frente ao nº 165.",
+  "sigla": "PDP",
+  "numero": 1097,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo reparo no calçamento da Rua Fernando Ferrari, em frente ao nº 165.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-20",
+  "ultima_movimentacao": "2025-11-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19030.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19054.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19280.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-20",
+      "texto": "Cadastrado no Sistema em: 20/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562626&md5=e78950f784dc8f9c0a2a68565de0aeb4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19030.jpeg"
+      ]
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Protocolado em: 20/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19054.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19280.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:50"
+}

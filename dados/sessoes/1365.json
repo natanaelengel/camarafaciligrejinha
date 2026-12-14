@@ -1,0 +1,72 @@
+{
+  "id": 1365,
+  "url": "https://igrejinha.rs.leg.br/plenaria/visualizar/id/1365/?25o-reuniao-ordinaria.html",
+  "titulo": "25º Reunião Ordinária",
+  "tipo": "Reunião Ordinária",
+  "numero": 25,
+  "data": "2025-07-21",
+  "hora_inicial": "19h",
+  "hora_final": "21h36min",
+  "pauta_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19555/pauta_da_25_reunio.pdf",
+  "ata_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19560/ata_025.pdf",
+  "video": "https://www.youtube.com/embed/2sbBAxQyXyk",
+  "presencas": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neimar Luiz Parreira",
+      "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    }
+  ],
+  "presentes_resumo": "9/9",
+  "legislatura": "2025-2028",
+  "coletado_em": "2026-12-10T11:41:30"
+}

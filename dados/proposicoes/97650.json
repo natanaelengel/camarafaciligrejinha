@@ -1,0 +1,86 @@
+{
+  "id": 97650,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97650",
+  "titulo": "PINF 420/2026 - Questiona ao Executivo se houve notificação a CORSAN sobre descumprimento contratual.",
+  "sigla": "PINF",
+  "numero": 420,
+  "ano": 2026,
+  "ementa": "Questiona ao Executivo se houve notificação a CORSAN sobre descumprimento contratual.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-04-20",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567418&md5=2527e8d8a38d793b9804adb0642b3076"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20590.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20875.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-20",
+      "texto": "Cadastrado no Sistema em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567418&md5=2527e8d8a38d793b9804adb0642b3076"
+      ]
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Protocolado em: 20/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20590.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20875.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:04:41"
+}

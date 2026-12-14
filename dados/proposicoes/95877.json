@@ -1,0 +1,108 @@
+{
+  "id": 95877,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95877",
+  "titulo": "PL 035/2025 - Cria a Zona Especial de Interesse Social (ZEIS), no bairro Invernada, que especifica.",
+  "sigla": "PL",
+  "numero": 35,
+  "ano": 2025,
+  "ementa": "Cria a Zona Especial de Interesse Social (ZEIS), no bairro Invernada, que especifica.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-04-23",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17230.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558376&md5=657096df298ef93bc62eb36fa1a9e9e6"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17692.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18061.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-23",
+      "texto": "Cadastrado no Sistema em: 23/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17230.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Protocolado em: 23/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-09",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558376&md5=657096df298ef93bc62eb36fa1a9e9e6"
+      ]
+    },
+    {
+      "data": "2025-06-09",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17692.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 11/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18061.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 11/06/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28",
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:49"
+}

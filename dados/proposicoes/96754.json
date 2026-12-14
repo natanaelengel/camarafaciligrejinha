@@ -1,0 +1,104 @@
+{
+  "id": 96754,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96754",
+  "titulo": "EM 035/2025 - Emenda Modificativa 035 ao Substitutivo 008 do PLL 042/25, que Reconhece a fibromialgia como deficiência para fins de atendimento prioritário nos serviços públicos e privados essenciais no âmbito do Município de Igrejinha/RS, e dá outras providências.",
+  "sigla": "EM",
+  "numero": 35,
+  "ano": 2025,
+  "ementa": "Emenda Modificativa 035 ao Substitutivo 008 do PLL 042/25, que Reconhece a fibromialgia como deficiência para fins de atendimento prioritário nos serviços públicos e privados essenciais no âmbito do Município de Igrejinha/RS, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-09-29",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562059&md5=912e2165a7199fd2171bda6904ed8b6e"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18997.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18998.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-29",
+      "texto": "Cadastrado no Sistema em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562059&md5=912e2165a7199fd2171bda6904ed8b6e"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Protocolado em: 29/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562517&md5=9efc528e0e7717bc5b0bfea4a4f1594b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18997.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18998.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Apreciação em Plenário em: 14/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-20",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Aprovado por 5X2",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por 5X2",
+  "situacao_data": "2025-10-22",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": "5x2",
+  "datas_plenario": [
+    "2025-09-30",
+    "2025-10-14",
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:53"
+}

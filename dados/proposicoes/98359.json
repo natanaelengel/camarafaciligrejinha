@@ -1,0 +1,93 @@
+{
+  "id": 98359,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98359",
+  "titulo": "VC 930/2026 - Ao Senhor Maicon Scaravonatty, pela conquista do 1º lugar no Concurso Nacional da Cuca, realizado durante a Oktoberfest Hortênsias.",
+  "sigla": "VC",
+  "numero": 930,
+  "ano": 2026,
+  "ementa": "Ao Senhor Maicon Scaravonatty, pela conquista do 1º lugar no Concurso Nacional da Cuca, realizado durante a Oktoberfest Hortênsias.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-09-23",
+  "ultima_movimentacao": "2026-09-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571648&md5=1b8c2399a8273f74d3426ac8285ba5b5"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21967.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-23",
+      "texto": "Cadastrado no Sistema em: 23/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571648&md5=1b8c2399a8273f74d3426ac8285ba5b5"
+      ]
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Protocolado em: 24/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21967.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-30",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:32:45"
+}

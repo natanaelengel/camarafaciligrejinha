@@ -1,0 +1,75 @@
+{
+  "id": 95896,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95896",
+  "titulo": "VC 388/2025 - Ao Esporte Clube Igrejinha, pela passagem do aniversário de sua fundação, ocorrida em 26 de abril de 1930.",
+  "sigla": "VC",
+  "numero": 388,
+  "ano": 2025,
+  "ementa": "Ao Esporte Clube Igrejinha, pela passagem do aniversário de sua fundação, ocorrida em 26 de abril de 1930.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557185&md5=8985ad3aa4b2d7e1e6cffa11e9ced45d"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17324.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557185&md5=8985ad3aa4b2d7e1e6cffa11e9ced45d"
+      ]
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Protocolado em: 25/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17324.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:22:53"
+}

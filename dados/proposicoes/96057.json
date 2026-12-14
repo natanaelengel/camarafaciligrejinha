@@ -1,0 +1,70 @@
+{
+  "id": 96057,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96057",
+  "titulo": "PV 030/2025 - Altera dispositivos na Lei nº 5.348, de 11 de setembro de 2020, que 'Cria o banco municipal de materiais de construção no município de Igrejinha'.",
+  "sigla": "PV",
+  "numero": 30,
+  "ano": 2025,
+  "ementa": "Altera dispositivos na Lei nº 5.348, de 11 de setembro de 2020, que 'Cria o banco municipal de materiais de construção no município de Igrejinha'.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-05-30",
+  "ultima_movimentacao": "2025-07-02",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17569.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-30",
+      "texto": "Cadastrado no Sistema em: 30/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558115&md5=4cbdde44a623536a05b2137e3fbae3ba",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17569.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Protocolado em: 30/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Apreciação em Plenário em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-07-02",
+      "texto": "Retirado via Ofícios: Req. 625/25 e Req. 625/25 por autor",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 625/25 e Req. 625/25 por autor",
+  "situacao_data": "2025-07-02",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:15:57"
+}

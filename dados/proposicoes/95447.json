@@ -1,0 +1,137 @@
+{
+  "id": 95447,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95447",
+  "titulo": "PL 009/2025 - Autoriza o Poder Executivo a repassar recursos ao CEMAE Professor Israel Lucas – Centro Municipal de Atividades Educacionais Professor Israel Lucas, para aplicação do Projeto Ação Complementar e Adesão ao Currículo.",
+  "sigla": "PL",
+  "numero": 9,
+  "ano": 2025,
+  "ementa": "Autoriza o Poder Executivo a repassar recursos ao CEMAE Professor Israel Lucas – Centro Municipal de Atividades Educacionais Professor Israel Lucas, para aplicação do Projeto Ação Complementar e Adesão ao Currículo.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-01-10",
+  "ultima_movimentacao": "2025-03-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16446.pdf"
+    },
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16447.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16511.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/16512.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/16548.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/16812.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-13",
+      "texto": "Cadastrado no Sistema em: 13/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16446.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Protocolado em: 10/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16447.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-13",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-14",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554806&md5=8996269af187fdd2e529c1e6b8e7bc4b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16511.docx"
+      ]
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Encaminhado à Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": []
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554811&md5=dad643bba30744e987fdd2ef550fd92c",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16512.docx"
+      ]
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16548.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-17",
+      "texto": "Sancionado em: 22/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16812.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 22/01/2025",
+  "situacao_data": "2025-03-17",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13",
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:43:23"
+}

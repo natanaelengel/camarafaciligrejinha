@@ -1,0 +1,81 @@
+{
+  "id": 96413,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96413",
+  "titulo": "VP 786/2025 - Aos familiares de Everton César Alves, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 786,
+  "ano": 2025,
+  "ementa": "Aos familiares de Everton César Alves, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-08-01",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560160&md5=810ebdb100ede92fe0f135ba58689da0"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18275.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-01",
+      "texto": "Cadastrado no Sistema em: 01/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560160&md5=810ebdb100ede92fe0f135ba58689da0"
+      ]
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Protocolado em: 01/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18275.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:46"
+}

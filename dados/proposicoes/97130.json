@@ -1,0 +1,75 @@
+{
+  "id": 97130,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97130",
+  "titulo": "REQ 035/2026 - Requer envio de ofício ao COMTRA, solicitando a instalação de uma placa indicativa com os nomes das Ruas Dr. Romeu Linden e Taquara, a ser colocada sobre a ponte do Arroio Voluntária.",
+  "sigla": "REQ",
+  "numero": 35,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a instalação de uma placa indicativa com os nomes das Ruas Dr. Romeu Linden e Taquara, a ser colocada sobre a ponte do Arroio Voluntária.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-01-13",
+  "ultima_movimentacao": "2026-02-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564438&md5=d0b9c668ef77eae7b6715f4391b9ba46"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19793.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-01-13",
+      "texto": "Cadastrado no Sistema em: 13/01/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564438&md5=d0b9c668ef77eae7b6715f4391b9ba46"
+      ]
+    },
+    {
+      "data": "2026-01-26",
+      "texto": "Protocolado em: 26/01/2026",
+      "links": []
+    },
+    {
+      "data": "2026-01-26",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19793.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-02-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:27:41"
+}

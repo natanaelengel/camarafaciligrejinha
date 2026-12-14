@@ -1,0 +1,64 @@
+{
+  "id": 97025,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97025",
+  "titulo": "REQ 1206/2025 - Solicita a retirada dos Projetos do Legislativo nºs 059 e 065/25.",
+  "sigla": "REQ",
+  "numero": 1206,
+  "ano": 2025,
+  "ementa": "Solicita a retirada dos Projetos do Legislativo nºs 059 e 065/25.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-12-05",
+  "ultima_movimentacao": "2025-12-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563817&md5=b9b0f2e81b7cc9ba8624559a11bf2241"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-05",
+      "texto": "Cadastrado no Sistema em: 05/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563817&md5=b9b0f2e81b7cc9ba8624559a11bf2241"
+      ]
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Protocolado em: 05/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:32:45"
+}

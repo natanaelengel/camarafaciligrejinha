@@ -1,0 +1,64 @@
+{
+  "id": 95953,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95953",
+  "titulo": "REQ 431/2025 - Solicita a retirada dos Projetos de Lei do Legislativo nºs 012 e 020/25.",
+  "sigla": "REQ",
+  "numero": 431,
+  "ano": 2025,
+  "ementa": "Solicita a retirada dos Projetos de Lei do Legislativo nºs 012 e 020/25.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-05-07",
+  "ultima_movimentacao": "2025-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557580&md5=cfe0063adb252c257ebaa90ae624843f"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-07",
+      "texto": "Cadastrado no Sistema em: 07/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557580&md5=cfe0063adb252c257ebaa90ae624843f"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-13",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:29"
+}

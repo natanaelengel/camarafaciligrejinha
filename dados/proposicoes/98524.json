@@ -1,0 +1,92 @@
+{
+  "id": 98524,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98524",
+  "titulo": "ME 054/2026 - Mensagem Aditiva nº 054 ao PL 058/26, Autoriza o Poder Executivo a demolir as estruturas antigas e remover e realocar os restos mortais do Cemitério Municipal de Igrejinha, que especifica.",
+  "sigla": "ME",
+  "numero": 54,
+  "ano": 2026,
+  "ementa": "Mensagem Aditiva nº 054 ao PL 058/26, Autoriza o Poder Executivo a demolir as estruturas antigas e remover e realocar os restos mortais do Cemitério Municipal de Igrejinha, que especifica.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2026-11-10",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22245.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573058&md5=288784341ecebbd689a7f44d18a81029"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-10",
+      "texto": "Cadastrado no Sistema em: 10/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22245.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-10",
+      "texto": "Protocolado em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-10",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573058&md5=288784341ecebbd689a7f44d18a81029"
+      ]
+    },
+    {
+      "data": "2026-11-24",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-02",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10",
+    "2026-11-24",
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:28"
+}

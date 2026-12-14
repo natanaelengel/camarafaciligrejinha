@@ -1,0 +1,76 @@
+{
+  "id": 98046,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98046",
+  "titulo": "REQ 696/2026 - Requer envio de ofício à EGR, solicitando a poda da vegetação às margens da RS-115, no trecho compreendido entre os bairros XV de Novembro e Saibreira.",
+  "sigla": "REQ",
+  "numero": 696,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à EGR, solicitando a poda da vegetação às margens da RS-115, no trecho compreendido entre os bairros XV de Novembro e Saibreira.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-07-20",
+  "ultima_movimentacao": "2026-07-23",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21320.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21364.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-20",
+      "texto": "Cadastrado no Sistema em: 20/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569797&md5=db824693727da88102b270ae8d886a2e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21320.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-23",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21364.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-22",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:47:16"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 96871,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96871",
+  "titulo": "PDP 1115/2025 - Solicita à Secretaria de Obras a pintura amarela do meio-fio na vaga de estacionamento localizada em frente ao nº 80 da Rua Berthalina Kirsch.",
+  "sigla": "PDP",
+  "numero": 1115,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras a pintura amarela do meio-fio na vaga de estacionamento localizada em frente ao nº 80 da Rua Berthalina Kirsch.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-27",
+  "ultima_movimentacao": "2025-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562804&md5=ba8a533736e43a6313d5110929b0a250"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19101.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19296.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-27",
+      "texto": "Cadastrado no Sistema em: 27/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562804&md5=ba8a533736e43a6313d5110929b0a250"
+      ]
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Protocolado em: 27/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Apreciação em Plenário em: 28/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19101.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19296.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:39:33"
+}

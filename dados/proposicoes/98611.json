@@ -1,0 +1,75 @@
+{
+  "id": 98611,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98611",
+  "titulo": "VC 1129/2026 - À Secretaria de Educação e a toda a comunidade escolar pelo cumprimento das cinco exigências estabelecidas pelo Ministério da Educação para habilitação ao Valor Aluno Ano por Resultados.",
+  "sigla": "VC",
+  "numero": 1129,
+  "ano": 2026,
+  "ementa": "À Secretaria de Educação e a toda a comunidade escolar pelo cumprimento das cinco exigências estabelecidas pelo Ministério da Educação para habilitação ao Valor Aluno Ano por Resultados.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-11-30",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573259&md5=f4f6fb737c4a1794cb7bfebfec935f6e"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22461.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-30",
+      "texto": "Cadastrado no Sistema em: 30/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573259&md5=f4f6fb737c4a1794cb7bfebfec935f6e"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Protocolado em: 30/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22461.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-02",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:38"
+}

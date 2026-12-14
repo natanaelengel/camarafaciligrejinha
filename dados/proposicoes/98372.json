@@ -1,0 +1,64 @@
+{
+  "id": 98372,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98372",
+  "titulo": "REQ 944/2026 - Solicita o arquivamento do Projeto de Lei Complementar do Legislativo 001/26.",
+  "sigla": "REQ",
+  "numero": 944,
+  "ano": 2026,
+  "ementa": "Solicita o arquivamento do Projeto de Lei Complementar do Legislativo 001/26.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-09-28",
+  "ultima_movimentacao": "2026-09-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571762&md5=963fba4e9b97862972e701ffcefa6d27"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-28",
+      "texto": "Cadastrado no Sistema em: 28/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571762&md5=963fba4e9b97862972e701ffcefa6d27"
+      ]
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Protocolado em: 28/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:32:15"
+}

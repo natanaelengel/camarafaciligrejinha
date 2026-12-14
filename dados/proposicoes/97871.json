@@ -1,0 +1,75 @@
+{
+  "id": 97871,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97871",
+  "titulo": "VC 572/2026 - À Associação de Moradores de Rochedo, pela passagem de seus 33 anos de fundação e pela realização do 2º Jantar - Baile de Aniversário.",
+  "sigla": "VC",
+  "numero": 572,
+  "ano": 2026,
+  "ementa": "À Associação de Moradores de Rochedo, pela passagem de seus 33 anos de fundação e pela realização do 2º Jantar - Baile de Aniversário.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-06-08",
+  "ultima_movimentacao": "2026-06-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568793&md5=ee9cb373d5f8c4ada8237aefd255591b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21029.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-08",
+      "texto": "Cadastrado no Sistema em: 08/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568793&md5=ee9cb373d5f8c4ada8237aefd255591b"
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Protocolado em: 08/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21029.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:54:56"
+}

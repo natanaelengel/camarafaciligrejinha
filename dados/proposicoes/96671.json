@@ -1,0 +1,140 @@
+{
+  "id": 96671,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96671",
+  "titulo": "PR 007/2025 - Institui a obrigatoriedade da presença de intérprete ou tradutor da Língua Brasileira de Sinais (LIBRAS) em Sessões Ordinárias, Extraordinárias, Audiências Públicas e Transmissões realizadas na Câmara Municipal de Igrejinha e dá outras providências.",
+  "sigla": "PR",
+  "numero": 7,
+  "ano": 2025,
+  "ementa": "Institui a obrigatoriedade da presença de intérprete ou tradutor da Língua Brasileira de Sinais (LIBRAS) em Sessões Ordinárias, Extraordinárias, Audiências Públicas e Transmissões realizadas na Câmara Municipal de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Projeto de Resolução (PR)",
+  "inicio_tramitacao": "2025-09-12",
+  "ultima_movimentacao": "2025-11-06",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18654.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19157.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/19158.docx"
+    },
+    {
+      "nome": "Promulgado pelo Legislativo Municipal",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=promulgado_pelo_legislativo_municipal&url=uploads/19181.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-12",
+      "texto": "Cadastrado no Sistema em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561600&md5=3c4011baaffbc776d145dffc6c952502",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18654.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Protocolado em: 12/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer e Comissão de Constituição e Justiça em: 04/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96907"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563020&md5=35651426047a4abb9db7b21720cdbd99",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19157.docx"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563022&md5=05df60369ae054d04502b898e17ec3e4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19158.docx"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Encaminhado para Promulgação pelo Legislativo",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 05/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19181.pdf"
+      ]
+    }
+  ],
+  "situacao": "promulgada",
+  "situacao_texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 05/11/2025",
+  "situacao_data": "2025-11-06",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16",
+    "2025-11-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:38"
+}

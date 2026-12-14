@@ -1,0 +1,75 @@
+{
+  "id": 95485,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95485",
+  "titulo": "REQ 071/2025 - Solicita envio de ofício a RGE, requerendo reparo e substituição do poste de madeira, por concreto, localizado na Rua da República, em frente à casa nº 528, Bairro Centro.",
+  "sigla": "REQ",
+  "numero": 71,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício a RGE, requerendo reparo e substituição do poste de madeira, por concreto, localizado na Rua da República, em frente à casa nº 528, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-20",
+  "ultima_movimentacao": "2025-01-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554814&md5=365249fd204890a11caa95b4cdf4c00a"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16603.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-20",
+      "texto": "Cadastrado no Sistema em: 20/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554814&md5=365249fd204890a11caa95b4cdf4c00a"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Protocolado em: 22/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16603.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-28",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:41:35"
+}

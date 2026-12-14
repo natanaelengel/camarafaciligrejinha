@@ -1,0 +1,86 @@
+{
+  "id": 97362,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97362",
+  "titulo": "IND 213/2026 - Sugere ao Executivo realizar a reforma do telhado da EMEI Pink.",
+  "sigla": "IND",
+  "numero": 213,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar a reforma do telhado da EMEI Pink.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-02-19",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565671&md5=ab91cfd60988f2718c58284f47c7f6be"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19971.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20376.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-19",
+      "texto": "Cadastrado no Sistema em: 19/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565671&md5=ab91cfd60988f2718c58284f47c7f6be"
+      ]
+    },
+    {
+      "data": "2026-02-19",
+      "texto": "Protocolado em: 19/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-19",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19971.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20376.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:17:10"
+}

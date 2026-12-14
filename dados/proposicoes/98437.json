@@ -1,0 +1,87 @@
+{
+  "id": 98437,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98437",
+  "titulo": "PDP 1000/2026 - Solicita ao Executivo a manutenção da Rua São Francisco, no Bairro Figueira.",
+  "sigla": "PDP",
+  "numero": 1000,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a manutenção da Rua São Francisco, no Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-16",
+  "ultima_movimentacao": "2026-11-23",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22100.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22123.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22340.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-16",
+      "texto": "Cadastrado no Sistema em: 16/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572246&md5=32e0286dc86a8566ab9641624b60fb56",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22100.jpeg"
+      ]
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Protocolado em: 16/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Apreciação em Plenário em: 19/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22123.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22340.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:29:14"
+}

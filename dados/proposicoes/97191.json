@@ -1,0 +1,86 @@
+{
+  "id": 97191,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97191",
+  "titulo": "PINF 079/2026 - Questiona ao Executivo qual a justificativa para que as crianças de 4 e 5 anos não possam mais frequentar o CEMAE.",
+  "sigla": "PINF",
+  "numero": 79,
+  "ano": 2026,
+  "ementa": "Questiona ao Executivo qual a justificativa para que as crianças de 4 e 5 anos não possam mais frequentar o CEMAE.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-01-30",
+  "ultima_movimentacao": "2026-03-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564719&md5=882640e4f23e8035ce8356e3cde440d3"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19735.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20074.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-01-30",
+      "texto": "Cadastrado no Sistema em: 30/01/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564719&md5=882640e4f23e8035ce8356e3cde440d3"
+      ]
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Protocolado em: 02/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19735.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20074.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:24:45"
+}

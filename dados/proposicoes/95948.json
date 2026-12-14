@@ -1,0 +1,86 @@
+{
+  "id": 95948,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95948",
+  "titulo": "IND 427/2025 - Sugere ao Executivo que estude a possibilidade de realizar a extensão da rede de esgoto na Rua do Umbú, nos fundos do terreno do nº 116, Bairro Figueira.",
+  "sigla": "IND",
+  "numero": 427,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de realizar a extensão da rede de esgoto na Rua do Umbú, nos fundos do terreno do nº 116, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-05-06",
+  "ultima_movimentacao": "2025-05-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557523&md5=c834d46f851a36a1f436f5a1cb58dc38"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17455.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17565.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-06",
+      "texto": "Cadastrado no Sistema em: 06/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557523&md5=c834d46f851a36a1f436f5a1cb58dc38"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17455.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-29",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17565.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-13",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:43"
+}

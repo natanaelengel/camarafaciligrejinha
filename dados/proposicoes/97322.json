@@ -1,0 +1,93 @@
+{
+  "id": 97322,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97322",
+  "titulo": "EM 001/2026 - Emenda Modificativa 001 ao PLL 001/26, que Denomina via pública no Bairro Garibaldi.",
+  "sigla": "EM",
+  "numero": 1,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 001 ao PLL 001/26, que Denomina via pública no Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-02-12",
+  "ultima_movimentacao": "2026-03-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565463&md5=7ff9dcf7746052c70041cec793c5de6c"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19940.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-12",
+      "texto": "Cadastrado no Sistema em: 12/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565463&md5=7ff9dcf7746052c70041cec793c5de6c"
+      ]
+    },
+    {
+      "data": "2026-02-12",
+      "texto": "Protocolado em: 12/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-12",
+      "texto": "Apreciação em Plenário em: 18/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-19",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-02-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565783&md5=1cb788b50c123f1c2500848eac68e8c0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19940.docx"
+      ]
+    },
+    {
+      "data": "2026-02-23",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-02",
+      "texto": "Apreciação em Plenário em: 03/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-03-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-18",
+    "2026-02-23",
+    "2026-03-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:18:50"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95549,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95549",
+  "titulo": "IND 120/2025 - Sugere ao Executivo que a construção do terceiro Centro Municipal de Atividades Educacionais- CEMAE receba o nome de Gládis Flesch.",
+  "sigla": "IND",
+  "numero": 120,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que a construção do terceiro Centro Municipal de Atividades Educacionais- CEMAE receba o nome de Gládis Flesch.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-02-11",
+  "ultima_movimentacao": "2025-03-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555222&md5=49743c56e26fe627197cf91ef3d2a17a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16734.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16889.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-02-11",
+      "texto": "Cadastrado no Sistema em: 11/02/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555222&md5=49743c56e26fe627197cf91ef3d2a17a"
+      ]
+    },
+    {
+      "data": "2025-02-26",
+      "texto": "Protocolado em: 26/02/2025",
+      "links": []
+    },
+    {
+      "data": "2025-02-26",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16734.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16889.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-06",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:38:28"
+}

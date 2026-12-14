@@ -1,0 +1,75 @@
+{
+  "id": 95946,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95946",
+  "titulo": "VP 425/2025 - Aos familiares de Osmar Manoel Ferreira, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 425,
+  "ano": 2025,
+  "ementa": "Aos familiares de Osmar Manoel Ferreira, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-05-06",
+  "ultima_movimentacao": "2025-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557521&md5=e5602756d226a1f0b6c72a3052340602"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17457.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-06",
+      "texto": "Cadastrado no Sistema em: 06/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557521&md5=e5602756d226a1f0b6c72a3052340602"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17457.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:49"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 95439,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95439",
+  "titulo": "IND 039/2025 - Sugere ao Executivo que estude a possibilidade de instalar pontos de hidratação com água gelada em praças e locais onde tem prática de esportes.",
+  "sigla": "IND",
+  "numero": 39,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de instalar pontos de hidratação com água gelada em praças e locais onde tem prática de esportes.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-10",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16437.jpg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16484.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16565.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-10",
+      "texto": "Cadastrado no Sistema em: 10/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554569&md5=6b2dc7d42409fc921ca0c2f4c2600b44",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16437.jpg"
+      ]
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Protocolado em: 10/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16484.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16565.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:43:44"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 98186,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98186",
+  "titulo": "REQ 806/2026 - Requerem à Mesa Diretora a realização de Sessão Solene em homenagem aos 60 anos do Sindicato dos Trabalhadores Agricultores Familiares de Igrejinha, para dia 29 de setembro.",
+  "sigla": "REQ",
+  "numero": 806,
+  "ano": 2026,
+  "ementa": "Requerem à Mesa Diretora a realização de Sessão Solene em homenagem aos 60 anos do Sindicato dos Trabalhadores Agricultores Familiares de Igrejinha, para dia 29 de setembro.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-08-14",
+  "ultima_movimentacao": "2026-08-19",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570628&md5=544651b1dd59627d133084b5b89db09f"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-14",
+      "texto": "Cadastrado no Sistema em: 14/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570628&md5=544651b1dd59627d133084b5b89db09f"
+      ]
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Protocolado em: 17/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-19",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:41:05"
+}

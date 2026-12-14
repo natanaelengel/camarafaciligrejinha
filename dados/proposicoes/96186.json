@@ -1,0 +1,75 @@
+{
+  "id": 96186,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96186",
+  "titulo": "VC 612/2025 - Ao aluno Willyan Oliveira Lange, da Escola Vila Nova, pela brilhante conquista da medalha de bronze na 19ª Olimpíada Brasileira de Matemática das Escolas Públicas– OBMEP– 2024.",
+  "sigla": "VC",
+  "numero": 612,
+  "ano": 2025,
+  "ementa": "Ao aluno Willyan Oliveira Lange, da Escola Vila Nova, pela brilhante conquista da medalha de bronze na 19ª Olimpíada Brasileira de Matemática das Escolas Públicas– OBMEP– 2024.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-06-25",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558799&md5=333addaad889760287bc1110390e6b05"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17884.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-25",
+      "texto": "Cadastrado no Sistema em: 25/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558799&md5=333addaad889760287bc1110390e6b05"
+      ]
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Protocolado em: 26/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Apreciação em Plenário em: 30/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17884.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:10:13"
+}

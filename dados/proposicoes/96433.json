@@ -1,0 +1,148 @@
+{
+  "id": 96433,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96433",
+  "titulo": "PV 041/2025 - Denomina via pública no Bairro Lajeadinho.",
+  "sigla": "PV",
+  "numero": 41,
+  "ano": 2025,
+  "ementa": "Denomina via pública no Bairro Lajeadinho.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-06",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18290.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18361.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18362.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18599.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18939.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-06",
+      "texto": "Cadastrado no Sistema em: 06/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560312&md5=f57fd56d77eb60677af275d860701af2",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18290.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Protocolado em: 06/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560648&md5=3b821e62aa8f34bbcb748fa072e984c4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18361.docx"
+      ]
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Encaminhado à",
+      "links": []
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18362.docx"
+      ]
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Pedido de Vistas por Neimar Parreira",
+      "links": []
+    },
+    {
+      "data": "2025-08-25",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Adiada a Votação",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18599.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 08/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18939.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 08/09/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11",
+    "2025-08-18",
+    "2025-08-25",
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:03"
+}

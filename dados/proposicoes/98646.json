@@ -1,0 +1,64 @@
+{
+  "id": 98646,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98646",
+  "titulo": "PDP 1160/2026 - Solicita ao Executivo reparos no muro de contenção localizado na Rua Berthalina Kirsch, no Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 1160,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo reparos no muro de contenção localizado na Rua Berthalina Kirsch, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-12-07",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573468&md5=818d36dca347f1ec700e4f6212cae4c8"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-07",
+      "texto": "Cadastrado no Sistema em: 07/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573468&md5=818d36dca347f1ec700e4f6212cae4c8"
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Protocolado em: 07/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-12-09",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:20:07"
+}

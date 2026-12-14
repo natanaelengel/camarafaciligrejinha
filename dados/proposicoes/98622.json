@@ -1,0 +1,64 @@
+{
+  "id": 98622,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98622",
+  "titulo": "PL 060/2026 - Altera e acrescenta dispositivos à Lei Municipal nº 4.357, de 8 de março de 2012, para reestruturar e detalhar o Fundo Especial dos Direitos da Mulher (FEDM), estabelecendo a gestão compartilhada entre o Organismo de Políticas para as Mulheres (OPM), a Secretaria Municipal de Desenvolvimento Social e o COMDIM.",
+  "sigla": "PL",
+  "numero": 60,
+  "ano": 2026,
+  "ementa": "Altera e acrescenta dispositivos à Lei Municipal nº 4.357, de 8 de março de 2012, para reestruturar e detalhar o Fundo Especial dos Direitos da Mulher (FEDM), estabelecendo a gestão compartilhada entre o Organismo de Políticas para as Mulheres (OPM), a Secretaria Municipal de Desenvolvimento Social e o COMDIM.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-12-01",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22453.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-01",
+      "texto": "Cadastrado no Sistema em: 01/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22453.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Protocolado em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:12"
+}

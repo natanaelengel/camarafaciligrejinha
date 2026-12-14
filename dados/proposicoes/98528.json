@@ -1,0 +1,75 @@
+{
+  "id": 98528,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98528",
+  "titulo": "IND 1070/2026 - Sugere ao Executivo instalar uma torneira na entrada da praça localizada na Rua Porto Alegre, Bairro Vila Nova.",
+  "sigla": "IND",
+  "numero": 1070,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo instalar uma torneira na entrada da praça localizada na Rua Porto Alegre, Bairro Vila Nova.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-11-11",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572746&md5=231e8c7d560f97f90e8c473505f28840"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22332.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-11",
+      "texto": "Cadastrado no Sistema em: 11/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572746&md5=231e8c7d560f97f90e8c473505f28840"
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Protocolado em: 13/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22332.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:19"
+}

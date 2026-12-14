@@ -1,0 +1,86 @@
+{
+  "id": 97718,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97718",
+  "titulo": "IND 475/2026 - Sugere ao Executivo realizar a abertura da ligação entre as Ruas das Araucárias e do Louro, Bairro Bom Pastor, bem como implantar sentido único na Rua das Araucárias.",
+  "sigla": "IND",
+  "numero": 475,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar a abertura da ligação entre as Ruas das Araucárias e do Louro, Bairro Bom Pastor, bem como implantar sentido único na Rua das Araucárias.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-04-28",
+  "ultima_movimentacao": "2026-05-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567763&md5=2a29ff279851d0098656c53021bb86fd"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20741.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20922.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-28",
+      "texto": "Cadastrado no Sistema em: 28/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567763&md5=2a29ff279851d0098656c53021bb86fd"
+      ]
+    },
+    {
+      "data": "2026-04-30",
+      "texto": "Protocolado em: 30/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-06",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-07",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20741.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20922.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-06",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-05"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:01:35"
+}

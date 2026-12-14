@@ -1,0 +1,137 @@
+{
+  "id": 96697,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96697",
+  "titulo": "PL 071/2025 - Altera dispositivo na Lei nº 5.126, de 03 de agosto de 2018 que “Dispõe sobre alterações e dá nova redação ao Estatuto dos Servidores Públicos do Município de Igrejinha.”",
+  "sigla": "PL",
+  "numero": 71,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei nº 5.126, de 03 de agosto de 2018 que “Dispõe sobre alterações e dá nova redação ao Estatuto dos Servidores Públicos do Município de Igrejinha.”",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-09-16",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18704.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18774.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18775.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18776.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18873.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18946.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-16",
+      "texto": "Cadastrado no Sistema em: 16/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18704.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-16",
+      "texto": "Protocolado em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-16",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561907&md5=23e6502d507d6c93a41025393e6797ae",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18774.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18775.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18776.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-30",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18873.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 02/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18946.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 02/10/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16",
+    "2025-09-23",
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:47:24"
+}

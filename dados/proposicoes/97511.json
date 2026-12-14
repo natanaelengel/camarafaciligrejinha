@@ -1,0 +1,98 @@
+{
+  "id": 97511,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97511",
+  "titulo": "PDP 324/2026 - Solicitam ao Executivo manutenção nos pontos de iluminação pública da localidade de Linha Caloni.",
+  "sigla": "PDP",
+  "numero": 324,
+  "ano": 2026,
+  "ementa": "Solicitam ao Executivo manutenção nos pontos de iluminação pública da localidade de Linha Caloni.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-03-23",
+  "ultima_movimentacao": "2026-04-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566626&md5=8d4a113e91d34d016338d94719f65e5d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20313.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20558.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-23",
+      "texto": "Cadastrado no Sistema em: 23/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566626&md5=8d4a113e91d34d016338d94719f65e5d"
+      ]
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Protocolado em: 23/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20313.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20558.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:10:32"
+}

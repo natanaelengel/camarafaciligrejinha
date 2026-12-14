@@ -1,0 +1,109 @@
+{
+  "id": 97890,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97890",
+  "titulo": "PCE 001/2026 - Altera e inclui dispositivos na Lei Complementar nº 006, de 15 de outubro de 2020, que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2001.",
+  "sigla": "PCE",
+  "numero": 1,
+  "ano": 2026,
+  "ementa": "Altera e inclui dispositivos na Lei Complementar nº 006, de 15 de outubro de 2020, que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2001.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei Complementar do Executivo (PCE)",
+  "inicio_tramitacao": "2026-06-10",
+  "ultima_movimentacao": "2026-08-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21039.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21201.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21248.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/21485.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-10",
+      "texto": "Cadastrado no Sistema em: 10/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21039.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Protocolado em: 10/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Apreciação em Plenário em: 16/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-07",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569447&md5=391d7233663f5d59757954c64088db7d",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21201.docx"
+      ]
+    },
+    {
+      "data": "2026-07-07",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21248.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-07",
+      "texto": "Sancionado em: 10/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21485.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 10/07/2026",
+  "situacao_data": "2026-08-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-16",
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:54:02"
+}

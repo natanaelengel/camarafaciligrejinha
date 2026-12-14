@@ -1,0 +1,163 @@
+{
+  "id": 96610,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96610",
+  "titulo": "PCE 003/2025 - Altera e inclui dispositivos na Lei Municipal nº 1.213, de 29 de dezembro de 1989, que estabelece o Código Tributário do Município, consolida a legislação tributária e dá outras providências.",
+  "sigla": "PCE",
+  "numero": 3,
+  "ano": 2025,
+  "ementa": "Altera e inclui dispositivos na Lei Municipal nº 1.213, de 29 de dezembro de 1989, que estabelece o Código Tributário do Município, consolida a legislação tributária e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei Complementar do Executivo (PCE)",
+  "inicio_tramitacao": "2025-09-02",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18534.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18696.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18697.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18698.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18699.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18700.docx"
+    },
+    {
+      "nome": "Documento Anexado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=documento_anexado&url=uploads/18709.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18800.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18943.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-02",
+      "texto": "Cadastrado no Sistema em: 02/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18534.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Protocolado em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-11",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18696.docx"
+      ]
+    },
+    {
+      "data": "2025-09-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18697.docx"
+      ]
+    },
+    {
+      "data": "2025-09-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18698.docx"
+      ]
+    },
+    {
+      "data": "2025-09-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18699.docx"
+      ]
+    },
+    {
+      "data": "2025-09-11",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18700.docx"
+      ]
+    },
+    {
+      "data": "2025-09-16",
+      "texto": "Documento Anexado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18709.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-24",
+      "texto": "Aprovado por 6X1",
+      "links": []
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18800.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 26/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18943.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 26/09/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02",
+    "2025-09-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:51:16"
+}

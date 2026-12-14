@@ -1,0 +1,86 @@
+{
+  "id": 95886,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95886",
+  "titulo": "PDP 379/2025 - Solicita ao Executivo a manutenção do desnível no asfalto da ponte do arroio, entroncamento da Rua Anita Garibaldi com a Rua Jorge Alves da Silva.",
+  "sigla": "PDP",
+  "numero": 379,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção do desnível no asfalto da ponte do arroio, entroncamento da Rua Anita Garibaldi com a Rua Jorge Alves da Silva.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557169&md5=90be008d5f4fdcc84f745b4d219b5be6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17334.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17483.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557169&md5=90be008d5f4fdcc84f745b4d219b5be6"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Protocolado em: 24/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17334.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17483.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:23"
+}

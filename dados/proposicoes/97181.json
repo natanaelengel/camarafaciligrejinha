@@ -1,0 +1,43 @@
+{
+  "id": 97181,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97181",
+  "titulo": "VTT 008/2025 - Veto 008 ao PLL 069/25, que Denomina vias públicas no Loteamento Jasmim, no Bairro Invernada.",
+  "sigla": "VTT",
+  "numero": 8,
+  "ano": 2025,
+  "ementa": "Veto 008 ao PLL 069/25, que Denomina vias públicas no Loteamento Jasmim, no Bairro Invernada.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Veto (VTT)",
+  "inicio_tramitacao": null,
+  "ultima_movimentacao": null,
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19677.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19909.docx"
+    }
+  ],
+  "tramitacao": [],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:25:15"
+}

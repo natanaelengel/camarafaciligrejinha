@@ -1,0 +1,81 @@
+{
+  "id": 98113,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98113",
+  "titulo": "VC 745/2026 - À Padaria Q’Doce, pela comemoração de seus 48 anos de história.",
+  "sigla": "VC",
+  "numero": 745,
+  "ano": 2026,
+  "ementa": "À Padaria Q’Doce, pela comemoração de seus 48 anos de história.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-07-31",
+  "ultima_movimentacao": "2026-08-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570170&md5=c123eb86023b383c38f784a0028d0832"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21465.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-31",
+      "texto": "Cadastrado no Sistema em: 31/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570170&md5=c123eb86023b383c38f784a0028d0832"
+      ]
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Protocolado em: 03/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21465.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:44:21"
+}

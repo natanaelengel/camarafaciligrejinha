@@ -1,0 +1,86 @@
+{
+  "id": 95727,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95727",
+  "titulo": "PDP 253/2025 - Solicita ao Executivo que providencie melhorias na Praça Vilmar Pereira, situada no Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 253,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie melhorias na Praça Vilmar Pereira, situada no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-03-27",
+  "ultima_movimentacao": "2025-04-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556276&md5=7cac74ff5400e7ef2ab2add80200e8e2"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17011.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17196.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-27",
+      "texto": "Cadastrado no Sistema em: 27/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556276&md5=7cac74ff5400e7ef2ab2add80200e8e2"
+      ]
+    },
+    {
+      "data": "2025-03-28",
+      "texto": "Protocolado em: 28/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-28",
+      "texto": "Apreciação em Plenário em: 31/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17011.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17196.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-31"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:30:38"
+}

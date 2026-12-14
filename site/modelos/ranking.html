@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<div class="sobretitulo">Legislatura 2025–2028 · dados até {{ atualizado }}</div>
+<h1>Ranking dos vereadores</h1>
+<p class="lead">Cada coluna mede uma coisa diferente, por isso não existe nota geral. Em cada coluna, o número em destaque é o maior da Câmara.</p>
+</section>
+<section class="grade g3">
+{% for l in K.lideres %}<div class="cartao compacto"><span class="peq" style="font-weight: 600">{{ l.item }}</span><span style="font-family: var(--titulo); font-size: 22px; font-weight: 700; line-height: 1.2">{{ l.quem }}</span><span style="font-size: 14px; color: var(--acento); font-weight: 600">{{ l.valor }}</span>{% if l.nota %}<span class="peq">{{ l.nota }}</span>{% endif %}</div>
+{% endfor %}
+</section>
+<section class="cartao" style="padding: 12px">
+<div class="rolagem"><table class="tabela-ranking">
+<thead><tr><th>Vereador</th><th class="d">Presença</th><th class="d">Proposições</th><th class="d">Projetos de lei*</th><th class="d">Leis aprovadas*</th><th class="d">Nomes de rua</th><th class="d">Perguntas oficiais</th><th class="d">Pedidos de conserto</th><th class="d">Homenagens</th><th class="d">Recursos anunciados**</th></tr></thead>
+<tbody>
+{% for r in K.linhas %}<tr>
+<td><a class="quem" href="vereadores/{{ r.slug }}.html"><img src="fotos/{{ fotos[r.slug] }}" alt="" width="40" height="40"><span><strong>{{ r.nome }}</strong><small>{{ r.partido }}</small></span></a></td>
+{% for k, cor in cols %}{% set c = r.cel[k] %}<td class="d"><span class="{{ 'maior' if c.topo else '' }}">{{ c.txt }}</span><div class="mini"><div style="width: {{ c.largura }}; background: {{ cor }}"></div></div></td>{% endfor %}
+</tr>
+{% endfor %}
+</tbody>
+</table></div>
+</section>
+<section class="grade g2">
+<div class="cartao compacto peq" style="font-size: 14px"><strong style="color: var(--tinta)">Como ler</strong>
+<span>* Projetos de lei e leis aprovadas não contam os que só dão nome a ruas e locais; esses estão na coluna "Nomes de rua". Leis aprovadas incluem as aprovadas com texto reescrito (substitutivo) e não contam as vetadas pelo prefeito.</span>
+<span>Quando um documento tem mais de um autor, ele conta para cada um. Presença: sessões e reuniões com lista publicada; cada vereador é medido pelas sessões em que constou na lista.</span></div>
+<div class="aviso" style="flex-direction: column; gap: 6px"><strong>** Recursos anunciados não são dados oficiais</strong><span>São valores que os próprios vereadores divulgaram, em notícias do site da Câmara. O dinheiro vem de deputados e senadores. Um anúncio não garante que o valor foi pago.</span>{% for v in K.licenciados %}<span>{{ v.nome }} está {{ v.cfg.nota or 'licenciado' }} e fica fora do ranking.</span>{% endfor %}</div>
+</section>
+{% endblock %}

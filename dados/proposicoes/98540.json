@@ -1,0 +1,65 @@
+{
+  "id": 98540,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98540",
+  "titulo": "PV 082/2026 - Veda a participação em licitações e a contratação, pelo Município de Igrejinha, de agentes políticos, ocupantes de cargos em comissão ou funções gratificadas, seus parentes até o terceiro grau e demais servidores públicos municipais.",
+  "sigla": "PV",
+  "numero": 82,
+  "ano": 2026,
+  "ementa": "Veda a participação em licitações e a contratação, pelo Município de Igrejinha, de agentes políticos, ocupantes de cargos em comissão ou funções gratificadas, seus parentes até o terceiro grau e demais servidores públicos municipais.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-11-13",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22291.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-13",
+      "texto": "Cadastrado no Sistema em: 13/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572824&md5=f37988d76785d6627c2958a4cee0443f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22291.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Protocolado em: 13/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-13",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:24:47"
+}

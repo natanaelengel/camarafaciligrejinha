@@ -1,0 +1,92 @@
+{
+  "id": 97958,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97958",
+  "titulo": "IND 636/2026 - Sugerem ao Executivo ampliar a oferta de aulas de futebol para crianças no Bairro Cohab e Bairro Figueira, bem como, implantar uma escolinha de futebol gratuita.",
+  "sigla": "IND",
+  "numero": 636,
+  "ano": 2026,
+  "ementa": "Sugerem ao Executivo ampliar a oferta de aulas de futebol para crianças no Bairro Cohab e Bairro Figueira, bem como, implantar uma escolinha de futebol gratuita.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-07-03",
+  "ultima_movimentacao": "2026-08-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569344&md5=1860832e9183cbb199863e328e118e2c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21242.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21518.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-03",
+      "texto": "Cadastrado no Sistema em: 03/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569344&md5=1860832e9183cbb199863e328e118e2c"
+      ]
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Protocolado em: 06/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21242.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21518.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:51:08"
+}

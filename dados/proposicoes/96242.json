@@ -1,0 +1,94 @@
+{
+  "id": 96242,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96242",
+  "titulo": "REQ 656/2025 - Requerem envio de ofício ao COMTRA, solicitando a realocação da faixa de segurança, atualmente situada na Rua Felipe dos Santos, Bairro Vila Nova, em frente à Delegacia da Polícia Civil.",
+  "sigla": "REQ",
+  "numero": 656,
+  "ano": 2025,
+  "ementa": "Requerem envio de ofício ao COMTRA, solicitando a realocação da faixa de segurança, atualmente situada na Rua Felipe dos Santos, Bairro Vila Nova, em frente à Delegacia da Polícia Civil.",
+  "autores": [
+    {
+      "nome": "Bancada do Progressistas",
+      "partido": "PP",
+      "tipo": "bancada",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-07-04",
+  "ultima_movimentacao": "2025-07-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17893.jpg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17922.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-04",
+      "texto": "Cadastrado no Sistema em: 04/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559132&md5=17d276663514ed7bbddf94b88bbfb2cd",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17893.jpg"
+      ]
+    },
+    {
+      "data": "2025-07-04",
+      "texto": "Protocolado em: 04/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-04",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17922.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:07:47"
+}

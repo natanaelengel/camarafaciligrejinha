@@ -1,0 +1,86 @@
+{
+  "id": 97623,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97623",
+  "titulo": "PDP 398/2026 - Solicita ao Executivo recapeamento asfáltico na Rua João Jorge Renck.",
+  "sigla": "PDP",
+  "numero": 398,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo recapeamento asfáltico na Rua João Jorge Renck.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-04-17",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567371&md5=637c70265099f31e66b895edc86c9d57"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20612.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20893.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-17",
+      "texto": "Cadastrado no Sistema em: 17/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567371&md5=637c70265099f31e66b895edc86c9d57"
+      ]
+    },
+    {
+      "data": "2026-04-17",
+      "texto": "Protocolado em: 17/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-17",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20612.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20893.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:05:58"
+}

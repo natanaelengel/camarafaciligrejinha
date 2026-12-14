@@ -1,0 +1,72 @@
+{
+  "id": 1377,
+  "url": "https://igrejinha.rs.leg.br/plenaria/visualizar/id/1377/?36o-reuniao-ordinaria.html",
+  "titulo": "36º Reunião Ordinária",
+  "tipo": "Reunião Ordinária",
+  "numero": 36,
+  "data": "2025-10-07",
+  "hora_inicial": "19h",
+  "hora_final": "21h50min",
+  "pauta_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19671/pauta_da_36_reunio.pdf",
+  "ata_pdf": "https://igrejinha.rs.leg.br/uploads/plenaria/19706/ata_36.pdf",
+  "video": "https://www.youtube.com/embed/1Zi1tJGJ-94",
+  "presencas": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "ausente",
+      "status_texto": "Não compareceu"
+    },
+    {
+      "nome": "Neimar Luiz Parreira",
+      "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    }
+  ],
+  "presentes_resumo": "8/9",
+  "legislatura": "2025-2028",
+  "coletado_em": "2026-12-10T11:39:50"
+}

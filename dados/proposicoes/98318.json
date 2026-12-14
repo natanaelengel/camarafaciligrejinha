@@ -1,0 +1,75 @@
+{
+  "id": 98318,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98318",
+  "titulo": "VC 896/2026 - A Senhora Alessandra Regina de Azambuja, Coordenadora da Defesa Civil, em reconhecimento à sua coragem, bravura, dedicação e incansável atuação na proteção e segurança da população.",
+  "sigla": "VC",
+  "numero": 896,
+  "ano": 2026,
+  "ementa": "A Senhora Alessandra Regina de Azambuja, Coordenadora da Defesa Civil, em reconhecimento à sua coragem, bravura, dedicação e incansável atuação na proteção e segurança da população.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-09-18",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571429&md5=9e673b60422d8b9d475bd18865a30070"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21858.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571429&md5=9e673b60422d8b9d475bd18865a30070"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21858.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-16",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:34:43"
+}

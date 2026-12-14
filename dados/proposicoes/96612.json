@@ -1,0 +1,70 @@
+{
+  "id": 96612,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96612",
+  "titulo": "EM 032/2025 - Emenda Aditiva 032 ao PDL 002/25, que Institui o “Prêmio Jurídico Alexandre Fidelis de Araújo” no município de Igrejinha.",
+  "sigla": "EM",
+  "numero": 32,
+  "ano": 2025,
+  "ementa": "Emenda Aditiva 032 ao PDL 002/25, que Institui o “Prêmio Jurídico Alexandre Fidelis de Araújo” no município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Comissão de Constituição e Justiça",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-09-02",
+  "ultima_movimentacao": "2025-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561247&md5=199fabe5d135a496eb36eee47250cc0a"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-02",
+      "texto": "Cadastrado no Sistema em: 02/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561247&md5=199fabe5d135a496eb36eee47250cc0a"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Protocolado em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:55:22"
+}

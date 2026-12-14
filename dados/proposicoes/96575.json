@@ -1,0 +1,64 @@
+{
+  "id": 96575,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96575",
+  "titulo": "ME 058/2025 - Mensagem Retificativa nº 058 ao PL 065/25, que Estabelece as Diretrizes Orçamentárias (LDO) para a elaboração da Lei Orçamentária para o exercício de 2026.",
+  "sigla": "ME",
+  "numero": 58,
+  "ano": 2025,
+  "ementa": "Mensagem Retificativa nº 058 ao PL 065/25, que Estabelece as Diretrizes Orçamentárias (LDO) para a elaboração da Lei Orçamentária para o exercício de 2026.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2025-08-28",
+  "ultima_movimentacao": "2025-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18519.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-28",
+      "texto": "Cadastrado no Sistema em: 28/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18519.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Protocolado em: 28/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:52:52"
+}

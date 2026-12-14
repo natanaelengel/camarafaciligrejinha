@@ -1,0 +1,70 @@
+{
+  "id": 96827,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96827",
+  "titulo": "PV 065/2025 - Institui, no âmbito do Município de Igrejinha, o Programa “Reconstruindo Vidas”, que estabelece prioridade no atendimento odontológico a vítimas de violência, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 65,
+  "ano": 2025,
+  "ementa": "Institui, no âmbito do Município de Igrejinha, o Programa “Reconstruindo Vidas”, que estabelece prioridade no atendimento odontológico a vítimas de violência, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-10-14",
+  "ultima_movimentacao": "2025-12-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19002.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-14",
+      "texto": "Cadastrado no Sistema em: 14/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562525&md5=daf3d0b852b1e555348f0311807503c8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19002.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Protocolado em: 15/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Retirado via Ofícios: Req. 1206/25 e Req. 1206/25 por Ana de Oliveira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1206/25 e Req. 1206/25 por Ana de Oliveira",
+  "situacao_data": "2025-12-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:41:27"
+}

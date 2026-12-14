@@ -1,0 +1,86 @@
+{
+  "id": 95420,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95420",
+  "titulo": "PDP 021/2025 - Solicita ao Executivo que providencie melhorias no trilho localizado ao lado do SESI.",
+  "sigla": "PDP",
+  "numero": 21,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie melhorias no trilho localizado ao lado do SESI.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-01-10",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554511&md5=07520beef1a0eb0824a057a54e1add0a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16490.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16571.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-10",
+      "texto": "Cadastrado no Sistema em: 10/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554511&md5=07520beef1a0eb0824a057a54e1add0a"
+      ]
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Protocolado em: 10/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16490.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16571.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:44:38"
+}

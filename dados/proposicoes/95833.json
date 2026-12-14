@@ -1,0 +1,64 @@
+{
+  "id": 95833,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95833",
+  "titulo": "REQ 346/2025 - Requer à Mesa Diretora que solicite parecer jurídico externo a respeito do Pedido de Vista, instrumento regimental assegurado aos vereadores conforme o artigo 129 do Regimento Interno.",
+  "sigla": "REQ",
+  "numero": 346,
+  "ano": 2025,
+  "ementa": "Requer à Mesa Diretora que solicite parecer jurídico externo a respeito do Pedido de Vista, instrumento regimental assegurado aos vereadores conforme o artigo 129 do Regimento Interno.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-11",
+  "ultima_movimentacao": "2025-04-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556822&md5=1d41b1d2173c98bbd476e395382fbe58"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-11",
+      "texto": "Cadastrado no Sistema em: 11/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556822&md5=1d41b1d2173c98bbd476e395382fbe58"
+      ]
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Protocolado em: 11/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:25:46"
+}

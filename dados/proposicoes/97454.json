@@ -1,0 +1,116 @@
+{
+  "id": 97454,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97454",
+  "titulo": "PV 015/2026 - Denomina via pública no Loteamento Multiparque, Bairro Figueira.",
+  "sigla": "PV",
+  "numero": 15,
+  "ano": 2026,
+  "ementa": "Denomina via pública no Loteamento Multiparque, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-03-09",
+  "ultima_movimentacao": "2026-04-02",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20191.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/20294.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/20353.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/20420.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-09",
+      "texto": "Cadastrado no Sistema em: 09/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566288&md5=0b0e2515d151a309aa556c74b6b16971",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20191.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-09",
+      "texto": "Protocolado em: 09/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-09",
+      "texto": "Apreciação em Plenário em: 10/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566554&md5=48204e3d79a8e26a058f064721b61071",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20294.docx"
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Apreciação em Plenário em: 17/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20353.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-02",
+      "texto": "Sancionado em: 26/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20420.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 26/03/2026",
+  "situacao_data": "2026-04-02",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-10",
+    "2026-03-17",
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:12:56"
+}

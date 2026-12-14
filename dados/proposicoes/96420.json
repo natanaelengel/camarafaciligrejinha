@@ -1,0 +1,115 @@
+{
+  "id": 96420,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96420",
+  "titulo": "EM 030/2025 - Emenda Aditiva 030 ao PL 057/25, que Altera e inclui dispositivos na Lei nº 2.927, de 03 de maio de 2000 que “Dispõe sobre o controle das populações animais, bem como sobre a prevenção e controle de zoonoses no município de Igrejinha, e dá outras providências.”.",
+  "sigla": "EM",
+  "numero": 30,
+  "ano": 2025,
+  "ementa": "Emenda Aditiva 030 ao PL 057/25, que Altera e inclui dispositivos na Lei nº 2.927, de 03 de maio de 2000 que “Dispõe sobre o controle das populações animais, bem como sobre a prevenção e controle de zoonoses no município de Igrejinha, e dá outras providências.”.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-08-04",
+  "ultima_movimentacao": "2025-08-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560178&md5=ebe80779630982655f8917529dcf03f0"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18242.docx"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560467&md5=f471c11a4b769ae49323531f9b51cd23"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-04",
+      "texto": "Cadastrado no Sistema em: 04/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560178&md5=ebe80779630982655f8917529dcf03f0"
+      ]
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Protocolado em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18242.docx"
+      ]
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560467&md5=f471c11a4b769ae49323531f9b51cd23"
+      ]
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Apreciação em Plenário em: 12/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-12",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04",
+    "2025-08-04",
+    "2025-08-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:35"
+}

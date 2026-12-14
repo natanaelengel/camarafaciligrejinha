@@ -1,0 +1,81 @@
+{
+  "id": 97315,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97315",
+  "titulo": "VP 174/2026 - Aos familiares de Idemar da Silva (Sagui), como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 174,
+  "ano": 2026,
+  "ementa": "Aos familiares de Idemar da Silva (Sagui), como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-02-11",
+  "ultima_movimentacao": "2026-02-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565381&md5=c2a7679cf404e0082cc0b2becb8c7787"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19947.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-11",
+      "texto": "Cadastrado no Sistema em: 11/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565381&md5=c2a7679cf404e0082cc0b2becb8c7787"
+      ]
+    },
+    {
+      "data": "2026-02-12",
+      "texto": "Protocolado em: 12/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-12",
+      "texto": "Apreciação em Plenário em: 18/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-19",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19947.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-02-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-18",
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:19:08"
+}

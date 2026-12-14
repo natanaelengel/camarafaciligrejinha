@@ -1,0 +1,643 @@
+{
+ "proposicoes_total": 2940,
+ "por_ano": {
+  "2025": 1554,
+  "2026": 1386
+ },
+ "por_sigla": {
+  "PDP": 973,
+  "IND": 507,
+  "REQ": 367,
+  "VC": 244,
+  "PINF": 183,
+  "PL": 163,
+  "PV": 158,
+  "VP": 136,
+  "EM": 99,
+  "PS": 27,
+  "MOC": 25,
+  "ME": 15,
+  "PR": 13,
+  "VTT": 9,
+  "PCE": 6,
+  "PELO": 5,
+  "DL": 5,
+  "PCL": 4,
+  "REC": 1
+ },
+ "leis": {
+  "camara": {
+   "total": 164,
+   "aprovados": 95,
+   "retirados": 47,
+   "vetados": 3,
+   "em_votacao": 19
+  },
+  "prefeitura": {
+   "total": 172,
+   "aprovados": 164,
+   "retirados": 4,
+   "em_votacao": 4
+  }
+ },
+ "leis_camara_so_nome_de_rua": 59,
+ "respostas_prefeitura": {
+  "pedidos_conserto": {
+   "total": 973,
+   "retirados": 5,
+   "respondidos": 937,
+   "sem_resposta": 22,
+   "sem_resposta_ha_mais_de_30_dias": 1,
+   "nao_enviados": 9,
+   "dias_ate_resposta_mediana": 20,
+   "respondidos_em_ate_30_dias": 720
+  },
+  "perguntas_oficiais": {
+   "total": 183,
+   "respondidos": 175,
+   "retirados": 1,
+   "sem_resposta": 6,
+   "nao_enviados": 1,
+   "dias_ate_resposta_mediana": 21,
+   "respondidos_em_ate_30_dias": 119
+  },
+  "indicacoes": {
+   "total": 507,
+   "respondidos": 486,
+   "retirados": 3,
+   "sem_resposta": 11,
+   "sem_resposta_ha_mais_de_30_dias": 1,
+   "nao_enviados": 7,
+   "dias_ate_resposta_mediana": 19,
+   "respondidos_em_ate_30_dias": 393
+  }
+ },
+ "sessoes": {
+  "2025": {
+   "sessoes": 50,
+   "horas": 127.2,
+   "presenca_media": 96.4,
+   "faltas": 16
+  },
+  "2026": {
+   "sessoes": 45,
+   "horas": 112.7,
+   "presenca_media": 96.8,
+   "faltas": 13
+  }
+ },
+ "vereadores": {
+  "Ana Maria de Oliveira de Sá": {
+   "partido": "PSB",
+   "total": 184,
+   "siglas": {
+    "VP": 13,
+    "IND": 22,
+    "MOC": 14,
+    "REQ": 25,
+    "PV": 11,
+    "PDP": 35,
+    "VC": 50,
+    "PR": 7,
+    "PELO": 1,
+    "PS": 2,
+    "DL": 2,
+    "EM": 2
+   },
+   "leis": {
+    "total": 12,
+    "aprovados": 4,
+    "nome_de_rua": 3,
+    "retirados": 7,
+    "vetados": 1
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 35,
+     "respondidos": 34,
+     "retirados": 1
+    },
+    "perguntas_oficiais": {},
+    "indicacoes": {
+     "total": 22,
+     "respondidos": 21,
+     "retirados": 1
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 50
+    },
+    "2026": {
+     "na_lista": 44,
+     "presente": 44
+    }
+   },
+   "faltas": {}
+  },
+  "Atila Rodrigo de Souza": {
+   "partido": "PSDB",
+   "total": 279,
+   "siglas": {
+    "IND": 46,
+    "REQ": 32,
+    "VP": 6,
+    "PDP": 113,
+    "MOC": 17,
+    "PV": 21,
+    "EM": 14,
+    "PS": 7,
+    "PR": 1,
+    "VC": 19,
+    "PINF": 2,
+    "DL": 1
+   },
+   "leis": {
+    "total": 21,
+    "aprovados": 7,
+    "retirados": 10,
+    "nome_de_rua": 1,
+    "em_votacao": 4
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 113,
+     "respondidos": 107,
+     "sem_resposta": 5,
+     "nao_enviados": 1
+    },
+    "perguntas_oficiais": {
+     "total": 2,
+     "respondidos": 2
+    },
+    "indicacoes": {
+     "total": 46,
+     "respondidos": 42,
+     "sem_resposta": 2,
+     "retirados": 2
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 50
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 45
+    }
+   },
+   "faltas": {}
+  },
+  "Dirceu Valdir Linden Junior": {
+   "partido": "PSB",
+   "total": 3,
+   "siglas": {
+    "REQ": 1,
+    "MOC": 2
+   },
+   "leis": {},
+   "respostas": {
+    "pedidos_conserto": {},
+    "perguntas_oficiais": {},
+    "indicacoes": {}
+   },
+   "presenca": {
+    "2026": {
+     "na_lista": 1,
+     "presente": 1
+    }
+   },
+   "faltas": {}
+  },
+  "Douglas Rodrigues Percoski": {
+   "partido": "PSB",
+   "total": 226,
+   "siglas": {
+    "PDP": 98,
+    "REQ": 32,
+    "VP": 2,
+    "MOC": 13,
+    "IND": 41,
+    "PV": 20,
+    "PS": 6,
+    "PR": 1,
+    "EM": 5,
+    "VC": 7,
+    "DL": 1
+   },
+   "leis": {
+    "total": 20,
+    "aprovados": 5,
+    "retirados": 11,
+    "em_votacao": 4
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 98,
+     "respondidos": 94,
+     "retirados": 1,
+     "sem_resposta": 1,
+     "nao_enviados": 2
+    },
+    "perguntas_oficiais": {},
+    "indicacoes": {
+     "total": 41,
+     "respondidos": 39,
+     "sem_resposta": 1,
+     "nao_enviados": 1
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 46
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 42
+    }
+   },
+   "faltas": {
+    "2025": [
+     "2025-06-16",
+     "2025-09-09",
+     "2025-09-23",
+     "2025-10-28"
+    ],
+    "2026": [
+     "2026-03-24",
+     "2026-08-25",
+     "2026-11-24"
+    ]
+   }
+  },
+  "Eliton Juliano Freitag": {
+   "partido": "MDB",
+   "total": 674,
+   "siglas": {
+    "IND": 84,
+    "PDP": 226,
+    "REQ": 79,
+    "EM": 34,
+    "VP": 8,
+    "PINF": 177,
+    "MOC": 16,
+    "PV": 19,
+    "VC": 20,
+    "PS": 5,
+    "PR": 2,
+    "PCL": 3,
+    "REC": 1
+   },
+   "leis": {
+    "total": 22,
+    "aprovados": 5,
+    "retirados": 8,
+    "vetados": 2,
+    "em_votacao": 7
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 226,
+     "retirados": 3,
+     "respondidos": 216,
+     "sem_resposta": 4,
+     "nao_enviados": 3
+    },
+    "perguntas_oficiais": {
+     "total": 177,
+     "respondidos": 169,
+     "retirados": 1,
+     "sem_resposta": 6,
+     "nao_enviados": 1
+    },
+    "indicacoes": {
+     "total": 84,
+     "respondidos": 80,
+     "sem_resposta": 1,
+     "nao_enviados": 3
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 47
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 44
+    }
+   },
+   "faltas": {
+    "2025": [
+     "2025-06-09",
+     "2025-10-14",
+     "2025-10-21"
+    ],
+    "2026": [
+     "2026-06-16"
+    ]
+   }
+  },
+  "Maxwel Luis de Matos": {
+   "partido": "PSB",
+   "total": 331,
+   "siglas": {
+    "VP": 4,
+    "MOC": 17,
+    "PV": 12,
+    "IND": 57,
+    "REQ": 35,
+    "PDP": 141,
+    "VC": 45,
+    "PINF": 2,
+    "PR": 4,
+    "PS": 1,
+    "EM": 11,
+    "DL": 1,
+    "PELO": 1
+   },
+   "leis": {
+    "total": 13,
+    "aprovados": 9,
+    "retirados": 4
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 141,
+     "respondidos": 139,
+     "sem_resposta": 2
+    },
+    "perguntas_oficiais": {
+     "total": 2,
+     "respondidos": 2
+    },
+    "indicacoes": {
+     "total": 57,
+     "respondidos": 57
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 50
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 45
+    }
+   },
+   "faltas": {}
+  },
+  "Neidi Ione Roos Zeni": {
+   "partido": "PP",
+   "total": 816,
+   "siglas": {
+    "REQ": 96,
+    "PDP": 258,
+    "IND": 172,
+    "VP": 83,
+    "PV": 36,
+    "VC": 120,
+    "MOC": 13,
+    "EM": 23,
+    "PR": 6,
+    "PS": 7,
+    "PCL": 1,
+    "PINF": 1
+   },
+   "leis": {
+    "total": 37,
+    "retirados": 12,
+    "aprovados": 25,
+    "nome_de_rua": 10
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 258,
+     "respondidos": 251,
+     "sem_resposta": 6,
+     "nao_enviados": 1
+    },
+    "perguntas_oficiais": {
+     "total": 1,
+     "respondidos": 1
+    },
+    "indicacoes": {
+     "total": 172,
+     "respondidos": 167,
+     "sem_resposta": 5
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 49
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 44
+    }
+   },
+   "faltas": {
+    "2025": [
+     "2025-01-13"
+    ],
+    "2026": [
+     "2026-11-10"
+    ]
+   }
+  },
+  "Neimar Luiz Parreira": {
+   "partido": "PP",
+   "total": 337,
+   "siglas": {
+    "VP": 49,
+    "PDP": 31,
+    "IND": 28,
+    "REQ": 78,
+    "MOC": 16,
+    "EM": 16,
+    "PV": 61,
+    "VC": 51,
+    "PR": 2,
+    "PELO": 2,
+    "PS": 2,
+    "DL": 1
+   },
+   "leis": {
+    "total": 63,
+    "aprovados": 57,
+    "nome_de_rua": 53,
+    "retirados": 2,
+    "em_votacao": 4
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 31,
+     "respondidos": 31
+    },
+    "perguntas_oficiais": {},
+    "indicacoes": {
+     "total": 28,
+     "respondidos": 27,
+     "nao_enviados": 1
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 50
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 45
+    }
+   },
+   "faltas": {}
+  },
+  "Patricia Silvana Wallauer": {
+   "partido": "PL",
+   "total": 271,
+   "siglas": {
+    "REQ": 44,
+    "VP": 18,
+    "MOC": 21,
+    "PDP": 66,
+    "PV": 11,
+    "IND": 37,
+    "EM": 21,
+    "VC": 45,
+    "PR": 3,
+    "PELO": 2,
+    "PS": 2,
+    "DL": 1
+   },
+   "leis": {
+    "total": 13,
+    "aprovados": 12,
+    "retirados": 1,
+    "nome_de_rua": 2
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 66,
+     "respondidos": 62,
+     "sem_resposta": 3,
+     "nao_enviados": 1
+    },
+    "perguntas_oficiais": {},
+    "indicacoes": {
+     "total": 37,
+     "respondidos": 33,
+     "sem_resposta": 2,
+     "nao_enviados": 2
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 49
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 44
+    }
+   },
+   "faltas": {
+    "2025": [
+     "2025-06-24"
+    ],
+    "2026": [
+     "2026-05-19"
+    ]
+   }
+  },
+  "Silvestre de Oliveira Garcia": {
+   "partido": "PP",
+   "total": 155,
+   "siglas": {
+    "IND": 34,
+    "VP": 10,
+    "PDP": 32,
+    "PV": 13,
+    "MOC": 18,
+    "REQ": 27,
+    "EM": 9,
+    "VC": 6,
+    "PR": 4,
+    "PS": 1,
+    "PINF": 1
+   },
+   "leis": {
+    "total": 13,
+    "aprovados": 12,
+    "nome_de_rua": 3,
+    "retirados": 1
+   },
+   "respostas": {
+    "pedidos_conserto": {
+     "total": 32,
+     "respondidos": 30,
+     "sem_resposta": 1,
+     "nao_enviados": 1
+    },
+    "perguntas_oficiais": {
+     "total": 1,
+     "respondidos": 1
+    },
+    "indicacoes": {
+     "total": 34,
+     "respondidos": 34
+    }
+   },
+   "presenca": {
+    "2025": {
+     "na_lista": 50,
+     "presente": 43
+    },
+    "2026": {
+     "na_lista": 45,
+     "presente": 38
+    }
+   },
+   "faltas": {
+    "2025": [
+     "2025-04-22",
+     "2025-04-28",
+     "2025-07-14",
+     "2025-09-30",
+     "2025-10-07",
+     "2025-10-14",
+     "2025-12-09"
+    ],
+    "2026": [
+     "2026-03-31",
+     "2026-04-07",
+     "2026-05-26",
+     "2026-08-18",
+     "2026-11-03",
+     "2026-11-10",
+     "2026-11-16"
+    ]
+   }
+  },
+  "Willian da Silva Procksch": {
+   "partido": "PP",
+   "total": 1,
+   "siglas": {
+    "REQ": 1
+   },
+   "leis": {},
+   "respostas": {
+    "pedidos_conserto": {},
+    "perguntas_oficiais": {},
+    "indicacoes": {}
+   },
+   "presenca": {},
+   "faltas": {}
+  }
+ }
+}

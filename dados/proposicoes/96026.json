@@ -1,0 +1,86 @@
+{
+  "id": 96026,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96026",
+  "titulo": "PDP 484/2025 - Solicita à Secretaria de Obras que providencie a sinalização do trecho danificado na Estrada Edgar Wily Wolff.",
+  "sigla": "PDP",
+  "numero": 484,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que providencie a sinalização do trecho danificado na Estrada Edgar Wily Wolff.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-05-23",
+  "ultima_movimentacao": "2025-06-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557968&md5=9934c0f40b9ae10867f742aed7140559"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17576.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17756.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-23",
+      "texto": "Cadastrado no Sistema em: 23/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557968&md5=9934c0f40b9ae10867f742aed7140559"
+      ]
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Protocolado em: 23/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Apreciação em Plenário em: 26/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17576.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17756.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:17:22"
+}

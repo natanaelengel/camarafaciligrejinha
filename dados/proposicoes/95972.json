@@ -1,0 +1,75 @@
+{
+  "id": 95972,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95972",
+  "titulo": "VC 446/2025 - Ao aluno da APAE, Gabriel Schäeffer, que conquistou o 1º lugar na prova de caminhada PC durante a 22ª Olimpíada Estadual da Federação das APAEs do RS, realizada na Ulbra.",
+  "sigla": "VC",
+  "numero": 446,
+  "ano": 2025,
+  "ementa": "Ao aluno da APAE, Gabriel Schäeffer, que conquistou o 1º lugar na prova de caminhada PC durante a 22ª Olimpíada Estadual da Federação das APAEs do RS, realizada na Ulbra.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-05-09",
+  "ultima_movimentacao": "2025-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557635&md5=c182af778176549259b09023b71f1ea4"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17438.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-09",
+      "texto": "Cadastrado no Sistema em: 09/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557635&md5=c182af778176549259b09023b71f1ea4"
+      ]
+    },
+    {
+      "data": "2025-05-09",
+      "texto": "Protocolado em: 09/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-09",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17438.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:19:39"
+}

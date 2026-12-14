@@ -1,0 +1,86 @@
+{
+  "id": 96742,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96742",
+  "titulo": "PINF 1024/2025 - Solicita ao Executivo informações acerca de famílias que residem em área de risco.",
+  "sigla": "PINF",
+  "numero": 1024,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo informações acerca de famílias que residem em área de risco.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-09-29",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562008&md5=1f96c5764360e6e938e71b7c773a7dc8"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18857.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19081.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-29",
+      "texto": "Cadastrado no Sistema em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562008&md5=1f96c5764360e6e938e71b7c773a7dc8"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Protocolado em: 29/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18857.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19081.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:45:26"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 98467,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98467",
+  "titulo": "REQ 1032/2026 - Requerem a indicação da Sra. Naira Rosel Kirsch para receber o reconhecimento na categoria Empreendedorismo Feminino – Prêmio Marlene Krummenauer Wilbert.",
+  "sigla": "REQ",
+  "numero": 1032,
+  "ano": 2026,
+  "ementa": "Requerem a indicação da Sra. Naira Rosel Kirsch para receber o reconhecimento na categoria Empreendedorismo Feminino – Prêmio Marlene Krummenauer Wilbert.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-10-27",
+  "ultima_movimentacao": "2026-11-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572435&md5=e41839166fcf2057ede254e08a3076b5"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-27",
+      "texto": "Cadastrado no Sistema em: 27/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572435&md5=e41839166fcf2057ede254e08a3076b5"
+      ]
+    },
+    {
+      "data": "2026-10-30",
+      "texto": "Protocolado em: 30/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-30",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:27:47"
+}

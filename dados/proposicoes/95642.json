@@ -1,0 +1,121 @@
+{
+  "id": 95642,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95642",
+  "titulo": "PV 011/2025 - Dispõe sobre a reserva de 20% (vinte por cento) das vagas oferecidas nos concursos públicos do Município de Igrejinha para candidatos autodeclarados negros e pardos e dá outras providências.",
+  "sigla": "PV",
+  "numero": 11,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a reserva de 20% (vinte por cento) das vagas oferecidas nos concursos públicos do Município de Igrejinha para candidatos autodeclarados negros e pardos e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-03-13",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16805.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17308.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17309.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17348.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18009.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-13",
+      "texto": "Cadastrado no Sistema em: 13/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555771&md5=3a52fbcc7a6a81f654a7d014959dd6e0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16805.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Protocolado em: 13/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-04-28",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557294&md5=06fec27ada9d41d521ac2286ad1baa3e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17308.docx"
+      ]
+    },
+    {
+      "data": "2025-04-28",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17309.docx"
+      ]
+    },
+    {
+      "data": "2025-04-28",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17348.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Sancionado em: 06/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18009.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 06/05/2025",
+  "situacao_data": "2025-07-14",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17",
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:34:14"
+}

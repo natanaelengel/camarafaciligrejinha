@@ -1,0 +1,75 @@
+{
+  "id": 96807,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96807",
+  "titulo": "REQ 1061/2025 - Requer envio de ofício ao COMTRA, solicitando intervenções na Av. Ildo Meneghetti: a instalação de faixa de pedestres na esquina com a Rua Fridolino Linden e a instalação de vagas de estacionamento para motocicletas na esquina com a Rua Machado de Assis.",
+  "sigla": "REQ",
+  "numero": 1061,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando intervenções na Av. Ildo Meneghetti: a instalação de faixa de pedestres na esquina com a Rua Fridolino Linden e a instalação de vagas de estacionamento para motocicletas na esquina com a Rua Machado de Assis.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-10-10",
+  "ultima_movimentacao": "2025-10-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562443&md5=93f1f8d797a7daeecd1c43d9215f4da3"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19019.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-10",
+      "texto": "Cadastrado no Sistema em: 10/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562443&md5=93f1f8d797a7daeecd1c43d9215f4da3"
+      ]
+    },
+    {
+      "data": "2025-10-13",
+      "texto": "Protocolado em: 13/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-13",
+      "texto": "Apreciação em Plenário em: 14/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19019.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:42:27"
+}

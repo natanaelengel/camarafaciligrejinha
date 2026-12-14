@@ -1,0 +1,131 @@
+{
+  "id": 95581,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95581",
+  "titulo": "PL 022/2025 - Autoriza o Poder Executivo a contratar operação de crédito com a CAIXA ECONÔMICA FEDERAL, no âmbito do Programa FINISA, com a garantia da União e dá outras providências.",
+  "sigla": "PL",
+  "numero": 22,
+  "ano": 2025,
+  "ementa": "Autoriza o Poder Executivo a contratar operação de crédito com a CAIXA ECONÔMICA FEDERAL, no âmbito do Programa FINISA, com a garantia da União e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-02-28",
+  "ultima_movimentacao": "2025-04-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16681.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16906.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/16907.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/16908.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/16948.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/17037.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-05",
+      "texto": "Cadastrado no Sistema em: 05/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16681.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-28",
+      "texto": "Protocolado em: 28/02/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556101&md5=cb3120a21536ae1b39fbb4c6c0d2cff3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16906.docx"
+      ]
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16907.docx"
+      ]
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16908.docx"
+      ]
+    },
+    {
+      "data": "2025-03-24",
+      "texto": "Apreciação em Plenário em: 24/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Aprovado por 7X0 1 abstenção",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16948.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-07",
+      "texto": "Sancionado em: 25/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17037.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 25/03/2025",
+  "situacao_data": "2025-04-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05",
+    "2025-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:37:02"
+}

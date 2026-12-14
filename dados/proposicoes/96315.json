@@ -1,0 +1,69 @@
+{
+  "id": 96315,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96315",
+  "titulo": "PL 058/2025 - Altera a Lei Municipal nº 1.213, de 29 de dezembro de 1989 (Código Tributário Municipal), para instituir isenção do Imposto Sobre Serviços de Qualquer Natureza - ISSQN, incidente sobre os serviços de engenharia e construção civil relativos à obra de ampliação do Hospital Bom Pastor, e dá outras providências.",
+  "sigla": "PL",
+  "numero": 58,
+  "ano": 2025,
+  "ementa": "Altera a Lei Municipal nº 1.213, de 29 de dezembro de 1989 (Código Tributário Municipal), para instituir isenção do Imposto Sobre Serviços de Qualquer Natureza - ISSQN, incidente sobre os serviços de engenharia e construção civil relativos à obra de ampliação do Hospital Bom Pastor, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-07-16",
+  "ultima_movimentacao": "2026-02-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18072.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-16",
+      "texto": "Cadastrado no Sistema em: 16/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18072.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-16",
+      "texto": "Protocolado em: 16/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-16",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-02-10",
+      "texto": "Retirado via Ofício: 074 por Executivo",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: 074 por Executivo",
+  "situacao_data": "2026-02-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:04:13"
+}

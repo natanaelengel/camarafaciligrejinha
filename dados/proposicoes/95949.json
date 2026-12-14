@@ -1,0 +1,111 @@
+{
+  "id": 95949,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95949",
+  "titulo": "MOC 428/2025 - Moção de Repúdio às recentes denúncias de fraudes no Instituto Nacional do Seguro Social (INSS), bem como às irregularidades envolvendo a contratação de empréstimos consignados em nome de aposentados e pensionistas.",
+  "sigla": "MOC",
+  "numero": 428,
+  "ano": 2025,
+  "ementa": "Moção de Repúdio às recentes denúncias de fraudes no Instituto Nacional do Seguro Social (INSS), bem como às irregularidades envolvendo a contratação de empréstimos consignados em nome de aposentados e pensionistas.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2025-05-06",
+  "ultima_movimentacao": "2025-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557524&md5=94b19fe95c0dd2d4b3acf64cc3710d05"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17454.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-06",
+      "texto": "Cadastrado no Sistema em: 06/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557524&md5=94b19fe95c0dd2d4b3acf64cc3710d05"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17454.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:40"
+}

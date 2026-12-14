@@ -1,0 +1,92 @@
+{
+  "id": 96907,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96907",
+  "titulo": "EM 039/2025 - Emenda Supressiva 039 ao PR 007/25, que Institui a obrigatoriedade da presença de intérprete ou tradutor da Língua Brasileira de Sinais (LIBRAS) em Sessões Ordinárias, Extraordinárias, Audiências Públicas e Transmissões realizadas na Câmara Municipal de Igrejinha e dá outras providências.",
+  "sigla": "EM",
+  "numero": 39,
+  "ano": 2025,
+  "ementa": "Emenda Supressiva 039 ao PR 007/25, que Institui a obrigatoriedade da presença de intérprete ou tradutor da Língua Brasileira de Sinais (LIBRAS) em Sessões Ordinárias, Extraordinárias, Audiências Públicas e Transmissões realizadas na Câmara Municipal de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Comissão de Constituição e Justiça",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-11-04",
+  "ultima_movimentacao": "2025-11-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563007&md5=4e2dd38753de394973a3fc985c01b3bd"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563055&md5=3d57594c7b83ecd0b1aeb4b8214ed71a"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-04",
+      "texto": "Cadastrado no Sistema em: 04/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563007&md5=4e2dd38753de394973a3fc985c01b3bd"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Protocolado em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563055&md5=3d57594c7b83ecd0b1aeb4b8214ed71a"
+      ]
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Apreciação em Plenário em: 05/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-04",
+    "2025-11-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:55:13"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 98012,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98012",
+  "titulo": "PDP 672/2026 - Solicita ao Executivo a colocação de aterro no final da Rua David Canabarro, em frente ao nº 479.",
+  "sigla": "PDP",
+  "numero": 672,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a colocação de aterro no final da Rua David Canabarro, em frente ao nº 479.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-13",
+  "ultima_movimentacao": "2026-08-18",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21265.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21303.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21591.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-13",
+      "texto": "Cadastrado no Sistema em: 13/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569608&md5=8d051b52d0d36a90ecc7d0ffe8d9c2d6",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21265.jpeg"
+      ]
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Protocolado em: 13/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21303.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21591.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:48:51"
+}

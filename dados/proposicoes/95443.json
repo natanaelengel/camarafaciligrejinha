@@ -1,0 +1,126 @@
+{
+  "id": 95443,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95443",
+  "titulo": "PL 006/2025 - Autoriza o Poder Executivo a firmar contrato de concessão de uso de bem público com a Companhia Riograndense de Saneamento – CORSAN, que especifica.",
+  "sigla": "PL",
+  "numero": 6,
+  "ano": 2025,
+  "ementa": "Autoriza o Poder Executivo a firmar contrato de concessão de uso de bem público com a Companhia Riograndense de Saneamento – CORSAN, que especifica.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-01-10",
+  "ultima_movimentacao": "2025-03-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16442.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16687.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/16688.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/16759.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/16822.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-13",
+      "texto": "Cadastrado no Sistema em: 13/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16442.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Protocolado em: 10/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-13",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-14",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-01-30",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555355&md5=1620c75a9b03c3b59120136a099ed4d3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16687.docx"
+      ]
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555357&md5=b5d69d92dd78427641864dabb83fbdf2",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16688.docx"
+      ]
+    },
+    {
+      "data": "2025-03-05",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16759.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-17",
+      "texto": "Sancionado em: 10/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16822.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 10/03/2025",
+  "situacao_data": "2025-03-17",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13",
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:43:32"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 96120,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96120",
+  "titulo": "PDP 557/2025 - Solicita à Secretaria de Obras que realize o nivelamento e ensaibramento do beco José Otílio Kieling, bem como a instalação de canos para drenagem da água.",
+  "sigla": "PDP",
+  "numero": 557,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que realize o nivelamento e ensaibramento do beco José Otílio Kieling, bem como a instalação de canos para drenagem da água.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-13",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558503&md5=16e16b59506bd50fbf28bd1e4ede8574"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17729.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17858.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-13",
+      "texto": "Cadastrado no Sistema em: 13/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558503&md5=16e16b59506bd50fbf28bd1e4ede8574"
+      ]
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Protocolado em: 13/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17729.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17858.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:13:06"
+}

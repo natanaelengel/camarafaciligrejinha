@@ -1,0 +1,86 @@
+{
+  "id": 97388,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97388",
+  "titulo": "PDP 239/2026 - Solicita ao Executivo que notifique os proprietários do imóvel situado na Rua João Goulart, Bairro Viaduto, ao lado do número 95, para que realizem a limpeza do local.",
+  "sigla": "PDP",
+  "numero": 239,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo que notifique os proprietários do imóvel situado na Rua João Goulart, Bairro Viaduto, ao lado do número 95, para que realizem a limpeza do local.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-20",
+  "ultima_movimentacao": "2026-03-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565749&md5=26d6756b0e7e833dc4d00b9add80f73e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20175.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20258.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-20",
+      "texto": "Cadastrado no Sistema em: 20/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565749&md5=26d6756b0e7e833dc4d00b9add80f73e"
+      ]
+    },
+    {
+      "data": "2026-02-26",
+      "texto": "Protocolado em: 26/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-26",
+      "texto": "Apreciação em Plenário em: 03/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20175.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20258.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:15:54"
+}

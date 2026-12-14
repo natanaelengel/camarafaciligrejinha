@@ -1,0 +1,140 @@
+{
+  "id": 96668,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96668",
+  "titulo": "PR 008/2025 - Institui o Título de “Destaque Empreendedorismo Feminino” no Município de Igrejinha e dá outras providências.",
+  "sigla": "PR",
+  "numero": 8,
+  "ano": 2025,
+  "ementa": "Institui o Título de “Destaque Empreendedorismo Feminino” no Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Resolução (PR)",
+  "inicio_tramitacao": "2025-09-12",
+  "ultima_movimentacao": "2025-11-06",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18653.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19159.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/19160.docx"
+    },
+    {
+      "nome": "Promulgado pelo Legislativo Municipal",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=promulgado_pelo_legislativo_municipal&url=uploads/19182.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-12",
+      "texto": "Cadastrado no Sistema em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561597&md5=e3c0ffe4e65798c5c956922bc79734c6",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18653.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Protocolado em: 12/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer e Comissão de Constituição e Justiça em: 04/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96908"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563024&md5=35651426047a4abb9db7b21720cdbd99",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19159.docx"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563026&md5=05df60369ae054d04502b898e17ec3e4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19160.docx"
+      ]
+    },
+    {
+      "data": "2025-11-04",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Encaminhado para Promulgação pelo Legislativo",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 05/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19182.pdf"
+      ]
+    }
+  ],
+  "situacao": "promulgada",
+  "situacao_texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 05/11/2025",
+  "situacao_data": "2025-11-06",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16",
+    "2025-11-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:44"
+}

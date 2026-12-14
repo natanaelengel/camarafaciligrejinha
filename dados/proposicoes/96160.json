@@ -1,0 +1,86 @@
+{
+  "id": 96160,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96160",
+  "titulo": "IND 586/2025 - Sugere ao Executivo que estude a possibilidade de criar e incluir no calendário oficial do município a ‘Semana Municipal de Prevenção, Conscientização e Combate ao Uso de Drogas’.",
+  "sigla": "IND",
+  "numero": 586,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de criar e incluir no calendário oficial do município a ‘Semana Municipal de Prevenção, Conscientização e Combate ao Uso de Drogas’.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-06-18",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558679&md5=3ccc7d76b4b8505ce3f4d1ab0a1336ce"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17799.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17965.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-18",
+      "texto": "Cadastrado no Sistema em: 18/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558679&md5=3ccc7d76b4b8505ce3f4d1ab0a1336ce"
+      ]
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Protocolado em: 18/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-18",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17799.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17965.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:11:32"
+}

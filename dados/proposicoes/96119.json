@@ -1,0 +1,120 @@
+{
+  "id": 96119,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96119",
+  "titulo": "PL 052/2025 - Prorroga a vigência do Plano Municipal de Educação, aprovado por meio da Lei nº 4.741, de 11 de junho de 2015",
+  "sigla": "PL",
+  "numero": 52,
+  "ano": 2025,
+  "ementa": "Prorroga a vigência do Plano Municipal de Educação, aprovado por meio da Lei nº 4.741, de 11 de junho de 2015",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-06-13",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17695.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17746.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17747.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17819.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18066.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-13",
+      "texto": "Cadastrado no Sistema em: 13/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17695.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Protocolado em: 13/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558749&md5=1f526c26757916f525fc2c8ee06795e3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17746.docx"
+      ]
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17747.docx"
+      ]
+    },
+    {
+      "data": "2025-06-24",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17819.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 27/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18066.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 27/06/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16",
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:13:09"
+}

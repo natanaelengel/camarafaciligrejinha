@@ -1,0 +1,86 @@
+{
+  "id": 97027,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97027",
+  "titulo": "PDP 1222/2025 - Solicita ao Executivo que providencie melhorias na infraestrutura e manutenção do Cemitério Municipal.",
+  "sigla": "PDP",
+  "numero": 1222,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie melhorias na infraestrutura e manutenção do Cemitério Municipal.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-12-05",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563821&md5=783594b6b0a638d8069ba90f922438b7"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19506.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19667.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-05",
+      "texto": "Cadastrado no Sistema em: 05/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563821&md5=783594b6b0a638d8069ba90f922438b7"
+      ]
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Protocolado em: 08/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19506.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19667.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:32:39"
+}

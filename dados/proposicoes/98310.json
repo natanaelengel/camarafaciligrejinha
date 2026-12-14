@@ -1,0 +1,86 @@
+{
+  "id": 98310,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98310",
+  "titulo": "IND 891/2026 - Sugere ao Executivo que sejam realizados estudos e desenvolvidos projetos voltados à melhoria da infraestrutura viária e ao incentivo ao desenvolvimento turístico na localidade da Linha Caloni.",
+  "sigla": "IND",
+  "numero": 891,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo que sejam realizados estudos e desenvolvidos projetos voltados à melhoria da infraestrutura viária e ao incentivo ao desenvolvimento turístico na localidade da Linha Caloni.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-10-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571409&md5=35066275d4b206994c91f05c52f0815b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21866.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22145.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571409&md5=35066275d4b206994c91f05c52f0815b"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21866.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22145.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:35:07"
+}

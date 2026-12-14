@@ -1,0 +1,87 @@
+{
+  "id": 97559,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97559",
+  "titulo": "IND 362/2026 - Sugere ao Executivo realizar melhorias na Capela Mortuária Municipal Martin Luther, Bairro Centro.",
+  "sigla": "IND",
+  "numero": 362,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar melhorias na Capela Mortuária Municipal Martin Luther, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-04-06",
+  "ultima_movimentacao": "2026-05-11",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20446.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20478.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20772.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-06",
+      "texto": "Cadastrado no Sistema em: 06/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567015&md5=2fb83e0e52eac65132059a1c2871f1d8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20446.jpeg"
+      ]
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Protocolado em: 06/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-10",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20478.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20772.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:08:38"
+}

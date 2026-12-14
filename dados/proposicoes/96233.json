@@ -1,0 +1,86 @@
+{
+  "id": 96233,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96233",
+  "titulo": "IND 650/2025 - Sugere ao Executivo o recapeamento asfáltico e melhorias na sinalização em frente à Escola Princesa Isabel, na Rua Jacob Kondorfer.",
+  "sigla": "IND",
+  "numero": 650,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo o recapeamento asfáltico e melhorias na sinalização em frente à Escola Princesa Isabel, na Rua Jacob Kondorfer.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-07-02",
+  "ultima_movimentacao": "2025-07-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559089&md5=53f2e5ba1eb578358d77d5773aebde98"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17927.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18157.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-02",
+      "texto": "Cadastrado no Sistema em: 02/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559089&md5=53f2e5ba1eb578358d77d5773aebde98"
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Protocolado em: 03/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17927.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18157.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:08:08"
+}

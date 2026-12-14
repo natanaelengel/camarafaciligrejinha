@@ -1,0 +1,86 @@
+{
+  "id": 97861,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97861",
+  "titulo": "PDP 566/2026 - Solicita ao Executivo avaliação, limpeza e desobstrução de bocas de lobo na Rua da Independência, nas proximidades do nº 990 e em toda a extensão da Rua Vigário José Inácio.",
+  "sigla": "PDP",
+  "numero": 566,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo avaliação, limpeza e desobstrução de bocas de lobo na Rua da Independência, nas proximidades do nº 990 e em toda a extensão da Rua Vigário José Inácio.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-06-01",
+  "ultima_movimentacao": "2026-06-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568693&md5=b103bbd9f8f95fd4d0a75b69f3978388"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20988.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21149.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-01",
+      "texto": "Cadastrado no Sistema em: 01/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568693&md5=b103bbd9f8f95fd4d0a75b69f3978388"
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Protocolado em: 01/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Apreciação em Plenário em: 02/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20988.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21149.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-06-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:26"
+}

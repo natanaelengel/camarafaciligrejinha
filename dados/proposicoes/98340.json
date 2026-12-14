@@ -1,0 +1,64 @@
+{
+  "id": 98340,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98340",
+  "titulo": "REQ 910/2026 - Justificativa da sua ausência na reunião da Comissão de Constituição e Justiça, realizada no dia 21 de setembro de 2026.",
+  "sigla": "REQ",
+  "numero": 910,
+  "ano": 2026,
+  "ementa": "Justificativa da sua ausência na reunião da Comissão de Constituição e Justiça, realizada no dia 21 de setembro de 2026.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-09-21",
+  "ultima_movimentacao": "2026-09-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571582&md5=22246b8a4836faf1dbaf3aa5bbfd7606"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-21",
+      "texto": "Cadastrado no Sistema em: 21/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571582&md5=22246b8a4836faf1dbaf3aa5bbfd7606"
+      ]
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Protocolado em: 21/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Apreciação em Plenário em: 22/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Aprovado por 6X1",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por 6X1",
+  "situacao_data": "2026-09-23",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": "6x1",
+  "datas_plenario": [
+    "2026-09-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:33:39"
+}

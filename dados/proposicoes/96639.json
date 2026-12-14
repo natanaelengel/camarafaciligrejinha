@@ -1,0 +1,69 @@
+{
+  "id": 96639,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96639",
+  "titulo": "PV 053/2025 - Dispõe sobre a instalação de câmeras de monitoramento de segurança nas Escolas Municipais de Educação Infantil (EMEIs) e de Ensino Fundamental (EMEFs) no município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 53,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a instalação de câmeras de monitoramento de segurança nas Escolas Municipais de Educação Infantil (EMEIs) e de Ensino Fundamental (EMEFs) no município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-09-05",
+  "ultima_movimentacao": "2025-10-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561438&md5=a03faa4b45cfdf48d1556cd89e198751"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-05",
+      "texto": "Cadastrado no Sistema em: 05/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561438&md5=a03faa4b45cfdf48d1556cd89e198751"
+      ]
+    },
+    {
+      "data": "2025-09-08",
+      "texto": "Protocolado em: 08/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-08",
+      "texto": "Apreciação em Plenário em: 09/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Retirado via Ofícios: Req. 1028 e Req. 1028 por Douglas Percoski",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1028 e Req. 1028 por Douglas Percoski",
+  "situacao_data": "2025-10-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:49:53"
+}

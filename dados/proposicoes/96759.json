@@ -1,0 +1,69 @@
+{
+  "id": 96759,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96759",
+  "titulo": "PS 012/2025 - Substitutivo 012 ao PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "PS",
+  "numero": 12,
+  "ano": 2025,
+  "ementa": "Substitutivo 012 ao PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2025-09-29",
+  "ultima_movimentacao": "2025-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18833.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-29",
+      "texto": "Cadastrado no Sistema em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18833.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Protocolado em: 29/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Retirado",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado",
+  "situacao_data": "2025-11-12",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:40"
+}

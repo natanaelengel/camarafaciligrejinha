@@ -1,0 +1,120 @@
+{
+  "id": 98623,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98623",
+  "titulo": "PL 068/2026 - Acrescenta o § 2º ao art. 5º da Lei Municipal nº 4.057, de 05 de junho de 2009, que estabelece condições para instalação e funcionamento de postos de combustíveis no Município de Igrejinha.",
+  "sigla": "PL",
+  "numero": 68,
+  "ano": 2026,
+  "ementa": "Acrescenta o § 2º ao art. 5º da Lei Municipal nº 4.057, de 05 de junho de 2009, que estabelece condições para instalação e funcionamento de postos de combustíveis no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-12-01",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22454.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22509.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/22510.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/22511.odt"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-01",
+      "texto": "Cadastrado no Sistema em: 01/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22454.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Protocolado em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573509&md5=364aca188e560a5db3da1da8beb2d1ea",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22509.docx"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573511&md5=247b526656232f0d3a3a503d5ff2062f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22510.doc"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22511.odt"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Pedido de Vistas por Eliton Freitag",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01",
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:09"
+}

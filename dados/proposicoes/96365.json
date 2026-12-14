@@ -1,0 +1,86 @@
+{
+  "id": 96365,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96365",
+  "titulo": "IND 765/2025 - Sugere ao Executivo a implantação de uma rede de água e esgoto pluvial às margens da ERS-020, ou na via conhecida como Heinrich Watenpuhl, nas proximidades do número 59575.",
+  "sigla": "IND",
+  "numero": 765,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a implantação de uma rede de água e esgoto pluvial às margens da ERS-020, ou na via conhecida como Heinrich Watenpuhl, nas proximidades do número 59575.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-07-25",
+  "ultima_movimentacao": "2025-08-20",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559849&md5=ec5ae995f96ad6bfe1af701707b34ead"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18212.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18413.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-25",
+      "texto": "Cadastrado no Sistema em: 25/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559849&md5=ec5ae995f96ad6bfe1af701707b34ead"
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Protocolado em: 28/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Apreciação em Plenário em: 29/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-31",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18212.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18413.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-29"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:01:54"
+}

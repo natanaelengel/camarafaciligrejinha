@@ -1,0 +1,86 @@
+{
+  "id": 96131,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96131",
+  "titulo": "PDP 565/2025 - Solicita ao Executivo a instalação de uma lixeira grande no Cemitério da Serra Grande.",
+  "sigla": "PDP",
+  "numero": 565,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a instalação de uma lixeira grande no Cemitério da Serra Grande.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-16",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558535&md5=d248319c7766818cf7c1ba0be851c09c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17818.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17973.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558535&md5=d248319c7766818cf7c1ba0be851c09c"
+      ]
+    },
+    {
+      "data": "2025-06-16",
+      "texto": "Protocolado em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17818.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17973.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:37"
+}

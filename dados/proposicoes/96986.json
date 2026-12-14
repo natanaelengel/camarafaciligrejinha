@@ -1,0 +1,135 @@
+{
+  "id": 96986,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96986",
+  "titulo": "PV 069/2025 - Denomina vias públicas no Loteamento Jasmim, no Bairro Invernada.",
+  "sigla": "PV",
+  "numero": 69,
+  "ano": 2025,
+  "ementa": "Denomina vias públicas no Loteamento Jasmim, no Bairro Invernada.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-11-28",
+  "ultima_movimentacao": "2026-02-25",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19385.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19540.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19541.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19542.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19592.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-28",
+      "texto": "Cadastrado no Sistema em: 28/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563603&md5=1dfda2c6f3d1e92d8f134c6d1a83ab39",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19385.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-01",
+      "texto": "Protocolado em: 01/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-01",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564176&md5=17d04c8292efcefad5806e42d47a2900",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19540.docx"
+      ]
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19541.docx"
+      ]
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19542.docx"
+      ]
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-16",
+      "texto": "Aprovado por 7X1",
+      "links": []
+    },
+    {
+      "data": "2025-12-17",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19592.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Vetado por Executivo Municipal em: 27/01/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97181"
+      ]
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Vetado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id="
+      ]
+    }
+  ],
+  "situacao": "vetada",
+  "situacao_texto": "Vetado",
+  "situacao_data": "2026-02-25",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-02",
+    "2025-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:34:33"
+}

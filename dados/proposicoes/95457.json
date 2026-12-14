@@ -1,0 +1,86 @@
+{
+  "id": 95457,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95457",
+  "titulo": "IND 046/2025 - Sugere ao Executivo que, a partir do recurso de R$ 2 milhões recebidos por meio do Novo PAC, seja investido na construção de um novo prédio, o qual irá permitir a ampliação da ESF Bom Pastor.",
+  "sigla": "IND",
+  "numero": 46,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que, a partir do recurso de R$ 2 milhões recebidos por meio do Novo PAC, seja investido na construção de um novo prédio, o qual irá permitir a ampliação da ESF Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-14",
+  "ultima_movimentacao": "2025-02-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554634&md5=3959ded237542d6cafbc9ed7a2752ee4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16528.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16637.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-14",
+      "texto": "Cadastrado no Sistema em: 14/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554634&md5=3959ded237542d6cafbc9ed7a2752ee4"
+      ]
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Protocolado em: 16/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16528.pdf"
+      ]
+    },
+    {
+      "data": "2025-02-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16637.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:54"
+}

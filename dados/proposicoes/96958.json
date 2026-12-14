@@ -1,0 +1,86 @@
+{
+  "id": 96958,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96958",
+  "titulo": "PDP 1172/2025 - Solicita ao Executivo que seja realizada a desobstrução do bueiro localizado na Rua Jorge Linden, na altura do nº 270.",
+  "sigla": "PDP",
+  "numero": 1172,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que seja realizada a desobstrução do bueiro localizado na Rua Jorge Linden, na altura do nº 270.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-11-17",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563398&md5=d811b31a620ddc2072068223295ebe79"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19333.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19465.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-17",
+      "texto": "Cadastrado no Sistema em: 17/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563398&md5=d811b31a620ddc2072068223295ebe79"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19333.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19465.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:51"
+}

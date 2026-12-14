@@ -1,0 +1,87 @@
+{
+  "id": 95809,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95809",
+  "titulo": "PDP 326/2025 - Solicita ao Executivo que providencie a manutenção da Estrada Oscar Alvício Ritter, em Solitária.",
+  "sigla": "PDP",
+  "numero": 326,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a manutenção da Estrada Oscar Alvício Ritter, em Solitária.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-10",
+  "ultima_movimentacao": "2025-04-30",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17142.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17176.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17365.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-10",
+      "texto": "Cadastrado no Sistema em: 10/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556754&md5=e1eeccaccfec5ff56ac5406b135bc95b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17142.jpeg"
+      ]
+    },
+    {
+      "data": "2025-04-10",
+      "texto": "Protocolado em: 10/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-10",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17176.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17365.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:26:46"
+}

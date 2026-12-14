@@ -1,0 +1,86 @@
+{
+  "id": 96279,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96279",
+  "titulo": "PDP 691/2025 - Solicita ao Executivo a limpeza do arroio localizado nos fundos da residência número 1900, no Bairro Moinho.",
+  "sigla": "PDP",
+  "numero": 691,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a limpeza do arroio localizado nos fundos da residência número 1900, no Bairro Moinho.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-07",
+  "ultima_movimentacao": "2025-07-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559226&md5=0e46381f6c7a56a8b707f3ba923070d4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18031.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18195.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-07",
+      "texto": "Cadastrado no Sistema em: 07/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559226&md5=0e46381f6c7a56a8b707f3ba923070d4"
+      ]
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Protocolado em: 08/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Apreciação em Plenário em: 14/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18031.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18195.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:05:58"
+}

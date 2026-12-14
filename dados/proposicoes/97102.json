@@ -1,0 +1,70 @@
+{
+  "id": 97102,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97102",
+  "titulo": "EM 055/2025 - Emenda Aditiva 055 ao PL 095/25, que Dispõe sobre a reestruturação e gestão do Plano de Carreira dos Servidores que integram o Magistério do Município de Igrejinha, Estado do Rio Grande do Sul e dá outras providências.",
+  "sigla": "EM",
+  "numero": 55,
+  "ano": 2025,
+  "ementa": "Emenda Aditiva 055 ao PL 095/25, que Dispõe sobre a reestruturação e gestão do Plano de Carreira dos Servidores que integram o Magistério do Município de Igrejinha, Estado do Rio Grande do Sul e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-12-18",
+  "ultima_movimentacao": "2025-12-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564321&md5=24d3ccb7a4b4bb44a3e39369dd77e061"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-18",
+      "texto": "Cadastrado no Sistema em: 18/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564321&md5=24d3ccb7a4b4bb44a3e39369dd77e061"
+      ]
+    },
+    {
+      "data": "2025-12-18",
+      "texto": "Protocolado em: 18/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-18",
+      "texto": "Apreciação em Plenário em: 19/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Apreciação em Plenário em: 23/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-23",
+      "texto": "Rejeitado por Aprovação da Mensagem Retificativa 080",
+      "links": []
+    }
+  ],
+  "situacao": "rejeitada",
+  "situacao_texto": "Rejeitado por Aprovação da Mensagem Retificativa 080",
+  "situacao_data": "2025-12-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-19",
+    "2025-12-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:28:58"
+}

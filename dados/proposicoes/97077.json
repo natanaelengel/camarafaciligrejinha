@@ -1,0 +1,86 @@
+{
+  "id": 97077,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97077",
+  "titulo": "PDP 1260/2025 - Solicita ao Executivo que notifique o proprietário do terreno localizado na Rua dos Guaranis, ao lado do n° 59 do Loteamento Canto dos Renck, para que realize a limpeza da vegetação.",
+  "sigla": "PDP",
+  "numero": 1260,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que notifique o proprietário do terreno localizado na Rua dos Guaranis, ao lado do n° 59 do Loteamento Canto dos Renck, para que realize a limpeza da vegetação.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-12-12",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564083&md5=15341d2c022ab805cbd1110e72836f2c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19558.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19623.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-12",
+      "texto": "Cadastrado no Sistema em: 12/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564083&md5=15341d2c022ab805cbd1110e72836f2c"
+      ]
+    },
+    {
+      "data": "2025-12-12",
+      "texto": "Protocolado em: 12/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-12",
+      "texto": "Apreciação em Plenário em: 15/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19558.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19623.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:30:14"
+}

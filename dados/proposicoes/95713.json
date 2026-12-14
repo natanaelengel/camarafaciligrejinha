@@ -1,0 +1,86 @@
+{
+  "id": 95713,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95713",
+  "titulo": "IND 243/2025 - Sugere ao Executivo que estude a possibilidade de ampliar o trajeto da Rua Taquara, no Bairro Figueira, com a pavimentação em bloquete.",
+  "sigla": "IND",
+  "numero": 243,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de ampliar o trajeto da Rua Taquara, no Bairro Figueira, com a pavimentação em bloquete.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-03-26",
+  "ultima_movimentacao": "2025-04-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556233&md5=94ec1187aa11eb10c6b6c3fa1c8a91fb"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17022.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17204.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-26",
+      "texto": "Cadastrado no Sistema em: 26/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556233&md5=94ec1187aa11eb10c6b6c3fa1c8a91fb"
+      ]
+    },
+    {
+      "data": "2025-03-26",
+      "texto": "Protocolado em: 26/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-26",
+      "texto": "Apreciação em Plenário em: 31/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17022.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17204.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-31"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:31:14"
+}

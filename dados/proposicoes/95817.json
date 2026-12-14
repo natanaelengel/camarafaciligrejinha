@@ -1,0 +1,75 @@
+{
+  "id": 95817,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95817",
+  "titulo": "REQ 334/2025 - Solicita envio de ofício ao COMTRA, para que estudem a possibilidade de instalar uma rotatória no entroncamento da Av. Ildo Meneghetti com as Ruas 15 de Novembro e Simmern.",
+  "sigla": "REQ",
+  "numero": 334,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, para que estudem a possibilidade de instalar uma rotatória no entroncamento da Av. Ildo Meneghetti com as Ruas 15 de Novembro e Simmern.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-11",
+  "ultima_movimentacao": "2025-04-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556786&md5=f02dbf5b68fde5431a1cd6e2291c4d57"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17169.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-11",
+      "texto": "Cadastrado no Sistema em: 11/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556786&md5=f02dbf5b68fde5431a1cd6e2291c4d57"
+      ]
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Protocolado em: 11/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17169.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:26:22"
+}

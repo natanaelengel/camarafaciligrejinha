@@ -1,0 +1,65 @@
+{
+  "id": 98090,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98090",
+  "titulo": "PDP 730/2026 - Solicita ao Executivo a instalação de uma grade de proteção no vão existente ao lado da ponte localizada na Rua 1° de Julho, no sentido Centro/Bairro Figueira.",
+  "sigla": "PDP",
+  "numero": 730,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a instalação de uma grade de proteção no vão existente ao lado da ponte localizada na Rua 1° de Julho, no sentido Centro/Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-27",
+  "ultima_movimentacao": "2026-07-29",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21391.jfif"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-27",
+      "texto": "Cadastrado no Sistema em: 27/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570024&md5=ae9b6fe13109b80be5d3a1dc3fb53400",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21391.jfif"
+      ]
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Protocolado em: 27/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Retirado via Ofício: plenário por Ana de Oliveira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por Ana de Oliveira",
+  "situacao_data": "2026-07-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:45:23"
+}

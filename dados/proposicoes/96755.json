@@ -1,0 +1,86 @@
+{
+  "id": 96755,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96755",
+  "titulo": "PDP 1030/2025 - Solicita ao Executivo a manutenção das pedras irregulares soltas na Rua José Pedro Jung, em frente ao número 86.",
+  "sigla": "PDP",
+  "numero": 1030,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção das pedras irregulares soltas na Rua José Pedro Jung, em frente ao número 86.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-29",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562063&md5=9c21612a2686018976b3671827536e1b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18851.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19076.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-29",
+      "texto": "Cadastrado no Sistema em: 29/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562063&md5=9c21612a2686018976b3671827536e1b"
+      ]
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Protocolado em: 29/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-29",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18851.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19076.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:50"
+}

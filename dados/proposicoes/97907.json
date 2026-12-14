@@ -1,0 +1,75 @@
+{
+  "id": 97907,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97907",
+  "titulo": "VP 595/2026 - Aos familiares de Dirceu Wingert, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 595,
+  "ano": 2026,
+  "ementa": "Aos familiares de Dirceu Wingert, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-06-16",
+  "ultima_movimentacao": "2026-06-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568990&md5=2497254451130f45d060e1268fd0cb5f"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21125.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568990&md5=2497254451130f45d060e1268fd0cb5f"
+      ]
+    },
+    {
+      "data": "2026-06-18",
+      "texto": "Protocolado em: 18/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-18",
+      "texto": "Apreciação em Plenário em: 23/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21125.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:53:20"
+}

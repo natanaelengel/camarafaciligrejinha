@@ -1,0 +1,75 @@
+{
+  "id": 97498,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97498",
+  "titulo": "VP 313/2026 - Aos familiares de Paulo Frederico Bohrer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 313,
+  "ano": 2026,
+  "ementa": "Aos familiares de Paulo Frederico Bohrer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-03-23",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566607&md5=2e07022feba2cd2402ef73c894cde336"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20324.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-23",
+      "texto": "Cadastrado no Sistema em: 23/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566607&md5=2e07022feba2cd2402ef73c894cde336"
+      ]
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Protocolado em: 23/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20324.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-03-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:11:06"
+}

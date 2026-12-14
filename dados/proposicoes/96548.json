@@ -1,0 +1,139 @@
+{
+  "id": 96548,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96548",
+  "titulo": "DL 001/2025 - Institui o Prêmio Jovens em Destaque no Município de Igrejinha e dá outras providências.",
+  "sigla": "DL",
+  "numero": 1,
+  "ano": 2025,
+  "ementa": "Institui o Prêmio Jovens em Destaque no Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Projeto de Decreto Legislativo (DL)",
+  "inicio_tramitacao": "2025-08-22",
+  "ultima_movimentacao": "2025-09-04",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18439.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18540.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18541.docx"
+    },
+    {
+      "nome": "Documento Anexado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=documento_anexado&url=uploads/18544.docx"
+    },
+    {
+      "nome": "Promulgado pelo Legislativo Municipal",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=promulgado_pelo_legislativo_municipal&url=uploads/18604.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-22",
+      "texto": "Cadastrado no Sistema em: 22/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560921&md5=51855d0a2f9b1cc7b89ec6d390c57201",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18439.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Protocolado em: 22/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561237&md5=c4e4abe6ed9be3b0d02004ff3e3d1669",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18540.docx"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18541.docx"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Documento Anexado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18544.docx"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer e Comissão de Constituição e Justiça em: 02/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96611"
+      ]
+    },
+    {
+      "data": "2025-09-02",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para Promulgação pelo Legislativo",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 03/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18604.pdf"
+      ]
+    }
+  ],
+  "situacao": "promulgada",
+  "situacao_texto": "Promulgado pelo Legislativo Municipal por Maxwel de Matos em: 03/09/2025",
+  "situacao_data": "2025-09-04",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25",
+    "2025-09-02",
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:53:49"
+}

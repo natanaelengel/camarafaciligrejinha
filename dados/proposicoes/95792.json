@@ -1,0 +1,65 @@
+{
+  "id": 95792,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95792",
+  "titulo": "REQ 310/2025 - Requer à Mesa Diretora que solicite parecer jurídico externo ao Recurso 001/25 de autoria do vereador Eliton Juliano Freitag.",
+  "sigla": "REQ",
+  "numero": 310,
+  "ano": 2025,
+  "ementa": "Requer à Mesa Diretora que solicite parecer jurídico externo ao Recurso 001/25 de autoria do vereador Eliton Juliano Freitag.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-04",
+  "ultima_movimentacao": "2025-04-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17029.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-04",
+      "texto": "Cadastrado no Sistema em: 04/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556520&md5=ec5a3f98097e6df0297f39112ddb40aa",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17029.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-04",
+      "texto": "Protocolado em: 04/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-04",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Indeferido",
+      "links": []
+    }
+  ],
+  "situacao": "indeferida",
+  "situacao_texto": "Indeferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:27:34"
+}

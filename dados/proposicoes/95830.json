@@ -1,0 +1,86 @@
+{
+  "id": 95830,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95830",
+  "titulo": "PDP 343/2025 - Solicita ao Executivo que providencie melhorias na Rua Fritz Robinson.",
+  "sigla": "PDP",
+  "numero": 343,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie melhorias na Rua Fritz Robinson.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-11",
+  "ultima_movimentacao": "2025-04-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556817&md5=a998b4798a2c440d39b0210f1a892d11"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17160.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17353.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-11",
+      "texto": "Cadastrado no Sistema em: 11/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556817&md5=a998b4798a2c440d39b0210f1a892d11"
+      ]
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Protocolado em: 11/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17160.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17353.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:25:55"
+}

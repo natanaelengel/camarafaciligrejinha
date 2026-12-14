@@ -1,0 +1,64 @@
+{
+  "id": 96504,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96504",
+  "titulo": "REQ 851/2025 - Solicita a retirada do Projeto de Resolução 003/25.",
+  "sigla": "REQ",
+  "numero": 851,
+  "ano": 2025,
+  "ementa": "Solicita a retirada do Projeto de Resolução 003/25.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-18",
+  "ultima_movimentacao": "2025-08-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560667&md5=4b4387273f667d48ae971ec29183a971"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-18",
+      "texto": "Cadastrado no Sistema em: 18/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560667&md5=4b4387273f667d48ae971ec29183a971"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:55:47"
+}

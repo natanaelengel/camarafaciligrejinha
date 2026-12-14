@@ -1,0 +1,86 @@
+{
+  "id": 96081,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96081",
+  "titulo": "PDP 528/2025 - Solicita ao Executivo a manutenção das lâmpadas nos postes da ponte da Morada Verde.",
+  "sigla": "PDP",
+  "numero": 528,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção das lâmpadas nos postes da ponte da Morada Verde.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-06",
+  "ultima_movimentacao": "2025-06-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558285&md5=3586295bdb0b5a49607e3ebf565607b2"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17670.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17838.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-06",
+      "texto": "Cadastrado no Sistema em: 06/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558285&md5=3586295bdb0b5a49607e3ebf565607b2"
+      ]
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Protocolado em: 06/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17670.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17838.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:14:50"
+}

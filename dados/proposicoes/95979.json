@@ -1,0 +1,149 @@
+{
+  "id": 95979,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95979",
+  "titulo": "PS 004/2025 - Substitutivo 004 ao PLL 019/25, que Dispõe sobre o tombamento das Feiras do Produtor Rural “Bauernmarkt” do Município de Igrejinha como Patrimônio Cultural Imaterial, e dá outras providências.",
+  "sigla": "PS",
+  "numero": 4,
+  "ano": 2025,
+  "ementa": "Substitutivo 004 ao PLL 019/25, que Dispõe sobre o tombamento das Feiras do Produtor Rural “Bauernmarkt” do Município de Igrejinha como Patrimônio Cultural Imaterial, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2025-05-12",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17427.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17571.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17572.docx"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/17611.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17612.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18065.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-12",
+      "texto": "Cadastrado no Sistema em: 12/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17427.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-12",
+      "texto": "Protocolado em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-12",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Emenda por Ver.ª Patricia Silvana Wallauer e Ver. Atila Rodrigo de Souza em: 02/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96060"
+      ]
+    },
+    {
+      "data": "2025-05-29",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558130&md5=f3b0baaa54aed6030de3b218dbf763a9",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17571.docx"
+      ]
+    },
+    {
+      "data": "2025-05-29",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17572.docx"
+      ]
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Apreciação em Plenário em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-03",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17611.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17612.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 25/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18065.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 25/06/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12",
+    "2025-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:19:31"
+}

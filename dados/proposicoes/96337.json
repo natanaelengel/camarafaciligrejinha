@@ -1,0 +1,86 @@
+{
+  "id": 96337,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96337",
+  "titulo": "PDP 734/2025 - Solicita ao Executivo recolhimento de entulhos as margens da Rua da Independência, ao lado da ponte do Loteamento Müller.",
+  "sigla": "PDP",
+  "numero": 734,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo recolhimento de entulhos as margens da Rua da Independência, ao lado da ponte do Loteamento Müller.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-18",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559699&md5=8c75df840f95993f5a30dde80d6e122d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18110.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18257.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-18",
+      "texto": "Cadastrado no Sistema em: 18/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559699&md5=8c75df840f95993f5a30dde80d6e122d"
+      ]
+    },
+    {
+      "data": "2025-07-18",
+      "texto": "Protocolado em: 18/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-18",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18110.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18257.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:03:15"
+}

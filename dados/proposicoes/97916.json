@@ -1,0 +1,86 @@
+{
+  "id": 97916,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97916",
+  "titulo": "PDP 603/2026 - Solicita à Secretaria de Meio Ambiente que envie notificação ao proprietário do terreno localizado na esquina das Ruas Wilson Evandro Petzinger e Andrade Neves, para que realize a limpeza do local.",
+  "sigla": "PDP",
+  "numero": 603,
+  "ano": 2026,
+  "ementa": "Solicita à Secretaria de Meio Ambiente que envie notificação ao proprietário do terreno localizado na esquina das Ruas Wilson Evandro Petzinger e Andrade Neves, para que realize a limpeza do local.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-06-22",
+  "ultima_movimentacao": "2026-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569048&md5=5cec204b85efaeec16704c55172e49bd"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21117.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21288.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-22",
+      "texto": "Cadastrado no Sistema em: 22/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569048&md5=5cec204b85efaeec16704c55172e49bd"
+      ]
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Protocolado em: 22/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Apreciação em Plenário em: 23/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21117.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21288.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-06-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:52:57"
+}

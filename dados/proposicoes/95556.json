@@ -1,0 +1,75 @@
+{
+  "id": 95556,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95556",
+  "titulo": "REQ 126/2025 - Requer envio de ofício a CORSAN, solicitando os endereços das residências que recebem o serviço de tratamento de esgoto no Bairro Cohab, bem como, que informe a capacidade de tratamento da estação mensal, volume da operação mensal nos últimos 12 meses, valor da arrecadação mensal de Igrejinha nos últimos 12 meses. Cópia dos laudos da água que é retornada ao rio, PH e OD (oxigênio dissolvido) nos últimos 12 meses.",
+  "sigla": "REQ",
+  "numero": 126,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a CORSAN, solicitando os endereços das residências que recebem o serviço de tratamento de esgoto no Bairro Cohab, bem como, que informe a capacidade de tratamento da estação mensal, volume da operação mensal nos últimos 12 meses, valor da arrecadação mensal de Igrejinha nos últimos 12 meses. Cópia dos laudos da água que é retornada ao rio, PH e OD (oxigênio dissolvido) nos últimos 12 meses.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-02-20",
+  "ultima_movimentacao": "2025-03-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555229&md5=a35839423afabfdb2712c9e0fdd8c35f"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16728.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-02-20",
+      "texto": "Cadastrado no Sistema em: 20/02/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555229&md5=a35839423afabfdb2712c9e0fdd8c35f"
+      ]
+    },
+    {
+      "data": "2025-02-26",
+      "texto": "Protocolado em: 26/02/2025",
+      "links": []
+    },
+    {
+      "data": "2025-02-26",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16728.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:38:10"
+}

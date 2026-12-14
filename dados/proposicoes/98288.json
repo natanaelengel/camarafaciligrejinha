@@ -1,0 +1,114 @@
+{
+  "id": 98288,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98288",
+  "titulo": "PS 009/2026 - Substitutivo 009 ao PLL 057/26, que Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "sigla": "PS",
+  "numero": 9,
+  "ano": 2026,
+  "ementa": "Substitutivo 009 ao PLL 057/26, que Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2026-09-04",
+  "ultima_movimentacao": "2026-11-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21775.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571814&md5=2edeba8d684fbc0411abf35fcb754007"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22053.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/22229.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-04",
+      "texto": "Cadastrado no Sistema em: 04/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21775.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-04",
+      "texto": "Protocolado em: 04/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-04",
+      "texto": "Apreciação em Plenário em: 08/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-09",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-09-29",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571814&md5=2edeba8d684fbc0411abf35fcb754007"
+      ]
+    },
+    {
+      "data": "2026-09-29",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-06",
+      "texto": "Apreciação em Plenário em: 06/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22053.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "texto": "Sancionado em: 09/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22229.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 09/10/2026",
+  "situacao_data": "2026-11-05",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-08",
+    "2026-09-29",
+    "2026-10-06"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:36:09"
+}

@@ -1,0 +1,111 @@
+{
+  "id": 96084,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96084",
+  "titulo": "PV 031/2025 - Veda por 20 anos a nomeação para cargo em comissão de pessoas que tenham sido condenadas pela Lei Federal 11.340/2006 (Lei Maria da Penha), no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 31,
+  "ano": 2025,
+  "ementa": "Veda por 20 anos a nomeação para cargo em comissão de pessoas que tenham sido condenadas pela Lei Federal 11.340/2006 (Lei Maria da Penha), no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-06-06",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17640.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17990.docx"
+    },
+    {
+      "nome": "Parecer da Comissão de Constituição e Justiça",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559459&md5=24f2f714a6f94278dd4f709f8ca863bb"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-06",
+      "texto": "Cadastrado no Sistema em: 06/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558298&md5=beb09172cc5199c2702f49403eb1bd07",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17640.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Protocolado em: 06/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Douglas Rodrigues Percoski em: 27/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96204"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559457&md5=34240fb589407b2551fbd9e87971dae8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17990.docx"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559459&md5=24f2f714a6f94278dd4f709f8ca863bb"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Apreciação em Plenário em: 14/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Prejudicado por Aprovação do Substitutivo 006/25",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09",
+    "2025-07-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:14:42"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95825,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95825",
+  "titulo": "IND 339/2025 - Sugere ao Executivo que estude a possibilidade de construir um banheiro junto a nova praça que está sendo edificada no Bairro Figueira, ao lado do Campo do 11 Amigos.",
+  "sigla": "IND",
+  "numero": 339,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de construir um banheiro junto a nova praça que está sendo edificada no Bairro Figueira, ao lado do Campo do 11 Amigos.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-11",
+  "ultima_movimentacao": "2025-04-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556796&md5=46baa664ea5f214b84b4c4719cf9f3fc"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17165.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17356.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-11",
+      "texto": "Cadastrado no Sistema em: 11/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556796&md5=46baa664ea5f214b84b4c4719cf9f3fc"
+      ]
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Protocolado em: 11/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17165.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17356.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:26:10"
+}

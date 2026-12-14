@@ -1,0 +1,70 @@
+{
+  "id": 95664,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95664",
+  "titulo": "PV 012/2025 - Dispõe sobre a instalação de placas informativas nos aparelhos de ginástica instalados nas praças ao ar livre no Município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 12,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a instalação de placas informativas nos aparelhos de ginástica instalados nas praças ao ar livre no Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-03-18",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16836.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-18",
+      "texto": "Cadastrado no Sistema em: 18/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555914&md5=e7f5e89732537b7938f7b024bc12760e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16836.pdf"
+      ]
+    },
+    {
+      "data": "2025-03-19",
+      "texto": "Protocolado em: 19/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-19",
+      "texto": "Apreciação em Plenário em: 24/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Retirado via Ofícios: Req. 431/25 e Req. 431/25 por autora",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 431/25 e Req. 431/25 por autora",
+  "situacao_data": "2025-05-14",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:33:15"
+}

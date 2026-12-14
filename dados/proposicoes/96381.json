@@ -1,0 +1,81 @@
+{
+  "id": 96381,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96381",
+  "titulo": "VC 770/2025 - Ao CTG Os Tauras da Colina, pela realização do evento ‘Os Pioneiros do Calçado’.",
+  "sigla": "VC",
+  "numero": 770,
+  "ano": 2025,
+  "ementa": "Ao CTG Os Tauras da Colina, pela realização do evento ‘Os Pioneiros do Calçado’.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-07-30",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559990&md5=5176b371e9fa5f2b08dd1a5c33f98aac"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18289.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-30",
+      "texto": "Cadastrado no Sistema em: 30/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559990&md5=5176b371e9fa5f2b08dd1a5c33f98aac"
+      ]
+    },
+    {
+      "data": "2025-07-31",
+      "texto": "Protocolado em: 31/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-31",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18289.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:01:22"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 96528,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96528",
+  "titulo": "REQ 866/2025 - Requer envio de ofício ao Ministério da Saúde – Secretaria de Atenção Primária, questionando sobre a falta de medicamentos e fraldas disponibilizados pelo Programa Farmácia Popular em Igrejinha.",
+  "sigla": "REQ",
+  "numero": 866,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao Ministério da Saúde – Secretaria de Atenção Primária, questionando sobre a falta de medicamentos e fraldas disponibilizados pelo Programa Farmácia Popular em Igrejinha.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-20",
+  "ultima_movimentacao": "2025-08-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560823&md5=060b3df6b7278a704df5173beb76568a"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18478.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-20",
+      "texto": "Cadastrado no Sistema em: 20/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560823&md5=060b3df6b7278a704df5173beb76568a"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18478.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-26",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:54:44"
+}

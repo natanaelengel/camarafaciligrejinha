@@ -1,0 +1,87 @@
+{
+  "id": 98317,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98317",
+  "titulo": "PDP 897/2026 - Solicita ao Executivo o reparo da calçada e o fechamento de um buraco localizado em frente ao imóvel situado na Rua Madalena Deuner, nº 146, Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 897,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o reparo da calçada e o fechamento de um buraco localizado em frente ao imóvel situado na Rua Madalena Deuner, nº 146, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-10-21",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21823.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21859.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22139.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571428&md5=2a6880b6c63a9398b0ff8d7e4cd6d2e2",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21823.jpeg"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21859.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22139.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:34:46"
+}

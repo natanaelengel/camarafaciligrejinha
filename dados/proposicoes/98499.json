@@ -1,0 +1,86 @@
+{
+  "id": 98499,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98499",
+  "titulo": "PDP 1045/2026 - Solicita ao Executivo a retirada dos restos de uma residência localizada na Rua Rui Barbosa, nº 1516.",
+  "sigla": "PDP",
+  "numero": 1045,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a retirada dos restos de uma residência localizada na Rua Rui Barbosa, nº 1516.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-11-05",
+  "ultima_movimentacao": "2026-11-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572613&md5=e4a37aee398204e10f0183dbfb8fb608"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22268.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22365.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-05",
+      "texto": "Cadastrado no Sistema em: 05/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572613&md5=e4a37aee398204e10f0183dbfb8fb608"
+      ]
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Protocolado em: 06/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22268.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22365.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:26:32"
+}

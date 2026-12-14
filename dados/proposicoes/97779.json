@@ -1,0 +1,86 @@
+{
+  "id": 97779,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97779",
+  "titulo": "PDP 518/2026 - Sugere ao Executivo realizar a pintura dos meios-fios da Rua Edgar Willy Wolf na cor amarela.",
+  "sigla": "PDP",
+  "numero": 518,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar a pintura dos meios-fios da Rua Edgar Willy Wolf na cor amarela.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-05-12",
+  "ultima_movimentacao": "2026-05-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568195&md5=8cd0b3d71f2fb2690656694ccf4b3329"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20905.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20926.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-12",
+      "texto": "Cadastrado no Sistema em: 12/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568195&md5=8cd0b3d71f2fb2690656694ccf4b3329"
+      ]
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Protocolado em: 15/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Apreciação em Plenário em: 19/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20905.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20926.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:58:53"
+}

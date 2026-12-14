@@ -1,0 +1,64 @@
+{
+  "id": 96105,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96105",
+  "titulo": "EM 009/2025 - Emenda Supressiva 009 ao PLC 001/25, que Altera e inclui dispositivos na Lei Complementar nº 006, de 15 de outubro de 2020 que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2021.",
+  "sigla": "EM",
+  "numero": 9,
+  "ano": 2025,
+  "ementa": "Emenda Supressiva 009 ao PLC 001/25, que Altera e inclui dispositivos na Lei Complementar nº 006, de 15 de outubro de 2020 que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2021.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-06-06",
+  "ultima_movimentacao": "2025-06-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558357&md5=3766b660d707ec9167a55cec22f95d93"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-06",
+      "texto": "Cadastrado no Sistema em: 06/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558357&md5=3766b660d707ec9167a55cec22f95d93"
+      ]
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Protocolado em: 06/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Rejeitado por Mesa Diretora",
+      "links": []
+    }
+  ],
+  "situacao": "rejeitada",
+  "situacao_texto": "Rejeitado por Mesa Diretora",
+  "situacao_data": "2025-06-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:13:44"
+}

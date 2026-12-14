@@ -1,0 +1,127 @@
+{
+  "id": 97860,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97860",
+  "titulo": "PV 048/2026 - Denomina via pública no Bairro Figueira - Loteamento Bosque Figueira.",
+  "sigla": "PV",
+  "numero": 48,
+  "ano": 2026,
+  "ementa": "Denomina via pública no Bairro Figueira - Loteamento Bosque Figueira.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-06-01",
+  "ultima_movimentacao": "2026-09-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20958.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21445.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21446.doc"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21482.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/21780.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-01",
+      "texto": "Cadastrado no Sistema em: 01/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568678&md5=7464773478d0bb41d6c6a05b956e2084",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20958.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Protocolado em: 01/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Apreciação em Plenário em: 02/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570257&md5=5dd7a727580a6c2e42007d482527ac1f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21445.docx"
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570259&md5=46ad1170c9f9dc52f0a74c1e317d116e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21446.doc"
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21482.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-08",
+      "texto": "Sancionado em: 05/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21780.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 05/08/2026",
+  "situacao_data": "2026-09-08",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-02",
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:29"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 96879,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96879",
+  "titulo": "VP 1121/2025 - Aos familiares de João Fischer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 1121,
+  "ano": 2025,
+  "ementa": "Aos familiares de João Fischer, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-10-29",
+  "ultima_movimentacao": "2025-11-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562866&md5=a969546d286f4f53ab1c0858e683fe55"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19176.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-29",
+      "texto": "Cadastrado no Sistema em: 29/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562866&md5=a969546d286f4f53ab1c0858e683fe55"
+      ]
+    },
+    {
+      "data": "2025-10-31",
+      "texto": "Protocolado em: 31/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-31",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19176.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:39:09"
+}

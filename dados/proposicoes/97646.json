@@ -1,0 +1,75 @@
+{
+  "id": 97646,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97646",
+  "titulo": "REQ 413/2026 - Requer envio de ofício a RGE, solicitando a instalação de cabos ecológicos de energia no Loteamento 3L, na Rua Maltus Kirsch e arredores.",
+  "sigla": "REQ",
+  "numero": 413,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício a RGE, solicitando a instalação de cabos ecológicos de energia no Loteamento 3L, na Rua Maltus Kirsch e arredores.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-04-20",
+  "ultima_movimentacao": "2026-04-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567414&md5=ab430b8bfce6bd98b4c9c4fb9bcbf89b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20594.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-20",
+      "texto": "Cadastrado no Sistema em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567414&md5=ab430b8bfce6bd98b4c9c4fb9bcbf89b"
+      ]
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Protocolado em: 20/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20594.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:04:53"
+}

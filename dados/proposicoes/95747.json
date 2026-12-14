@@ -1,0 +1,86 @@
+{
+  "id": 95747,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95747",
+  "titulo": "IND 270/2025 - Sugere ao Executivo que estude a possibilidade de instalar câmeras de vigilância nas passarelas do município.",
+  "sigla": "IND",
+  "numero": 270,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de instalar câmeras de vigilância nas passarelas do município.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-03-31",
+  "ultima_movimentacao": "2025-04-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556330&md5=88a63998918f9359addd2d28a0604f7e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17106.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17270.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-31",
+      "texto": "Cadastrado no Sistema em: 31/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556330&md5=88a63998918f9359addd2d28a0604f7e"
+      ]
+    },
+    {
+      "data": "2025-03-31",
+      "texto": "Protocolado em: 31/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-31",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17106.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17270.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:29:46"
+}

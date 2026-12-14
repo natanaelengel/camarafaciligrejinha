@@ -1,0 +1,93 @@
+{
+  "id": 98493,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98493",
+  "titulo": "PV 079/2026 - Reconhece a Bandinha Típica Macega Show como Patrimônio Cultural Imaterial do Município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 79,
+  "ano": 2026,
+  "ementa": "Reconhece a Bandinha Típica Macega Show como Patrimônio Cultural Imaterial do Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-11-04",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22221.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573503&md5=364aca188e560a5db3da1da8beb2d1ea"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-04",
+      "texto": "Cadastrado no Sistema em: 04/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572590&md5=13484aac0fba4023860f944253f34bd7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22221.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "texto": "Protocolado em: 05/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-05",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573503&md5=364aca188e560a5db3da1da8beb2d1ea"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-09",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10",
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:26:44"
+}

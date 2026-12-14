@@ -1,0 +1,17 @@
+{
+ "_leia": "Anúncios de recursos (pelo noticia_id do CSV) já conferidos com emenda registrada no Portal da Transparência. 'total' ou 'parcial'.",
+ "conferidos": {
+  "1321": {
+   "nivel": "total",
+   "nota": "Emenda de Bibo Nunes registrada no Portal da Transparência (2026)."
+  },
+  "1324": {
+   "nivel": "total",
+   "nota": "Emenda de Bibo Nunes registrada no Portal da Transparência (2026)."
+  },
+  "1323": {
+   "nivel": "parcial",
+   "nota": "Só os R$ 500 mil da UBS conferem com emenda do senador Luis Carlos Heinze."
+  }
+ }
+}

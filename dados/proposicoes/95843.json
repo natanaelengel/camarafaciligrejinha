@@ -1,0 +1,64 @@
+{
+  "id": 95843,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95843",
+  "titulo": "VC 323/2025 - À jovem Rafaela Borges Magalhães, pela conquista do 2º lugar na categoria Intérprete Vocal Prenda Mirim, no 12º Rodeio Internacional de Xangri-lá.",
+  "sigla": "VC",
+  "numero": 323,
+  "ano": 2025,
+  "ementa": "À jovem Rafaela Borges Magalhães, pela conquista do 2º lugar na categoria Intérprete Vocal Prenda Mirim, no 12º Rodeio Internacional de Xangri-lá.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-04-14",
+  "ultima_movimentacao": "2025-04-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556856&md5=1cdd9adfe01a8aa6e7406875f37aa5f9"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-14",
+      "texto": "Cadastrado no Sistema em: 14/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556856&md5=1cdd9adfe01a8aa6e7406875f37aa5f9"
+      ]
+    },
+    {
+      "data": "2025-04-14",
+      "texto": "Protocolado em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-14",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:25:15"
+}

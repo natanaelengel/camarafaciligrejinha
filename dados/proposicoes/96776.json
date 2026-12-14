@@ -1,0 +1,86 @@
+{
+  "id": 96776,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96776",
+  "titulo": "PDP 1039/2025 - Solicita ao Executivo a manutenção da lateral do quebra-molas, bem como de um pequeno trecho do leito da Rua Osvaldo Cruz, em frente ao comércio Pemaq.",
+  "sigla": "PDP",
+  "numero": 1039,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção da lateral do quebra-molas, bem como de um pequeno trecho do leito da Rua Osvaldo Cruz, em frente ao comércio Pemaq.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-02",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562172&md5=5cf3160dc1db8cca1bee605a45085e14"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18970.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19132.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-02",
+      "texto": "Cadastrado no Sistema em: 02/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562172&md5=5cf3160dc1db8cca1bee605a45085e14"
+      ]
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Protocolado em: 03/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18970.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19132.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:43:52"
+}

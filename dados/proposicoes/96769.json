@@ -1,0 +1,86 @@
+{
+  "id": 96769,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96769",
+  "titulo": "PDP 1034/2025 - Solicita ao Executivo limpeza e retirada de entulhos acumulados na Rua Araras, Bairro Viaduto, próximo à EMEF Princesa Isabel.",
+  "sigla": "PDP",
+  "numero": 1034,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo limpeza e retirada de entulhos acumulados na Rua Araras, Bairro Viaduto, próximo à EMEF Princesa Isabel.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-01",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562162&md5=1cb91d08de43a8ee056e964eaefb87cc"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18974.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19135.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-01",
+      "texto": "Cadastrado no Sistema em: 01/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562162&md5=1cb91d08de43a8ee056e964eaefb87cc"
+      ]
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Protocolado em: 03/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18974.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19135.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:13"
+}

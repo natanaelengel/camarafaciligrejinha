@@ -1,0 +1,87 @@
+{
+  "id": 97867,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97867",
+  "titulo": "EM 019/2026 - Emenda Modificativa 019 ao PLL 047/26, que Denomina via pública no Bairro Figueira - Loteamento Bosque Figueira.",
+  "sigla": "EM",
+  "numero": 19,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 019 ao PLL 047/26, que Denomina via pública no Bairro Figueira - Loteamento Bosque Figueira.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-06-03",
+  "ultima_movimentacao": "2026-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568756&md5=1efc3999f114f79c8c09f162e907c17e"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21295.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-03",
+      "texto": "Cadastrado no Sistema em: 03/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568756&md5=1efc3999f114f79c8c09f162e907c17e"
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Protocolado em: 08/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569686&md5=5c9cfe864bf46046a95b2bca8a31a5da",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21295.docx"
+      ]
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-09",
+    "2026-07-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:09"
+}

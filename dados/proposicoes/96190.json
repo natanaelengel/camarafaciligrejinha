@@ -1,0 +1,93 @@
+{
+  "id": 96190,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96190",
+  "titulo": "REQ 616/2025 - Requerem envio de ofício à Empresa Gaúcha de Rodovias, solicitando a implementação de um acesso, do tipo retorno, na ERS-115, nas proximidades do km 7, na entrada da Rua Theodoro Júlio Ritter, no Loteamento Ritter, Bairro Casa de Pedra.",
+  "sigla": "REQ",
+  "numero": 616,
+  "ano": 2025,
+  "ementa": "Requerem envio de ofício à Empresa Gaúcha de Rodovias, solicitando a implementação de um acesso, do tipo retorno, na ERS-115, nas proximidades do km 7, na entrada da Rua Theodoro Júlio Ritter, no Loteamento Ritter, Bairro Casa de Pedra.",
+  "autores": [
+    {
+      "nome": "Bancada do Progressistas",
+      "partido": "PP",
+      "tipo": "bancada",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-06-25",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558803&md5=a8ea30ddbd8d8ca0802388e6bcb55106"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17880.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-25",
+      "texto": "Cadastrado no Sistema em: 25/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558803&md5=a8ea30ddbd8d8ca0802388e6bcb55106"
+      ]
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Protocolado em: 26/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Apreciação em Plenário em: 30/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17880.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:10:02"
+}

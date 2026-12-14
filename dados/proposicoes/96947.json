@@ -1,0 +1,86 @@
+{
+  "id": 96947,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96947",
+  "titulo": "PDP 1166/2025 - Solicita ao Executivo que providencie o recapeamento asfáltico da Rua Adolfo Lauffer, Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 1166,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie o recapeamento asfáltico da Rua Adolfo Lauffer, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-11-13",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563274&md5=75135370ce0bf64eb7befe7f5f2ceb9f"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19341.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19472.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-13",
+      "texto": "Cadastrado no Sistema em: 13/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563274&md5=75135370ce0bf64eb7befe7f5f2ceb9f"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19341.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19472.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:36:21"
+}

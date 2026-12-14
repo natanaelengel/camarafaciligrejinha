@@ -1,0 +1,86 @@
+{
+  "id": 97299,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97299",
+  "titulo": "IND 163/2026 - Sugere à Secretaria de Educação disponibilizar transporte escolar para as crianças residentes na localidade de Solitária Alta que participam do CEMAE.",
+  "sigla": "IND",
+  "numero": 163,
+  "ano": 2026,
+  "ementa": "Sugere à Secretaria de Educação disponibilizar transporte escolar para as crianças residentes na localidade de Solitária Alta que participam do CEMAE.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-02-09",
+  "ultima_movimentacao": "2026-03-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565232&md5=4e54fd1c0ad03cfb71db1254b8fe09ac"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19832.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20004.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-09",
+      "texto": "Cadastrado no Sistema em: 09/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565232&md5=4e54fd1c0ad03cfb71db1254b8fe09ac"
+      ]
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Protocolado em: 09/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19832.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20004.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:19:53"
+}

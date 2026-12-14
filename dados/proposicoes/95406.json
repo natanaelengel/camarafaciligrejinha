@@ -1,0 +1,86 @@
+{
+  "id": 95406,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95406",
+  "titulo": "IND 006/2025 - Sugere ao Executivo que estude a possibilidade de plantar mais árvores na praça localizada na Rua Pedro Kehl, Bairro Viaduto.",
+  "sigla": "IND",
+  "numero": 6,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de plantar mais árvores na praça localizada na Rua Pedro Kehl, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-01-08",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554450&md5=9bc53f67bb407374c8b71fee539f6fcf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16469.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/16550.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-08",
+      "texto": "Cadastrado no Sistema em: 08/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554450&md5=9bc53f67bb407374c8b71fee539f6fcf"
+      ]
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Protocolado em: 08/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-01-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16469.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16550.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-01-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:45:14"
+}

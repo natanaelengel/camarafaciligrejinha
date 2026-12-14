@@ -1,0 +1,92 @@
+{
+  "id": 97922,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97922",
+  "titulo": "PDP 608/2026 - Solicitam ao Executivo manutenção de bueiros e desníveis da Rua Oscar Schaefer, no Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 608,
+  "ano": 2026,
+  "ementa": "Solicitam ao Executivo manutenção de bueiros e desníveis da Rua Oscar Schaefer, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-06-22",
+  "ultima_movimentacao": "2026-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569061&md5=0938049b13d53cece04c091c89fcb4ee"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21112.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21284.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-22",
+      "texto": "Cadastrado no Sistema em: 22/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569061&md5=0938049b13d53cece04c091c89fcb4ee"
+      ]
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Protocolado em: 22/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Apreciação em Plenário em: 23/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21112.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21284.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-06-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:52:43"
+}

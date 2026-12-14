@@ -1,0 +1,86 @@
+{
+  "id": 98315,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98315",
+  "titulo": "PDP 894/2026 - Solicita ao Executivo a manutenção e revisão da passarela localizada ao lado do Parque da Oktoberfest.",
+  "sigla": "PDP",
+  "numero": 894,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a manutenção e revisão da passarela localizada ao lado do Parque da Oktoberfest.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-10-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571426&md5=d6a06867333d0eb0aef879c409c58a48"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21861.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22141.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571426&md5=d6a06867333d0eb0aef879c409c58a48"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21861.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22141.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:34:52"
+}

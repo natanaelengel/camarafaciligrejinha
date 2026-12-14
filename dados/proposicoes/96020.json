@@ -1,0 +1,86 @@
+{
+  "id": 96020,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96020",
+  "titulo": "PINF 479/2025 - Questiona ao Executivo se o município aderiu à 2ª edição do programa Mãe Gaúcha, bem como se alguma unidade socioassistencial foi contemplada com recursos da Medida Provisória nº 1.284 ou do Ministério da Integração e do Desenvolvimento Regional e se recebeu recursos do Piso Gaúcho Especial SUAS Reconstrução em 2024.",
+  "sigla": "PINF",
+  "numero": 479,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo se o município aderiu à 2ª edição do programa Mãe Gaúcha, bem como se alguma unidade socioassistencial foi contemplada com recursos da Medida Provisória nº 1.284 ou do Ministério da Integração e do Desenvolvimento Regional e se recebeu recursos do Piso Gaúcho Especial SUAS Reconstrução em 2024.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-05-23",
+  "ultima_movimentacao": "2025-06-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557952&md5=ae20d8c7de22cddd5154fca05588f950"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17581.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17760.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-23",
+      "texto": "Cadastrado no Sistema em: 23/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557952&md5=ae20d8c7de22cddd5154fca05588f950"
+      ]
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Protocolado em: 23/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Apreciação em Plenário em: 26/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17581.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17760.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:17:39"
+}

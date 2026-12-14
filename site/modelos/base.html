@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}{{ titulo }}{% endblock %} · Câmara Fácil Igrejinha</title>
+<meta name="description" content="{{ descricao }}">
+<meta property="og:title" content="{{ titulo }} · Câmara Fácil Igrejinha">
+<meta property="og:description" content="{{ descricao }}">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+{% if site_url %}<link rel="canonical" href="{{ site_url }}/{{ caminho }}">{% endif %}
+<link rel="icon" href="{{ raiz }}estatico/icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{ raiz }}estatico/estilo.css?v={{ versao }}">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<div class="topo-in">
+<a class="marca" href="{{ raiz }}index.html"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#0E6B6B"/><path d="M9 25V14l8-5 8 5v11M13 25v-6h8v6" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></svg>Câmara Fácil <span>Igrejinha</span></a>
+<nav class="menu" aria-label="Seções">
+<a href="{{ raiz }}index.html"{% if menu == 'painel' %} aria-current="page"{% endif %}>Painel</a>
+<a href="{{ raiz }}index.html#vereadores"{% if menu == 'vereadores' %} aria-current="page"{% endif %}>Vereadores</a>
+<a href="{{ raiz }}ranking.html"{% if menu == 'ranking' %} aria-current="page"{% endif %}>Ranking</a>
+<a href="{{ raiz }}index.html#gastos">Gastos</a>
+<a href="{{ raiz }}termos.html"{% if menu == 'termos' %} aria-current="page"{% endif %}>Entenda os termos</a>
+<a href="{{ raiz }}fontes.html"{% if menu == 'fontes' %} aria-current="page"{% endif %}>Fontes</a>
+</nav>
+</div>
+</header>
+<main id="conteudo">
+{% block conteudo %}{% endblock %}
+</main>
+<footer class="rodape">
+<div class="rodape-in">
+<p><strong style="color: var(--tinta)">Câmara Fácil Igrejinha</strong> é um projeto cidadão independente, sem vínculo com a Câmara de Vereadores, a Prefeitura ou partidos. Organiza dados públicos e mostra a origem de cada número.</p>
+<p>Dados atualizados em {{ atualizado }}. Fontes: processo legislativo da Câmara (igrejinha.votacaoeletronica.inf.br), sessões (igrejinha.rs.leg.br) e dados abertos do TCE-RS.</p>
+<nav aria-label="Rodapé">
+<a href="{{ raiz }}fontes.html">Como calculamos</a>
+<a href="{{ raiz }}sobre.html">Sobre e privacidade</a>
+<a href="{{ correcao_url }}">Encontrou um erro? Peça correção</a>
+<a href="{{ raiz }}dados/">Baixar os dados</a>
+</nav>
+</div>
+</footer>
+</body>
+</html>

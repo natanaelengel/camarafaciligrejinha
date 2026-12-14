@@ -1,0 +1,75 @@
+{
+  "id": 97634,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97634",
+  "titulo": "REQ 411/2026 - Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente, para que notifiquem o proprietário do terreno localizado na esquina das Ruas Pedro Trott e Fritz Robinson, a fim de realizar a limpeza do local.",
+  "sigla": "REQ",
+  "numero": 411,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente, para que notifiquem o proprietário do terreno localizado na esquina das Ruas Pedro Trott e Fritz Robinson, a fim de realizar a limpeza do local.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-04-20",
+  "ultima_movimentacao": "2026-04-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567400&md5=97be388f1cd1b9a4a19745c1220da261"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20604.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-20",
+      "texto": "Cadastrado no Sistema em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567400&md5=97be388f1cd1b9a4a19745c1220da261"
+      ]
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Protocolado em: 20/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-20",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20604.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:05:29"
+}

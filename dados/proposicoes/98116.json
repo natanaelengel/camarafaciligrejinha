@@ -1,0 +1,86 @@
+{
+  "id": 98116,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98116",
+  "titulo": "PDP 748/2026 - Solicita ao Executivo a realização de hidrojateamento, limpeza, desobstrução e inspeção da rede de drenagem pluvial, bem como a avaliação técnica para eventual substituição, ampliação ou adequação da canalização, nas Ruas Oscar Klein, Machado de Assis, Theno Lamb, Felipe dos Santos, 18 de Novembro, Fagundes Varela, Frederico Feller e Wilson Evandro Petzinger.",
+  "sigla": "PDP",
+  "numero": 748,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a realização de hidrojateamento, limpeza, desobstrução e inspeção da rede de drenagem pluvial, bem como a avaliação técnica para eventual substituição, ampliação ou adequação da canalização, nas Ruas Oscar Klein, Machado de Assis, Theno Lamb, Felipe dos Santos, 18 de Novembro, Fagundes Varela, Frederico Feller e Wilson Evandro Petzinger.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-08-03",
+  "ultima_movimentacao": "2026-08-18",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570187&md5=69632891b83a261f45a87b82ae59d74a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21462.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21605.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-03",
+      "texto": "Cadastrado no Sistema em: 03/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570187&md5=69632891b83a261f45a87b82ae59d74a"
+      ]
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Protocolado em: 03/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-03",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21462.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21605.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-05",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:44:12"
+}

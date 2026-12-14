@@ -1,0 +1,70 @@
+{
+  "id": 96506,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96506",
+  "titulo": "PR 004/2025 - Dispõe sobre a criação da Procuradoria da Mulher no âmbito da Câmara Municipal, do Município de Igrejinha e dá outras providências.",
+  "sigla": "PR",
+  "numero": 4,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a criação da Procuradoria da Mulher no âmbito da Câmara Municipal, do Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Resolução (PR)",
+  "inicio_tramitacao": "2025-08-18",
+  "ultima_movimentacao": "2025-09-04",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18364.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-18",
+      "texto": "Cadastrado no Sistema em: 18/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560669&md5=dd3b7b7fdaac15910b6b0c8212c5b5b3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18364.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Retirado via Ofícios: Req. 917/25 e Req. 917/25 por autora",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 917/25 e Req. 917/25 por autora",
+  "situacao_data": "2025-09-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:55:41"
+}

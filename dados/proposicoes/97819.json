@@ -1,0 +1,86 @@
+{
+  "id": 97819,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97819",
+  "titulo": "IND 541/2026 - Sugere ao Executivo implantar uma praça adaptada e inclusiva para pessoas com Transtorno do Espectro Autista no município.",
+  "sigla": "IND",
+  "numero": 541,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo implantar uma praça adaptada e inclusiva para pessoas com Transtorno do Espectro Autista no município.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-05-22",
+  "ultima_movimentacao": "2026-06-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568415&md5=d26794056cb2c3143661c9a70161fcff"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20937.pdf"
+    },
+    {
+      "nome": "Solicita Arquivamento",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568992&md5=69964a85c4c5bf2886d5119dcdd5d888"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-22",
+      "texto": "Cadastrado no Sistema em: 22/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568415&md5=d26794056cb2c3143661c9a70161fcff"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20937.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-16",
+      "texto": "Solicita Arquivamento",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568992&md5=69964a85c4c5bf2886d5119dcdd5d888"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:57:16"
+}

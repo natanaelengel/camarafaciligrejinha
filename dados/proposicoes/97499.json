@@ -1,0 +1,75 @@
+{
+  "id": 97499,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97499",
+  "titulo": "VC 314/2026 - À Escola Prefeito João Darcy Rheinheimer, às alunas Isabela Horlle e Julia Mariana Roos, bem como à Professora Juliana Soares da Silva Mundstock, pela conquista do primeiro lugar na categoria Museu Paulista da USP.",
+  "sigla": "VC",
+  "numero": 314,
+  "ano": 2026,
+  "ementa": "À Escola Prefeito João Darcy Rheinheimer, às alunas Isabela Horlle e Julia Mariana Roos, bem como à Professora Juliana Soares da Silva Mundstock, pela conquista do primeiro lugar na categoria Museu Paulista da USP.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-03-23",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566608&md5=e10f0708ce778765e229c4bc69b14b1c"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20323.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-23",
+      "texto": "Cadastrado no Sistema em: 23/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566608&md5=e10f0708ce778765e229c4bc69b14b1c"
+      ]
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Protocolado em: 23/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20323.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-03-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:11:03"
+}

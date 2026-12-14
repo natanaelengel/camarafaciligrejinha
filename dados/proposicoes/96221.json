@@ -1,0 +1,75 @@
+{
+  "id": 96221,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96221",
+  "titulo": "REQ 640/2025 - Requer envio de ofício ao COMTRA, solicitando a implantação de estacionamento rotativo em frente à EMEI Almiro Grings, no Bairro Morada Verde.",
+  "sigla": "REQ",
+  "numero": 640,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a implantação de estacionamento rotativo em frente à EMEI Almiro Grings, no Bairro Morada Verde.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-06-30",
+  "ultima_movimentacao": "2025-07-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558995&md5=579ae8eb5d85be84e8e358a17a5b59e3"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17937.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-30",
+      "texto": "Cadastrado no Sistema em: 30/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558995&md5=579ae8eb5d85be84e8e358a17a5b59e3"
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Protocolado em: 03/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17937.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:08:40"
+}

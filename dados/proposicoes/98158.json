@@ -1,0 +1,64 @@
+{
+  "id": 98158,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98158",
+  "titulo": "PINF 773/2026 - Solicita ao Executivo informações acerca dos impactos operacionais, contratuais e financeiros decorrentes da exigência de monitor nos veículos utilizados no transporte escolar municipal.",
+  "sigla": "PINF",
+  "numero": 773,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo informações acerca dos impactos operacionais, contratuais e financeiros decorrentes da exigência de monitor nos veículos utilizados no transporte escolar municipal.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-08-10",
+  "ultima_movimentacao": "2026-08-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570472&md5=ef68523f01414d120d119b362e72a700"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-10",
+      "texto": "Cadastrado no Sistema em: 10/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570472&md5=ef68523f01414d120d119b362e72a700"
+      ]
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Protocolado em: 10/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-10",
+      "texto": "Apreciação em Plenário em: 11/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-12",
+      "texto": "Retirado via Ofício: plenário por Eliton Freitag",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por Eliton Freitag",
+  "situacao_data": "2026-08-12",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:42:17"
+}

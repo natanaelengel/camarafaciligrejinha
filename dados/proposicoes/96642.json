@@ -1,0 +1,86 @@
+{
+  "id": 96642,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96642",
+  "titulo": "PDP 954/2025 - Solicita ao Executivo a manutenção das luminárias da Praça Dona Helena Leão, no Bairro XV de Novembro.",
+  "sigla": "PDP",
+  "numero": 954,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção das luminárias da Praça Dona Helena Leão, no Bairro XV de Novembro.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-08",
+  "ultima_movimentacao": "2025-09-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561441&md5=9d9f1138cae6c92645f6b32cdbd87f6d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18623.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18802.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-08",
+      "texto": "Cadastrado no Sistema em: 08/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561441&md5=9d9f1138cae6c92645f6b32cdbd87f6d"
+      ]
+    },
+    {
+      "data": "2025-09-08",
+      "texto": "Protocolado em: 08/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-08",
+      "texto": "Apreciação em Plenário em: 09/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18623.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18802.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:49:45"
+}

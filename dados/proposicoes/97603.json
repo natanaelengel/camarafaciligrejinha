@@ -1,0 +1,86 @@
+{
+  "id": 97603,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97603",
+  "titulo": "PDP 383/2026 - Solicita ao Executivo a limpeza e o desentupimento do bueiro localizado em frente à Fruteira Hiper Safra, Bairro Centro.",
+  "sigla": "PDP",
+  "numero": 383,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a limpeza e o desentupimento do bueiro localizado em frente à Fruteira Hiper Safra, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-04-13",
+  "ultima_movimentacao": "2026-05-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567223&md5=d8853db6b3667c4586a02a8aa5a18d73"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20519.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20833.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-13",
+      "texto": "Cadastrado no Sistema em: 13/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567223&md5=d8853db6b3667c4586a02a8aa5a18d73"
+      ]
+    },
+    {
+      "data": "2026-04-13",
+      "texto": "Protocolado em: 13/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-13",
+      "texto": "Apreciação em Plenário em: 14/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20519.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20833.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:06:46"
+}

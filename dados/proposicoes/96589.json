@@ -1,0 +1,87 @@
+{
+  "id": 96589,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96589",
+  "titulo": "IND 912/2025 - Sugere ao Executivo realizar pavimentação asfáltica nas Ruas Albert Einstein, Armindo Sohne e Lucia Muller.",
+  "sigla": "IND",
+  "numero": 912,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo realizar pavimentação asfáltica nas Ruas Albert Einstein, Armindo Sohne e Lucia Muller.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-09-01",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18525.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18584.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18758.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-01",
+      "texto": "Cadastrado no Sistema em: 01/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561161&md5=6df3660d7b51eb5e6360dbb4a3386c3c",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18525.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Protocolado em: 01/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18584.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18758.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:52:14"
+}

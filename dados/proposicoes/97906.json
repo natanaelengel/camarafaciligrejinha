@@ -1,0 +1,75 @@
+{
+  "id": 97906,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97906",
+  "titulo": "VC 594/2026 - À artista Laura Salvador, da Empresa Cor&Amor, e todos os participantes da pintura realizada na Rua José Bonifácio em celebração à Copa do Mundo.",
+  "sigla": "VC",
+  "numero": 594,
+  "ano": 2026,
+  "ementa": "À artista Laura Salvador, da Empresa Cor&Amor, e todos os participantes da pintura realizada na Rua José Bonifácio em celebração à Copa do Mundo.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-06-15",
+  "ultima_movimentacao": "2026-06-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568983&md5=a2c4e7f872917593c8f21d0b271547ff"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21080.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-15",
+      "texto": "Cadastrado no Sistema em: 15/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568983&md5=a2c4e7f872917593c8f21d0b271547ff"
+      ]
+    },
+    {
+      "data": "2026-06-15",
+      "texto": "Protocolado em: 15/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-15",
+      "texto": "Apreciação em Plenário em: 16/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21080.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:53:23"
+}

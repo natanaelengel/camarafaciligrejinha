@@ -1,0 +1,86 @@
+{
+  "id": 98328,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98328",
+  "titulo": "IND 905/2026 - Sugere ao Executivo realizar pavimentação asfáltica na Rua Arthur Alfredo Schmidt, Bairro Figueira.",
+  "sigla": "IND",
+  "numero": 905,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua Arthur Alfredo Schmidt, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-09-16",
+  "ultima_movimentacao": "2026-10-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571533&md5=b43587cffa6397434a750042716285a7"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21923.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22177.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-16",
+      "texto": "Cadastrado no Sistema em: 16/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571533&md5=b43587cffa6397434a750042716285a7"
+      ]
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Protocolado em: 18/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Apreciação em Plenário em: 22/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21923.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22177.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:34:15"
+}

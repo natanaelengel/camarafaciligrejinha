@@ -1,0 +1,119 @@
+{
+  "id": 95835,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95835",
+  "titulo": "PL 034/2025 - Cria o Fundo Municipal de Manutenção e Ampliação do Parque de Eventos Almiro Grings e do Centro de Eventos Prefeito Selson Flesch, dispõe sobre a respectiva utilização dos mesmos, e destina recursos ao Fundo Municipal de Cultura.",
+  "sigla": "PL",
+  "numero": 34,
+  "ano": 2025,
+  "ementa": "Cria o Fundo Municipal de Manutenção e Ampliação do Parque de Eventos Almiro Grings e do Centro de Eventos Prefeito Selson Flesch, dispõe sobre a respectiva utilização dos mesmos, e destina recursos ao Fundo Municipal de Cultura.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-04-11",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17146.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557052&md5=4176ae9b8e8854cc9c0e716cac5a3a05"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17349.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18005.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-11",
+      "texto": "Cadastrado no Sistema em: 11/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17146.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Protocolado em: 11/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-11",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-04-22",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557052&md5=4176ae9b8e8854cc9c0e716cac5a3a05"
+      ]
+    },
+    {
+      "data": "2025-04-22",
+      "texto": "Apreciação em Plenário em: 22/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Pedido de Vistas por Eliton Freitag",
+      "links": []
+    },
+    {
+      "data": "2025-04-28",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17349.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Sancionado em: 29/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18005.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 29/04/2025",
+  "situacao_data": "2025-07-14",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14",
+    "2025-04-22",
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:25:40"
+}

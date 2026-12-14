@@ -1,0 +1,86 @@
+{
+  "id": 96601,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96601",
+  "titulo": "IND 921/2025 - Sugere ao Executivo a inclusão das famílias residentes na Rua Jorge Alves da Silva no plano habitacional municipal.",
+  "sigla": "IND",
+  "numero": 921,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a inclusão das famílias residentes na Rua Jorge Alves da Silva no plano habitacional municipal.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-09-01",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561189&md5=77587be19a6f264799997cbd7a1d72c4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18579.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18754.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-01",
+      "texto": "Cadastrado no Sistema em: 01/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561189&md5=77587be19a6f264799997cbd7a1d72c4"
+      ]
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Protocolado em: 01/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18579.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18754.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:51:40"
+}

@@ -1,0 +1,153 @@
+{
+  "id": 97894,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97894",
+  "titulo": "PL 037/2026 - Altera a Lei nº 3.898, de 31 de julho de 2007, que dispõe sobre a implantação do Plano de Carreira, estabelece o Quadro de Cargos, Remunerações e Funções Públicas do Município, e dá outras providências.",
+  "sigla": "PL",
+  "numero": 37,
+  "ano": 2026,
+  "ementa": "Altera a Lei nº 3.898, de 31 de julho de 2007, que dispõe sobre a implantação do Plano de Carreira, estabelece o Quadro de Cargos, Remunerações e Funções Públicas do Município, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-06-11",
+  "ultima_movimentacao": "2026-08-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21042.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21170.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21171.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/21172.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21253.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/21489.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-11",
+      "texto": "Cadastrado no Sistema em: 11/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21042.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-11",
+      "texto": "Protocolado em: 11/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-11",
+      "texto": "Apreciação em Plenário em: 16/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569276&md5=63fe08a1e043f7fce35942e442272950",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21170.docx"
+      ]
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569278&md5=3f1bf8e685c11b71f1f8f1aafb14951c",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21171.doc"
+      ]
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21172.docx"
+      ]
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Apreciação em Plenário em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-01",
+      "texto": "Pedido de Vistas por Eliton Freitag",
+      "links": []
+    },
+    {
+      "data": "2026-07-07",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Aprovado por 7X1",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21253.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-07",
+      "texto": "Sancionado em: 10/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21489.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 10/07/2026",
+  "situacao_data": "2026-08-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-16",
+    "2026-06-30",
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:53:50"
+}

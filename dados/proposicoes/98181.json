@@ -1,0 +1,87 @@
+{
+  "id": 98181,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98181",
+  "titulo": "PDP 787/2026 - Solicita ao Executivo o conserto dos buracos existentes ao lado da ponte do Arroio Koetz, no trecho entre a Panvel Farmácias e a Hashtag Presentes.",
+  "sigla": "PDP",
+  "numero": 787,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o conserto dos buracos existentes ao lado da ponte do Arroio Koetz, no trecho entre a Panvel Farmácias e a Hashtag Presentes.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-08-14",
+  "ultima_movimentacao": "2026-09-21",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21580.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21637.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21895.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-14",
+      "texto": "Cadastrado no Sistema em: 14/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570598&md5=e52722f74272c06f1848a8e62b24fb31",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21580.jpeg"
+      ]
+    },
+    {
+      "data": "2026-08-14",
+      "texto": "Protocolado em: 14/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-14",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21637.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21895.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:41:20"
+}

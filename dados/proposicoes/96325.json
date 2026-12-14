@@ -1,0 +1,87 @@
+{
+  "id": 96325,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96325",
+  "titulo": "PDP 722/2025 - Solicita ao Executivo o recolhimento de entulho e lixo na Rua Arcênio Teno Fetter, no Bairro Saibreira.",
+  "sigla": "PDP",
+  "numero": 722,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o recolhimento de entulho e lixo na Rua Arcênio Teno Fetter, no Bairro Saibreira.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-17",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18093.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18121.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18266.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-17",
+      "texto": "Cadastrado no Sistema em: 17/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559669&md5=cfc2c8fb66979b6e27ee5837225692c0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18093.jpeg"
+      ]
+    },
+    {
+      "data": "2025-07-17",
+      "texto": "Protocolado em: 17/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-17",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18121.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18266.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:03:47"
+}

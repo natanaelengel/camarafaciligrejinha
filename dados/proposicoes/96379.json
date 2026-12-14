@@ -1,0 +1,81 @@
+{
+  "id": 96379,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96379",
+  "titulo": "VC 769/2025 - À ASSOAPE, pela realização da DANKENFEST - 2º encontro de motorhomes, kombis, vans e afins e pela realização da feira de artesanato e desfile de moda, bem como aos Amigos Carreteiros de Igrejinha, pelo sucesso do desfile ocorrido no dia 20/07/25.",
+  "sigla": "VC",
+  "numero": 769,
+  "ano": 2025,
+  "ementa": "À ASSOAPE, pela realização da DANKENFEST - 2º encontro de motorhomes, kombis, vans e afins e pela realização da feira de artesanato e desfile de moda, bem como aos Amigos Carreteiros de Igrejinha, pelo sucesso do desfile ocorrido no dia 20/07/25.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-07-29",
+  "ultima_movimentacao": "2025-07-31",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559931&md5=ee0c86138960894c841c9c5e3a37030b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18205.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-29",
+      "texto": "Cadastrado no Sistema em: 29/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559931&md5=ee0c86138960894c841c9c5e3a37030b"
+      ]
+    },
+    {
+      "data": "2025-07-29",
+      "texto": "Protocolado em: 29/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-29",
+      "texto": "Apreciação em Plenário em: 29/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-31",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18205.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-30",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:01:25"
+}

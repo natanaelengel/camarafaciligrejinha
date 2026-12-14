@@ -1,0 +1,86 @@
+{
+  "id": 97619,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97619",
+  "titulo": "PINF 396/2026 - Solicita à Secretaria de Saúde que mande a lista de passageiros dos transportes realizados pela empresa Kativa Bus, de 01/01/25 a 30/03/26.",
+  "sigla": "PINF",
+  "numero": 396,
+  "ano": 2026,
+  "ementa": "Solicita à Secretaria de Saúde que mande a lista de passageiros dos transportes realizados pela empresa Kativa Bus, de 01/01/25 a 30/03/26.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-04-16",
+  "ultima_movimentacao": "2026-05-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567328&md5=49e7170f32b96d2a65e11b5b0266a9fc"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20616.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20895.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-16",
+      "texto": "Cadastrado no Sistema em: 16/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567328&md5=49e7170f32b96d2a65e11b5b0266a9fc"
+      ]
+    },
+    {
+      "data": "2026-04-17",
+      "texto": "Protocolado em: 17/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-17",
+      "texto": "Apreciação em Plenário em: 22/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20616.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20895.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:06:10"
+}

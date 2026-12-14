@@ -1,0 +1,64 @@
+{
+  "id": 95740,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95740",
+  "titulo": "REQ 265/2025 - Solicita à Mesa Diretora que seja realizada uma sessão solene no dia 25/08, com a premiação de artista destaque à Banda 10, que nesse ano completa 25 anos de história.",
+  "sigla": "REQ",
+  "numero": 265,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora que seja realizada uma sessão solene no dia 25/08, com a premiação de artista destaque à Banda 10, que nesse ano completa 25 anos de história.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-03-28",
+  "ultima_movimentacao": "2025-04-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556313&md5=92736a8fd1f5aa244f1ef47bbef2d1cf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-28",
+      "texto": "Cadastrado no Sistema em: 28/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556313&md5=92736a8fd1f5aa244f1ef47bbef2d1cf"
+      ]
+    },
+    {
+      "data": "2025-03-28",
+      "texto": "Protocolado em: 28/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-28",
+      "texto": "Apreciação em Plenário em: 31/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-31"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:30:01"
+}

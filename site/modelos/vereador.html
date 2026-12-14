@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<div class="perfil">
+<aside>
+<div class="cartao" style="padding: 0; overflow: hidden; gap: 0">
+<img class="foto-perfil" src="{{ raiz }}fotos/{{ cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600">
+<div style="padding: 20px; display: flex; flex-direction: column; gap: 6px">
+<h1 style="font-size: 28px; line-height: 1.1">{{ v.nome }}</h1>
+<div style="color: var(--meio)">{{ v.partido }} · {{ cargo }}, mandato 2025–2028</div>
+<a href="https://igrejinha.rs.leg.br/vereadores" style="font-weight: 600; margin-top: 6px">Página oficial na Câmara</a>
+</div>
+</div>
+<div class="cartao compacto">
+<div class="lin" style="align-items: baseline; font-size: 15px"><b>Presença {{ periodo_sessoes }}</b><span style="font-family: var(--titulo); font-size: 28px; font-weight: 700; color: {{ 'var(--pos)' if pres_boa else 'var(--neg)' }}">{{ pres_pct }}</span></div>
+<p class="peq">Foi a {{ v.presentes }} das {{ v.na_lista }} sessões em que constou na lista. Cada quadrado é uma sessão, em ordem de data.</p>
+<div class="quadrados" role="img" aria-label="Presença: {{ v.presentes }} de {{ v.na_lista }} sessões">{% for q in v.quadrados %}<i{% if not q %} class="f"{% endif %}></i>{% endfor %}</div>
+<div class="legenda" style="font-size: 12px"><span><i style="background: var(--acento)"></i>presente</span><span><i style="background: var(--falta)"></i>faltou</span></div>
+<p style="font-size: 13px; color: var(--meio)">{{ faltas_txt }}</p>
+</div>
+<a class="cartao compacto" href="{{ raiz }}ranking.html" style="font-weight: 600; text-decoration: none">Comparar com os outros vereadores</a>
+</aside>
+
+<div class="principal">
+<section class="cartao">
+<div class="sobretitulo">Resumo direto</div>
+<p class="resumo-direto">{{ resumo|safe }}</p>
+<p class="peq">Texto montado por uma regra fixa, igual para todos os vereadores. <a href="{{ raiz }}fontes.html">Como funciona</a></p>
+</section>
+
+<section class="grade g3">
+<div class="cartao compacto"><b style="font-size: 15px">Projetos de lei</b><span style="font-family: var(--titulo); font-size: 40px; font-weight: 700; line-height: 1">{{ leis.total }}</span>
+<div class="empilhada">{% for w, t in leis.barras %}{% if w != '0%' %}<div class="b-{{ t }}" style="width: {{ w }}"></div>{% endif %}{% endfor %}</div>
+{% for rot, t, n in leis.linhas %}<div class="lin"><b class="t-{{ t }}">{{ rot }}</b><span>{{ n }}</span></div>{% endfor %}
+{% if leis.rua %}<span class="peq">{{ leis.rua }} {{ 'dá' if leis.rua == 1 else 'dão' }} nome a ruas e locais</span>{% endif %}
+</div>
+<div class="cartao compacto"><b style="font-size: 15px">Pedidos de conserto e serviço</b><span style="font-family: var(--titulo); font-size: 40px; font-weight: 700; line-height: 1">{{ conserto.total }}</span>
+<div class="empilhada">{% for w, t in conserto.barras %}{% if w != '0%' %}<div class="b-{{ t }}" style="width: {{ w }}"></div>{% endif %}{% endfor %}</div>
+{% for rot, t, n in conserto.linhas %}<div class="lin"><b class="t-{{ t }}">{{ rot }}</b><span>{{ n }}</span></div>{% endfor %}
+</div>
+<div class="cartao compacto"><b style="font-size: 15px">Perguntas oficiais à Prefeitura</b><span style="font-family: var(--titulo); font-size: 40px; font-weight: 700; line-height: 1">{{ perguntas.total }}</span>
+{% if n_perguntas %}<div class="empilhada">{% for w, t in perguntas.barras %}{% if w != '0%' %}<div class="b-{{ t }}" style="width: {{ w }}"></div>{% endif %}{% endfor %}</div>
+{% for rot, t, n in perguntas.linhas %}<div class="lin"><b class="t-{{ t }}">{{ rot }}</b><span>{{ n }}</span></div>{% endfor %}
+{% else %}<p class="peq">Não fez perguntas oficiais à Prefeitura desde 2025.</p>{% endif %}
+</div>
+</section>
+
+<section class="cartao">
+<div><h2>Onde o mandato gasta energia</h2><p class="sub">As {{ v.total }} proposições, por tipo de trabalho.</p></div>
+<div class="empilhada alta">{% for f in funcs %}<div style="width: {{ f.pct }}; background: {{ f.cor }}"></div>{% endfor %}</div>
+<div class="funcoes">{% for f in funcs %}<div><i style="background: {{ f.cor }}"></i><span>{{ f.nome }}</span><strong class="num">{{ f.n }}</strong><span class="peq num" style="flex: 0 0 48px; text-align: right">{{ f.pct_txt }}</span></div>{% endfor %}</div>
+{% if nota_func %}<p class="caixa-cinza">{{ nota_func|safe }}</p>{% endif %}
+</section>
+
+{% if projetos %}
+<section class="cartao">
+<div class="secao-cab"><h2>{{ titulo_proj }}</h2><span class="peq">{{ coautoria }}</span></div>
+{% if leis.rua %}<p class="caixa-cinza">Além destes, {{ leis.rua }} {{ 'projeto dá' if leis.rua == 1 else 'projetos dão' }} nome a ruas, praças e locais públicos.</p>{% endif %}
+<div class="docs">
+{% for p in projetos %}<a class="doc" href="{{ p.url }}"><div class="doc-cab"><span class="sigla">{{ p.sigla }}</span><span class="chip {{ p.tipo }}">{{ p.status }}</span></div><p>{{ p.resumo }}</p>{% if p.coaut %}<small>Com outros vereadores</small>{% endif %}</a>
+{% endfor %}
+</div>
+<p class="peq">"Aprovado com texto reescrito": a comissão refez o texto (substitutivo) e foi essa versão que passou. Projetos da Mesa Diretora, como reajustes e cargos da Câmara, levam a assinatura de todos os membros da Mesa. Cada projeto abre a página oficial.</p>
+</section>
+{% endif %}
+
+{% if pedidos %}
+<section class="cartao">
+<h2>Últimos pedidos e perguntas {{ dele }} à Prefeitura</h2>
+<div class="docs">
+{% for p in pedidos %}<a class="doc" href="{{ p.url }}"><div class="doc-cab"><span class="sigla">{{ p.sigla }}</span><span class="t-{{ p.tipo }}" style="font-weight: 600">{{ p.status }}</span></div><p>{{ p.ementa }}</p></a>
+{% endfor %}
+</div>
+</section>
+{% endif %}
+
+{% if recursos %}
+<section class="cartao">
+<div class="secao-cab"><h2>Recursos anunciados por {{ ele }}</h2><span style="font-family: var(--titulo); font-size: 26px; font-weight: 700">{{ recursos_total }}</span></div>
+<p class="aviso" style="display: block"><strong>Não são dados oficiais.</strong> Valores divulgados pel{{ o_a }} própri{{ o_a }} {{ cargo }} em notícias do site da Câmara. O recurso vem de deputados e senadores; o vereador pede e intermedeia. Um anúncio não garante que o valor foi pago.</p>
+{% for r in recursos %}<a class="recurso" href="{{ r.url }}"><strong>{{ r.destino }}</strong><span class="v">{{ r.valor }}</span><span class="peq">{{ r.origem }} · anunciado em {{ r.data }}</span>{% if r.conf %}<span class="chip pos" style="justify-self: end" title="{{ r.conf.nota }}">{{ 'Confere com dado oficial' if r.conf.nivel == 'total' else 'Parte confere com dado oficial' }}</span>{% else %}<span class="chip aviso-chip" style="justify-self: end">Divulgado pel{{ o_a }} {{ cargo }}</span>{% endif %}</a>
+{% endfor %}
+</section>
+{% endif %}
+</div>
+</div>
+{% endblock %}

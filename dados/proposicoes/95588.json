@@ -1,0 +1,75 @@
+{
+  "id": 95588,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95588",
+  "titulo": "VP 145/2025 - Aos familiares de Veloni Krupp, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "sigla": "VP",
+  "numero": 145,
+  "ano": 2025,
+  "ementa": "Aos familiares de Veloni Krupp, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-03-06",
+  "ultima_movimentacao": "2025-03-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555448&md5=8ccc268ae3295e5e7b7647afb55212b7"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16792.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-06",
+      "texto": "Cadastrado no Sistema em: 06/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555448&md5=8ccc268ae3295e5e7b7647afb55212b7"
+      ]
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Protocolado em: 06/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Apreciação em Plenário em: 10/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16792.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:36:42"
+}

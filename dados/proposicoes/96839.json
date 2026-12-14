@@ -1,0 +1,86 @@
+{
+  "id": 96839,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96839",
+  "titulo": "PDP 1091/2025 - Solicita ao Executivo o desentupimento e o conserto da tampa do bueiro situado na Rua Breno Roos, em frente ao nº 12, no Bairro Garibaldi.",
+  "sigla": "PDP",
+  "numero": 1091,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o desentupimento e o conserto da tampa do bueiro situado na Rua Breno Roos, em frente ao nº 12, no Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-16",
+  "ultima_movimentacao": "2025-11-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562573&md5=bd40617b85480e90f6ebfe59004789ff"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19056.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19281.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-16",
+      "texto": "Cadastrado no Sistema em: 16/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562573&md5=bd40617b85480e90f6ebfe59004789ff"
+      ]
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Protocolado em: 16/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19056.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19281.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:41:01"
+}

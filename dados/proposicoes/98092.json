@@ -1,0 +1,105 @@
+{
+  "id": 98092,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98092",
+  "titulo": "EM 024/2026 - Emenda Modificativa 024 ao PL 040/26, que Altera dispositivos da Lei Municipal nº 3.389 de 2003, que dispõe sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente, o Conselho Municipal dos Direitos da Criança e do Adolescente – COMUDICA, e dá outras providências.",
+  "sigla": "EM",
+  "numero": 24,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 024 ao PL 040/26, que Altera dispositivos da Lei Municipal nº 3.389 de 2003, que dispõe sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente, o Conselho Municipal dos Direitos da Criança e do Adolescente – COMUDICA, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-07-27",
+  "ultima_movimentacao": "2026-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570032&md5=7ec41494c1da02787ba6e99209a36e5e"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21433.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-27",
+      "texto": "Cadastrado no Sistema em: 27/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570032&md5=7ec41494c1da02787ba6e99209a36e5e"
+      ]
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Protocolado em: 27/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570231&md5=5dd7a727580a6c2e42007d482527ac1f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21433.docx"
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-28",
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:45:18"
+}

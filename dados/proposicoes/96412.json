@@ -1,0 +1,64 @@
+{
+  "id": 96412,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96412",
+  "titulo": "REQ 785/2025 - Solicita à Mesa Diretora a retirada do PLL 032/25.",
+  "sigla": "REQ",
+  "numero": 785,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a retirada do PLL 032/25.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-01",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560159&md5=056feebcee26e39e341aaba4fb83ba47"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-01",
+      "texto": "Cadastrado no Sistema em: 01/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560159&md5=056feebcee26e39e341aaba4fb83ba47"
+      ]
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Protocolado em: 01/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-01",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-05",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:49"
+}

@@ -1,0 +1,69 @@
+{
+  "id": 97815,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97815",
+  "titulo": "EM 016/2026 - Emenda Modificativa 016 ao PLL 025/26, que Reconhece o Rotary Club de Igrejinha como entidade de Utilidade Pública Municipal.",
+  "sigla": "EM",
+  "numero": 16,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 016 ao PLL 025/26, que Reconhece o Rotary Club de Igrejinha como entidade de Utilidade Pública Municipal.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-05-21",
+  "ultima_movimentacao": "2026-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568411&md5=434f3ba9b45feb24490aa2291e930ad0"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-21",
+      "texto": "Cadastrado no Sistema em: 21/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568411&md5=434f3ba9b45feb24490aa2291e930ad0"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Revogação de Atos",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:57:28"
+}

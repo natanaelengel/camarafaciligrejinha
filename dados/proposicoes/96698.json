@@ -1,0 +1,153 @@
+{
+  "id": 96698,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96698",
+  "titulo": "PL 072/2025 - Altera dispositivo na Lei nº 4.255, de 09 de março de 2011 que “Dispõe sobre o pagamento parcelado e cobrança de créditos tributários e não-tributários, inscritos ou não em dívida ativa, revoga as Leis Municipais nº 3.140, de 2001 e nº 3.675, de 2005, e dá outras providências.”",
+  "sigla": "PL",
+  "numero": 72,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei nº 4.255, de 09 de março de 2011 que “Dispõe sobre o pagamento parcelado e cobrança de créditos tributários e não-tributários, inscritos ou não em dívida ativa, revoga as Leis Municipais nº 3.140, de 2001 e nº 3.675, de 2005, e dá outras providências.”",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-09-16",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18705.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18777.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18778.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18779.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18780.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18874.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18947.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-16",
+      "texto": "Cadastrado no Sistema em: 16/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18705.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-16",
+      "texto": "Protocolado em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-16",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561911&md5=23e6502d507d6c93a41025393e6797ae",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18777.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Encaminhado à",
+      "links": []
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18778.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18779.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18780.docx"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-30",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18874.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 02/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18947.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 02/10/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16",
+    "2025-09-23",
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:47:21"
+}

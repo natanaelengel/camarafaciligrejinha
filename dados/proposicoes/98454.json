@@ -1,0 +1,64 @@
+{
+  "id": 98454,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98454",
+  "titulo": "REQ 1014/2026 - Sugere à Comissão de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde e à Mesa Diretora a contratação de estudo técnico para subsidiar propostas e medidas que visem ampliar a segurança viária na Rua Plínio Salgado, Bairro Viaduto.",
+  "sigla": "REQ",
+  "numero": 1014,
+  "ano": 2026,
+  "ementa": "Sugere à Comissão de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde e à Mesa Diretora a contratação de estudo técnico para subsidiar propostas e medidas que visem ampliar a segurança viária na Rua Plínio Salgado, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-10-23",
+  "ultima_movimentacao": "2026-10-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572353&md5=87370e54205d8252837645493b6836d4"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-23",
+      "texto": "Cadastrado no Sistema em: 23/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572353&md5=87370e54205d8252837645493b6836d4"
+      ]
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Protocolado em: 23/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-10-27",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:28:26"
+}

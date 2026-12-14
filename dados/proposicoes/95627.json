@@ -1,0 +1,82 @@
+{
+  "id": 95627,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95627",
+  "titulo": "EM 003/2025 - Emenda Modificativa 003 ao PL 030/25, que Institui os eventos culturais, turísticos, esportivos e educacionais oficiais no Município de Igrejinha para o ano de 2025, que especifica.",
+  "sigla": "EM",
+  "numero": 3,
+  "ano": 2025,
+  "ementa": "Emenda Modificativa 003 ao PL 030/25, que Institui os eventos culturais, turísticos, esportivos e educacionais oficiais no Município de Igrejinha para o ano de 2025, que especifica.",
+  "autores": [
+    {
+      "nome": "Comissão de Constituição e Justiça",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-03-10",
+  "ultima_movimentacao": "2025-03-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555565&md5=a2b314912b9e7b3c928f61b137444e50"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-10",
+      "texto": "Cadastrado no Sistema em: 10/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555565&md5=a2b314912b9e7b3c928f61b137444e50"
+      ]
+    },
+    {
+      "data": "2025-03-10",
+      "texto": "Protocolado em: 10/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-10",
+      "texto": "Apreciação em Plenário em: 10/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:55:33"
+}

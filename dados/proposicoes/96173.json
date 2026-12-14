@@ -1,0 +1,87 @@
+{
+  "id": 96173,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96173",
+  "titulo": "PDP 600/2025 - Solicita à Secretaria de Obras a manutenção dos encanamentos pluviais da Rua Dom João VI, esquina com a Rua Berthalina Kirsch.",
+  "sigla": "PDP",
+  "numero": 600,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras a manutenção dos encanamentos pluviais da Rua Dom João VI, esquina com a Rua Berthalina Kirsch.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-23",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17745.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17786.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17954.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-23",
+      "texto": "Cadastrado no Sistema em: 23/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558706&md5=16c778c39d4f2c4b5e2a78ead64377dc",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17745.jpeg"
+      ]
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Protocolado em: 23/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17786.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17954.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:10:53"
+}

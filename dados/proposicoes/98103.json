@@ -1,0 +1,69 @@
+{
+  "id": 98103,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98103",
+  "titulo": "EM 032/2026 - Emenda Modificativa 032 ao PLL 057/26, que Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "sigla": "EM",
+  "numero": 32,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 032 ao PLL 057/26, que Institui, no âmbito do Município de Igrejinha, o “Julho Verde/Amarelo”, mês dedicado à conscientização sobre o câncer de cabeça e pescoço e as hepatites virais.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-07-29",
+  "ultima_movimentacao": "2026-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570106&md5=574900ebabdf650e1b7a3dc678635eb2"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-29",
+      "texto": "Cadastrado no Sistema em: 29/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570106&md5=574900ebabdf650e1b7a3dc678635eb2"
+      ]
+    },
+    {
+      "data": "2026-07-30",
+      "texto": "Protocolado em: 30/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-30",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Revogação de Atos",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:44:52"
+}

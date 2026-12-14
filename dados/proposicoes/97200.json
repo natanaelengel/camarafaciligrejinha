@@ -1,0 +1,109 @@
+{
+  "id": 97200,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97200",
+  "titulo": "PL 005/2026 - Inclui dispositivo na Lei Municipal nº 5.764, de 24 de abril de 2025, que autoriza o Poder Executivo a repassar recursos a entidades, que especifica, para aplicação do Projeto de Manutenção 2025.",
+  "sigla": "PL",
+  "numero": 5,
+  "ano": 2026,
+  "ementa": "Inclui dispositivo na Lei Municipal nº 5.764, de 24 de abril de 2025, que autoriza o Poder Executivo a repassar recursos a entidades, que especifica, para aplicação do Projeto de Manutenção 2025.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-02-02",
+  "ultima_movimentacao": "2026-03-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19682.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19822.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19892.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/20149.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-02",
+      "texto": "Cadastrado no Sistema em: 02/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19682.pdf"
+      ]
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Protocolado em: 02/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-02-10",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565293&md5=5a0192dd5ef22727aae2f3389a99a88b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19822.docx"
+      ]
+    },
+    {
+      "data": "2026-02-10",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19892.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Sancionado em: 13/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20149.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 13/02/2026",
+  "situacao_data": "2026-03-05",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-03",
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:24:22"
+}

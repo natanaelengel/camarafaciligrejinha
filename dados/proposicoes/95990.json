@@ -1,0 +1,87 @@
+{
+  "id": 95990,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95990",
+  "titulo": "PDP 454/2025 - Solicita ao Executivo a limpeza e o desassoreamento do Arroio Koetz, desde a nascente até a foz no Rio Paranhana, principalmente no trecho localizado na Rua Pedro Kehl, nº 733, Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 454,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a limpeza e o desassoreamento do Arroio Koetz, desde a nascente até a foz no Rio Paranhana, principalmente no trecho localizado na Rua Pedro Kehl, nº 733, Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-05-13",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17434.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17524.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17631.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-13",
+      "texto": "Cadastrado no Sistema em: 13/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557723&md5=7464f38d6abfdea2ba49342277b3cb69",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17434.jpeg"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Protocolado em: 14/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17524.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17631.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:19:07"
+}

@@ -1,0 +1,131 @@
+{
+  "id": 96232,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96232",
+  "titulo": "PL 056/2025 - Institui o Programa Municipal de Premiação Consumidores, mediante a utilização da Plataforma Nota Fiscal Gaúcha do Estado do Rio Grande do Sul e dá outras providências.",
+  "sigla": "PL",
+  "numero": 56,
+  "ano": 2025,
+  "ementa": "Institui o Programa Municipal de Premiação Consumidores, mediante a utilização da Plataforma Nota Fiscal Gaúcha do Estado do Rio Grande do Sul e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-07-01",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17852.pdf"
+    },
+    {
+      "nome": "Documento Anexado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=documento_anexado&url=uploads/18273.pdf"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/18343.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/18403.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18933.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-01",
+      "texto": "Cadastrado no Sistema em: 01/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17852.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Protocolado em: 01/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Documento Anexado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18273.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Mensagem por Executivo Municipal em: 05/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96432"
+      ]
+    },
+    {
+      "data": "2025-08-11",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18343.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18403.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Sancionado em: 20/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18933.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 20/08/2025",
+  "situacao_data": "2025-10-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07",
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:08:10"
+}

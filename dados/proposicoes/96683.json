@@ -1,0 +1,75 @@
+{
+  "id": 96683,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96683",
+  "titulo": "VC 975/2025 - A Valmor Vanderlei Bombarda, que esteve patrão do CTG Sentinela da Tradição durante o biênio 2023-2025.",
+  "sigla": "VC",
+  "numero": 975,
+  "ano": 2025,
+  "ementa": "A Valmor Vanderlei Bombarda, que esteve patrão do CTG Sentinela da Tradição durante o biênio 2023-2025.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-09-15",
+  "ultima_movimentacao": "2025-09-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561631&md5=f0eec8d06f55bbec3a65395fe836104b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18721.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-15",
+      "texto": "Cadastrado no Sistema em: 15/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561631&md5=f0eec8d06f55bbec3a65395fe836104b"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Protocolado em: 15/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18721.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:02"
+}

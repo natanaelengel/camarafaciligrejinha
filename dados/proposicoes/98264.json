@@ -1,0 +1,86 @@
+{
+  "id": 98264,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98264",
+  "titulo": "PDP 855/2026 - Solicita ao Executivo a limpeza de bueiros na Rua Armindo Lauffer, Loteamento Müller.",
+  "sigla": "PDP",
+  "numero": 855,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a limpeza de bueiros na Rua Armindo Lauffer, Loteamento Müller.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-08-31",
+  "ultima_movimentacao": "2026-10-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571053&md5=f2c477d59570f5bfc4f5e62ba968186a"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21746.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21985.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-31",
+      "texto": "Cadastrado no Sistema em: 31/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571053&md5=f2c477d59570f5bfc4f5e62ba968186a"
+      ]
+    },
+    {
+      "data": "2026-08-31",
+      "texto": "Protocolado em: 31/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-31",
+      "texto": "Apreciação em Plenário em: 01/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-02",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21746.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-01",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21985.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-02",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-01"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:37:22"
+}

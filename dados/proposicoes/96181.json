@@ -1,0 +1,86 @@
+{
+  "id": 96181,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96181",
+  "titulo": "IND 607/2025 - Sugere à Secretaria de Meio Ambiente que dê suporte aos cidadãos que receberem as notificações de regularização dos poços artesianos pelo Departamento de Recursos Hídricos do Estado.",
+  "sigla": "IND",
+  "numero": 607,
+  "ano": 2025,
+  "ementa": "Sugere à Secretaria de Meio Ambiente que dê suporte aos cidadãos que receberem as notificações de regularização dos poços artesianos pelo Departamento de Recursos Hídricos do Estado.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-06-23",
+  "ultima_movimentacao": "2025-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558744&md5=1758377e29318bab9e8d738d72e61e1e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17778.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17947.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-23",
+      "texto": "Cadastrado no Sistema em: 23/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558744&md5=1758377e29318bab9e8d738d72e61e1e"
+      ]
+    },
+    {
+      "data": "2025-06-24",
+      "texto": "Protocolado em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-24",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17778.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17947.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:10:28"
+}

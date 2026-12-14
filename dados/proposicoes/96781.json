@@ -1,0 +1,86 @@
+{
+  "id": 96781,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96781",
+  "titulo": "PDP 1038/2025 - Solicita ao Executivo que seja incluída na programação de serviços a limpeza e a roçada das Ruas dos Loteamentos Recanto Verde e Fischer.",
+  "sigla": "PDP",
+  "numero": 1038,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que seja incluída na programação de serviços a limpeza e a roçada das Ruas dos Loteamentos Recanto Verde e Fischer.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-03",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562226&md5=f4fc0817843432fbe721de4863a81b9d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18966.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19130.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-03",
+      "texto": "Cadastrado no Sistema em: 03/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562226&md5=f4fc0817843432fbe721de4863a81b9d"
+      ]
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Protocolado em: 03/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-03",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18966.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19130.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:43:40"
+}

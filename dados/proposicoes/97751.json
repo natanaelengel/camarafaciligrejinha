@@ -1,0 +1,64 @@
+{
+  "id": 97751,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97751",
+  "titulo": "REQ 499/2026 - Solicita à Mesa Diretora que faça convite à Coordenadora Municipal da Defesa Civil para que participe de reunião das comissões para explanar aos vereadores as ações que estão sendo feitas em relação à mitigação dos efeitos das chuvas e das enchentes.",
+  "sigla": "REQ",
+  "numero": 499,
+  "ano": 2026,
+  "ementa": "Solicita à Mesa Diretora que faça convite à Coordenadora Municipal da Defesa Civil para que participe de reunião das comissões para explanar aos vereadores as ações que estão sendo feitas em relação à mitigação dos efeitos das chuvas e das enchentes.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-05-07",
+  "ultima_movimentacao": "2026-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568062&md5=2a7d7712e64d8c3dac5c28238a569fc4"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-07",
+      "texto": "Cadastrado no Sistema em: 07/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568062&md5=2a7d7712e64d8c3dac5c28238a569fc4"
+      ]
+    },
+    {
+      "data": "2026-05-08",
+      "texto": "Protocolado em: 08/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-08",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:00:16"
+}

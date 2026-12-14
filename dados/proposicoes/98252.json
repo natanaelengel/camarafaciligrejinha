@@ -1,0 +1,86 @@
+{
+  "id": 98252,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98252",
+  "titulo": "PDP 844/2026 - Solicita ao Executivo a desobstrução e limpeza dos bueiros localizados na Rua Halley do Amaral Cardoso, nas proximidades do SENAI.",
+  "sigla": "PDP",
+  "numero": 844,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a desobstrução e limpeza dos bueiros localizados na Rua Halley do Amaral Cardoso, nas proximidades do SENAI.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-08-28",
+  "ultima_movimentacao": "2026-10-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571023&md5=ddb156a8e9a6f0fa63898146ebe84999"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21755.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21992.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-28",
+      "texto": "Cadastrado no Sistema em: 28/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571023&md5=ddb156a8e9a6f0fa63898146ebe84999"
+      ]
+    },
+    {
+      "data": "2026-08-31",
+      "texto": "Protocolado em: 31/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-31",
+      "texto": "Apreciação em Plenário em: 01/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-02",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21755.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-01",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21992.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-02",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-01"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:37:56"
+}

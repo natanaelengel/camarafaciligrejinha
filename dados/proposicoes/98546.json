@@ -1,0 +1,75 @@
+{
+  "id": 98546,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98546",
+  "titulo": "VC 1077/2026 - Ao Esporte Clube Igrejinha, pela brilhante conquista do título de campeão do Gauchão Sub-17 A2 2026.",
+  "sigla": "VC",
+  "numero": 1077,
+  "ano": 2026,
+  "ementa": "Ao Esporte Clube Igrejinha, pela brilhante conquista do título de campeão do Gauchão Sub-17 A2 2026.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-11-16",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572836&md5=ff7a3a7b99e16dce38e1b95489e886ec"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22438.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-16",
+      "texto": "Cadastrado no Sistema em: 16/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572836&md5=ff7a3a7b99e16dce38e1b95489e886ec"
+      ]
+    },
+    {
+      "data": "2026-11-16",
+      "texto": "Protocolado em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-16",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22438.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:24:32"
+}

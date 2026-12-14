@@ -1,0 +1,86 @@
+{
+  "id": 97298,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97298",
+  "titulo": "IND 165/2026 - Sugere ao Executivo implantar jardins de chuva nas praças da cidade, como estratégia sustentável para auxiliar no enfrentamento das cheias e alagamentos.",
+  "sigla": "IND",
+  "numero": 165,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo implantar jardins de chuva nas praças da cidade, como estratégia sustentável para auxiliar no enfrentamento das cheias e alagamentos.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-02-09",
+  "ultima_movimentacao": "2026-03-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565231&md5=7469b1c9bbe954bf29148697d9135ddf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19833.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20005.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-09",
+      "texto": "Cadastrado no Sistema em: 09/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565231&md5=7469b1c9bbe954bf29148697d9135ddf"
+      ]
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Protocolado em: 09/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19833.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20005.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:19:56"
+}

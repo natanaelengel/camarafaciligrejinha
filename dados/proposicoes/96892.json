@@ -1,0 +1,86 @@
+{
+  "id": 96892,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96892",
+  "titulo": "PDP 1130/2025 - Solicita ao Executivo a manutenção do asfalto na Rua da Independência, no trecho entre o entroncamento com a Rua Bolívia e a Passarela, Bairro Moinho.",
+  "sigla": "PDP",
+  "numero": 1130,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção do asfalto na Rua da Independência, no trecho entre o entroncamento com a Rua Bolívia e a Passarela, Bairro Moinho.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-11-03",
+  "ultima_movimentacao": "2025-11-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562947&md5=05ca037051a2165a9c8e7bb5b97a7bcc"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19173.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19361.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-03",
+      "texto": "Cadastrado no Sistema em: 03/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562947&md5=05ca037051a2165a9c8e7bb5b97a7bcc"
+      ]
+    },
+    {
+      "data": "2025-11-03",
+      "texto": "Protocolado em: 03/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-03",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19173.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19361.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-05",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-04"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:38:53"
+}

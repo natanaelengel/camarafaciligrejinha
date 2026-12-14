@@ -1,0 +1,64 @@
+{
+  "id": 96621,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96621",
+  "titulo": "REQ 927/2025 - Solicita a retirada do Projeto de Lei do Legislativo nº 049/25.",
+  "sigla": "REQ",
+  "numero": 927,
+  "ano": 2025,
+  "ementa": "Solicita a retirada do Projeto de Lei do Legislativo nº 049/25.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-09-04",
+  "ultima_movimentacao": "2025-09-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561342&md5=f68d55abf3d327bc080bb58798f93152"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-04",
+      "texto": "Cadastrado no Sistema em: 04/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561342&md5=f68d55abf3d327bc080bb58798f93152"
+      ]
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Protocolado em: 05/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-05",
+      "texto": "Apreciação em Plenário em: 09/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-10",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:50:43"
+}

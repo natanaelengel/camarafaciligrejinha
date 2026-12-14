@@ -1,0 +1,75 @@
+{
+  "id": 95934,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95934",
+  "titulo": "VC 417/2025 - À Associação Mãos que Incluem, pela realização da I Caminhada de Conscientização do Autismo, realizada no dia 27 de abril de 2025.",
+  "sigla": "VC",
+  "numero": 417,
+  "ano": 2025,
+  "ementa": "À Associação Mãos que Incluem, pela realização da I Caminhada de Conscientização do Autismo, realizada no dia 27 de abril de 2025.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-04-30",
+  "ultima_movimentacao": "2025-05-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557422&md5=86f65e75e5e47e7d8e670db060796bd2"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17388.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-30",
+      "texto": "Cadastrado no Sistema em: 30/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557422&md5=86f65e75e5e47e7d8e670db060796bd2"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Protocolado em: 30/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17388.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:21:19"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97016,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97016",
+  "titulo": "VC 1203/2025 - À Secretaria de Administração e Desenvolvimento Econômico e ao Secretário Dirceu Valdir Linden Junior, pela conquista do Selo de Atração de Investimentos do Governo do Estado.",
+  "sigla": "VC",
+  "numero": 1203,
+  "ano": 2025,
+  "ementa": "À Secretaria de Administração e Desenvolvimento Econômico e ao Secretário Dirceu Valdir Linden Junior, pela conquista do Selo de Atração de Investimentos do Governo do Estado.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-12-05",
+  "ultima_movimentacao": "2025-12-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563797&md5=91abc048c41903ec5e0d288328c7e5a1"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19514.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-05",
+      "texto": "Cadastrado no Sistema em: 05/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563797&md5=91abc048c41903ec5e0d288328c7e5a1"
+      ]
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Protocolado em: 05/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-05",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19514.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-12-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:33:11"
+}

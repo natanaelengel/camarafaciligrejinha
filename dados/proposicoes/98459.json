@@ -1,0 +1,86 @@
+{
+  "id": 98459,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98459",
+  "titulo": "IND 1019/2026 - Sugere ao Executivo pavimentação asfáltica na Estrada João Darcy Reinheimer, no trecho compreendido entre a rótula de acesso à localidade de Solitária Baixa até a rótula da Morada Verde.",
+  "sigla": "IND",
+  "numero": 1019,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo pavimentação asfáltica na Estrada João Darcy Reinheimer, no trecho compreendido entre a rótula de acesso à localidade de Solitária Baixa até a rótula da Morada Verde.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-10-23",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572366&md5=bca050379212e874714ccc66727f2df9"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22178.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22444.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-23",
+      "texto": "Cadastrado no Sistema em: 23/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572366&md5=bca050379212e874714ccc66727f2df9"
+      ]
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Protocolado em: 23/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22178.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22444.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:28:11"
+}

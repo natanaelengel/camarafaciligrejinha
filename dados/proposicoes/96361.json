@@ -1,0 +1,86 @@
+{
+  "id": 96361,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96361",
+  "titulo": "PDP 756/2025 - Solicita à Secretaria de Obras a troca de lâmpada queimada na Rua Oscar Schaefer, em frente ao número 885, no Bairro Viaduto.",
+  "sigla": "PDP",
+  "numero": 756,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras a troca de lâmpada queimada na Rua Oscar Schaefer, em frente ao número 885, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-25",
+  "ultima_movimentacao": "2025-08-20",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559845&md5=2966b14d9900a2c416ecd43d577121e3"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18216.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18417.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-25",
+      "texto": "Cadastrado no Sistema em: 25/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559845&md5=2966b14d9900a2c416ecd43d577121e3"
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Protocolado em: 28/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Apreciação em Plenário em: 29/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-31",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18216.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18417.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-29"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:02:06"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 97776,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97776",
+  "titulo": "PDP 509/2026 - Solicita ao Executivo a limpeza de local com descarte irregular de resíduos na Rua Delmar Franzen, bem como instale uma placa proibindo colocar lixo.",
+  "sigla": "PDP",
+  "numero": 509,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a limpeza de local com descarte irregular de resíduos na Rua Delmar Franzen, bem como instale uma placa proibindo colocar lixo.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-05-11",
+  "ultima_movimentacao": "2026-06-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568162&md5=f45b39747c6f64d8e08eb008acad9621"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20795.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21055.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-11",
+      "texto": "Cadastrado no Sistema em: 11/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568162&md5=f45b39747c6f64d8e08eb008acad9621"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Protocolado em: 11/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20795.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21055.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-13",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:59:02"
+}

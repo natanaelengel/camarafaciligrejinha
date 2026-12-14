@@ -1,0 +1,64 @@
+{
+  "id": 96090,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96090",
+  "titulo": "MOC 536/2025 - Moção de Apoio aos usuários do IPE Saúde e pela abertura de auditoria externa, para investigar o IPE Saúde em âmbito Estadual.",
+  "sigla": "MOC",
+  "numero": 536,
+  "ano": 2025,
+  "ementa": "Moção de Apoio aos usuários do IPE Saúde e pela abertura de auditoria externa, para investigar o IPE Saúde em âmbito Estadual.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2025-06-06",
+  "ultima_movimentacao": "2025-06-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558312&md5=743ea2501a7d98c0315d0c16ef97c066"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-06",
+      "texto": "Cadastrado no Sistema em: 06/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558312&md5=743ea2501a7d98c0315d0c16ef97c066"
+      ]
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Protocolado em: 06/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:14:23"
+}

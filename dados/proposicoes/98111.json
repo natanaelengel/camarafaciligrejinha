@@ -1,0 +1,86 @@
+{
+  "id": 98111,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98111",
+  "titulo": "PDP 736/2026 - Solicita ao Executivo operação tapa-buracos ou recapeamento asfáltico nos trechos pavimentados da Rua Dona Lídia, Bairro Figueira/Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 736,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo operação tapa-buracos ou recapeamento asfáltico nos trechos pavimentados da Rua Dona Lídia, Bairro Figueira/Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-30",
+  "ultima_movimentacao": "2026-08-18",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570168&md5=b28f9f2784f3eccbab95a9c8d028b04f"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21467.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21609.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-30",
+      "texto": "Cadastrado no Sistema em: 30/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570168&md5=b28f9f2784f3eccbab95a9c8d028b04f"
+      ]
+    },
+    {
+      "data": "2026-07-31",
+      "texto": "Protocolado em: 31/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-31",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21467.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-18",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21609.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-08-05",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:44:27"
+}

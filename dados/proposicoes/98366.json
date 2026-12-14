@@ -1,0 +1,86 @@
+{
+  "id": 98366,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98366",
+  "titulo": "PDP 940/2026 - Solicita ao Executivo o desentupimento e limpeza dos bueiros localizados na Rua Fagundes Varela, Bairro Figueira.",
+  "sigla": "PDP",
+  "numero": 940,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o desentupimento e limpeza dos bueiros localizados na Rua Fagundes Varela, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-28",
+  "ultima_movimentacao": "2026-10-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571743&md5=91068d74e556caa49466d32930238de9"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21961.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22109.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-28",
+      "texto": "Cadastrado no Sistema em: 28/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571743&md5=91068d74e556caa49466d32930238de9"
+      ]
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Protocolado em: 28/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-28",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21961.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22109.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-30",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:32:27"
+}

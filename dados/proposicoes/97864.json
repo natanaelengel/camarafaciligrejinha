@@ -1,0 +1,75 @@
+{
+  "id": 97864,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97864",
+  "titulo": "VC 568/2026 - Ao Secretário de Obras e Trânsito, ao Horto Municipal, à equipe responsável pelos serviços de pavimentação e manutenção viária do município, bem como a todos os demais servidores e colaboradores que contribuíram para a execução da belíssima ornamentação e paisagismo do 9º Igrejinha Mix.",
+  "sigla": "VC",
+  "numero": 568,
+  "ano": 2026,
+  "ementa": "Ao Secretário de Obras e Trânsito, ao Horto Municipal, à equipe responsável pelos serviços de pavimentação e manutenção viária do município, bem como a todos os demais servidores e colaboradores que contribuíram para a execução da belíssima ornamentação e paisagismo do 9º Igrejinha Mix.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-06-02",
+  "ultima_movimentacao": "2026-06-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568716&md5=754a1f56f0d9dc795809c68bf6b82895"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21033.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-02",
+      "texto": "Cadastrado no Sistema em: 02/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568716&md5=754a1f56f0d9dc795809c68bf6b82895"
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Protocolado em: 08/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21033.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:17"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97868,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97868",
+  "titulo": "VP 569/2026 - Aos familiares de Janete Nair da Silva, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "sigla": "VP",
+  "numero": 569,
+  "ano": 2026,
+  "ementa": "Aos familiares de Janete Nair da Silva, como última homenagem da Câmara de Vereadores a esta cidadã.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-06-08",
+  "ultima_movimentacao": "2026-06-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568790&md5=a3934a76fc5e221f994651896f1b9b9a"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21032.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-08",
+      "texto": "Cadastrado no Sistema em: 08/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568790&md5=a3934a76fc5e221f994651896f1b9b9a"
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Protocolado em: 08/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21032.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:05"
+}

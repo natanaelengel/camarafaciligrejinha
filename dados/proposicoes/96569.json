@@ -1,0 +1,75 @@
+{
+  "id": 96569,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96569",
+  "titulo": "VP 897/2025 - Aos familiares de Olmiro Huff, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 897,
+  "ano": 2025,
+  "ementa": "Aos familiares de Olmiro Huff, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-08-27",
+  "ultima_movimentacao": "2025-09-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561039&md5=9087ee246e99acc50802476a6e43460c"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18597.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-27",
+      "texto": "Cadastrado no Sistema em: 27/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561039&md5=9087ee246e99acc50802476a6e43460c"
+      ]
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Protocolado em: 28/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18597.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:53:07"
+}

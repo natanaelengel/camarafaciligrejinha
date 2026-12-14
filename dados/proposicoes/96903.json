@@ -1,0 +1,93 @@
+{
+  "id": 96903,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96903",
+  "titulo": "EM 038/2025 - Emenda Supressiva 038 ao PLL 050/25, que Dispõe sobre a vedação à contratação de pessoas condenadas por determinados crimes para o exercício de cargos e funções com contato direto com crianças e adolescentes, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "EM",
+  "numero": 38,
+  "ano": 2025,
+  "ementa": "Emenda Supressiva 038 ao PLL 050/25, que Dispõe sobre a vedação à contratação de pessoas condenadas por determinados crimes para o exercício de cargos e funções com contato direto com crianças e adolescentes, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-11-03",
+  "ultima_movimentacao": "2025-11-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562987&md5=da6a8b506e414b122336277f92a6829c"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19318.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-03",
+      "texto": "Cadastrado no Sistema em: 03/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562987&md5=da6a8b506e414b122336277f92a6829c"
+      ]
+    },
+    {
+      "data": "2025-11-03",
+      "texto": "Protocolado em: 03/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-03",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563450&md5=e13bc9c8961bb0d61498892c7a12f4ee",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19318.docx"
+      ]
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Apreciação em Plenário em: 24/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-04",
+    "2025-11-19",
+    "2025-11-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:38:26"
+}

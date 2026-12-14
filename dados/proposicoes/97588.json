@@ -1,0 +1,75 @@
+{
+  "id": 97588,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97588",
+  "titulo": "VC 368/2026 - A Ailos, uma das maiores cooperativas financeiras do país, pela sua chegada ao município.",
+  "sigla": "VC",
+  "numero": 368,
+  "ano": 2026,
+  "ementa": "A Ailos, uma das maiores cooperativas financeiras do país, pela sua chegada ao município.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-04-09",
+  "ultima_movimentacao": "2026-04-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567160&md5=1c60afeddfd77eea085ac934a7af244f"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20533.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-09",
+      "texto": "Cadastrado no Sistema em: 09/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567160&md5=1c60afeddfd77eea085ac934a7af244f"
+      ]
+    },
+    {
+      "data": "2026-04-09",
+      "texto": "Protocolado em: 09/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-09",
+      "texto": "Apreciação em Plenário em: 14/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-16",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20533.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:07:27"
+}

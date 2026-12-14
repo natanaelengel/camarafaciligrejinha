@@ -1,0 +1,86 @@
+{
+  "id": 96110,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96110",
+  "titulo": "PDP 550/2025 - Solicita ao Executivo o serviço de tapa-buraco na Avenida Ildo Meneghetti, Bairro XV de Novembro, em frente ao Edifício Flor de Lótus.",
+  "sigla": "PDP",
+  "numero": 550,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o serviço de tapa-buraco na Avenida Ildo Meneghetti, Bairro XV de Novembro, em frente ao Edifício Flor de Lótus.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-10",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558429&md5=b3f41d7050ef9db932041346f43f047f"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17735.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17862.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-10",
+      "texto": "Cadastrado no Sistema em: 10/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558429&md5=b3f41d7050ef9db932041346f43f047f"
+      ]
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Protocolado em: 11/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17735.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17862.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:13:29"
+}

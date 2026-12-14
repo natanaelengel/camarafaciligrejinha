@@ -1,0 +1,86 @@
+{
+  "id": 97382,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97382",
+  "titulo": "PDP 231/2026 - Solicita ao Executivo a fiscalização dos serviços de transporte de passageiros, especialmente quanto à condição dos veículos e ao funcionamento do ar-condicionado.",
+  "sigla": "PDP",
+  "numero": 231,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a fiscalização dos serviços de transporte de passageiros, especialmente quanto à condição dos veículos e ao funcionamento do ar-condicionado.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-20",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565731&md5=aeea948b52bc62c656ae70e33add32d7"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19953.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20359.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-20",
+      "texto": "Cadastrado no Sistema em: 20/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565731&md5=aeea948b52bc62c656ae70e33add32d7"
+      ]
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Protocolado em: 20/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19953.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20359.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:16:11"
+}

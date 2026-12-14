@@ -1,0 +1,75 @@
+{
+  "id": 95885,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95885",
+  "titulo": "REQ 378/2025 - Solicita envio de ofício ao COMTRA, requerendo a instalação de uma placa indicativa com o nome da Rua Ervino Kunst, na Localidade de Voluntária Baixa, bem como, placa de ‘Rua sem saída’, no início da via.",
+  "sigla": "REQ",
+  "numero": 378,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, requerendo a instalação de uma placa indicativa com o nome da Rua Ervino Kunst, na Localidade de Voluntária Baixa, bem como, placa de ‘Rua sem saída’, no início da via.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557168&md5=cf4af7906e710c793961165ab7610a94"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17335.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557168&md5=cf4af7906e710c793961165ab7610a94"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Protocolado em: 24/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17335.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:26"
+}

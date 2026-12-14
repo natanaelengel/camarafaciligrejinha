@@ -1,0 +1,120 @@
+{
+  "id": 95882,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95882",
+  "titulo": "PS 003/2025 - Substitutivo 003 ao PLL 022/25, que Denomina praça localizada no Loteamento Morada da Colina, como 'Praça Sr. Cláudio Scherer'.",
+  "sigla": "PS",
+  "numero": 3,
+  "ano": 2025,
+  "ementa": "Substitutivo 003 ao PLL 022/25, que Denomina praça localizada no Loteamento Morada da Colina, como 'Praça Sr. Cláudio Scherer'.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17272.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557483&md5=55f7484a82863c80168d08c237e41f8c"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17461.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18050.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17272.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Protocolado em: 24/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-05-05",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557483&md5=55f7484a82863c80168d08c237e41f8c"
+      ]
+    },
+    {
+      "data": "2025-05-05",
+      "texto": "Apreciação em Plenário em: 05/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-12",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-12",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17461.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 14/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18050.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 14/05/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28",
+    "2025-05-05",
+    "2025-05-12",
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:36"
+}

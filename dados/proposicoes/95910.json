@@ -1,0 +1,87 @@
+{
+  "id": 95910,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95910",
+  "titulo": "PDP 397/2025 - Solicita à Secretaria de Obras a pintura de uma faixa de segurança na Avenida Ildo Meneghetti, em ambos os sentidos, próximo à esquina com a Rua Fridolino Linden.",
+  "sigla": "PDP",
+  "numero": 397,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras a pintura de uma faixa de segurança na Avenida Ildo Meneghetti, em ambos os sentidos, próximo à esquina com a Rua Fridolino Linden.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-25",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17303.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17315.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17468.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-25",
+      "texto": "Cadastrado no Sistema em: 25/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557261&md5=e3ebca8241165268e65a0b5d1c6df97c",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17303.jpeg"
+      ]
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Protocolado em: 25/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17315.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17468.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:22:24"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 97577,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97577",
+  "titulo": "EM 008/2026 - Emenda Aditiva 008 ao PL 014/26, que Autoriza o Poder Executivo Municipal a receber apoio para a realização de eventos, campanhas, feiras, exposições, festivais, congressos, oficinas, seminários e festividades no âmbito do Município, e dá outras providências.",
+  "sigla": "EM",
+  "numero": 8,
+  "ano": 2026,
+  "ementa": "Emenda Aditiva 008 ao PL 014/26, que Autoriza o Poder Executivo Municipal a receber apoio para a realização de eventos, campanhas, feiras, exposições, festivais, congressos, oficinas, seminários e festividades no âmbito do Município, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-04-06",
+  "ultima_movimentacao": "2026-04-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567065&md5=52aa41b7a73e7481fcaac6717b5d89b6"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-06",
+      "texto": "Cadastrado no Sistema em: 06/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567065&md5=52aa41b7a73e7481fcaac6717b5d89b6"
+      ]
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Protocolado em: 06/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-06",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:07:59"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 96297,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96297",
+  "titulo": "PDP 707/2025 - Solicita à Secretaria de Obras o reparo do bueiro e da tubulação na Rua Pedro Kehl, na altura do número 94.",
+  "sigla": "PDP",
+  "numero": 707,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras o reparo do bueiro e da tubulação na Rua Pedro Kehl, na altura do número 94.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-11",
+  "ultima_movimentacao": "2025-07-30",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17944.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18016.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18184.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-11",
+      "texto": "Cadastrado no Sistema em: 11/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559385&md5=ff9a69bef35f85c74bcc48f1906a1c6b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17944.jpeg"
+      ]
+    },
+    {
+      "data": "2025-07-11",
+      "texto": "Protocolado em: 11/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-11",
+      "texto": "Apreciação em Plenário em: 14/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18016.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18184.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:05:06"
+}

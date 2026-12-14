@@ -1,0 +1,93 @@
+{
+  "id": 95662,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95662",
+  "titulo": "VC 209/2025 - Ao Conselho Municipal dos Direitos da Mulher, pela realização do evento no dia 14 de março.",
+  "sigla": "VC",
+  "numero": 209,
+  "ano": 2025,
+  "ementa": "Ao Conselho Municipal dos Direitos da Mulher, pela realização do evento no dia 14 de março.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-03-18",
+  "ultima_movimentacao": "2025-03-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555912&md5=e065459d47de897b6ad6de311e7c3ac8"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16943.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-18",
+      "texto": "Cadastrado no Sistema em: 18/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555912&md5=e065459d47de897b6ad6de311e7c3ac8"
+      ]
+    },
+    {
+      "data": "2025-03-19",
+      "texto": "Protocolado em: 19/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-19",
+      "texto": "Apreciação em Plenário em: 24/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16943.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:33:18"
+}

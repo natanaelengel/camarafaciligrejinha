@@ -1,0 +1,126 @@
+{
+  "id": 96838,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96838",
+  "titulo": "PL 079/2025 - Orça a Receita e fixa a Despesa do Município de Igrejinha, através da Lei Orçamentária Anual (LOA) para o exercício de 2026.",
+  "sigla": "PL",
+  "numero": 79,
+  "ano": 2025,
+  "ementa": "Orça a Receita e fixa a Despesa do Município de Igrejinha, através da Lei Orçamentária Anual (LOA) para o exercício de 2026.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-10-15",
+  "ultima_movimentacao": "2025-12-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19006.pdf"
+    },
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19007.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19313.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_orcamento_financas_e_contas_publicas&url=uploads/19314.docx"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/19455.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-15",
+      "texto": "Cadastrado no Sistema em: 15/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19006.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Protocolado em: 15/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19007.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563439&md5=e13bc9c8961bb0d61498892c7a12f4ee",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19313.docx"
+      ]
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Encaminhado à Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": []
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Parecer da Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563441&md5=e060f5b9e6d659b7a739be3832e54b9a",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19314.docx"
+      ]
+    },
+    {
+      "data": "2025-11-19",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": []
+    },
+    {
+      "data": "2025-12-04",
+      "texto": "Sancionado em: 26/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19455.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 26/11/2025",
+  "situacao_data": "2025-12-04",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21",
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:41:04"
+}

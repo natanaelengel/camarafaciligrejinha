@@ -1,0 +1,87 @@
+{
+  "id": 97818,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97818",
+  "titulo": "PDP 543/2026 - Solicita ao Executivo conserto e realinhamento de calçada irregular na Ponte Edmundo Kichler, Bairro Centro.",
+  "sigla": "PDP",
+  "numero": 543,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo conserto e realinhamento de calçada irregular na Ponte Edmundo Kichler, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-05-22",
+  "ultima_movimentacao": "2026-06-24",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20866.docx"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20938.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21135.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-22",
+      "texto": "Cadastrado no Sistema em: 22/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568414&md5=dee86b27b5ad2395735ce5119692c138",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20866.docx"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20938.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21135.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:57:19"
+}

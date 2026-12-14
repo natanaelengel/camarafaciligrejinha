@@ -1,0 +1,64 @@
+{
+  "id": 96141,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96141",
+  "titulo": "REQ 573/2025 - Solicita à Mesa Diretora a prorrogação do prazo da Comissão Especial para acompanhamento dos serviços públicos de água e esgoto, por mais trinta dias.",
+  "sigla": "REQ",
+  "numero": 573,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora a prorrogação do prazo da Comissão Especial para acompanhamento dos serviços públicos de água e esgoto, por mais trinta dias.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-06-16",
+  "ultima_movimentacao": "2025-06-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558561&md5=0264357edb3eeb6fcf862d6a07f5669f"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558561&md5=0264357edb3eeb6fcf862d6a07f5669f"
+      ]
+    },
+    {
+      "data": "2025-06-16",
+      "texto": "Protocolado em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-16",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:13"
+}

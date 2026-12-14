@@ -1,0 +1,120 @@
+{
+  "id": 95479,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95479",
+  "titulo": "PL 011/2025 - Altera dispositivo na Lei 5.726, de 14 de janeiro de 2025, que “Altera dispositivos na Lei nº 4.249, de 05 de janeiro de 2011, que dispõe sobre a implantação da Estratégia de Saúde da Família e a execução do Programa de Agentes Comunitários e Agentes de Combate às Endemias, mediante contratação de profissionais, que especifica.”",
+  "sigla": "PL",
+  "numero": 11,
+  "ano": 2025,
+  "ementa": "Altera dispositivo na Lei 5.726, de 14 de janeiro de 2025, que “Altera dispositivos na Lei nº 4.249, de 05 de janeiro de 2011, que dispõe sobre a implantação da Estratégia de Saúde da Família e a execução do Programa de Agentes Comunitários e Agentes de Combate às Endemias, mediante contratação de profissionais, que especifica.”",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-01-20",
+  "ultima_movimentacao": "2025-03-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16502.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16591.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/16593.docx"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/16816.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-20",
+      "texto": "Cadastrado no Sistema em: 20/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16502.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Protocolado em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-20",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-01-23",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555047&md5=87e6d10ac08139b6486ed67fc4de3346",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16591.docx"
+      ]
+    },
+    {
+      "data": "2025-01-23",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-01-23",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555052&md5=921f3f1b5ddb7862443d4446f6867d91",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16593.docx"
+      ]
+    },
+    {
+      "data": "2025-01-27",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-27",
+      "texto": "Aprovado por 6x0 2 ABSTENÇÃO",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": []
+    },
+    {
+      "data": "2025-03-17",
+      "texto": "Sancionado em: 28/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16816.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 28/01/2025",
+  "situacao_data": "2025-03-17",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20",
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:41:52"
+}

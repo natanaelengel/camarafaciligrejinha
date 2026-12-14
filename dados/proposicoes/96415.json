@@ -1,0 +1,128 @@
+{
+  "id": 96415,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96415",
+  "titulo": "PV 039/2025 - Institui a Farmácia Solidária Inteligente no município de Igrejinha/RS e dá outras providências.",
+  "sigla": "PV",
+  "numero": 39,
+  "ano": 2025,
+  "ementa": "Institui a Farmácia Solidária Inteligente no município de Igrejinha/RS e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-04",
+  "ultima_movimentacao": "2025-10-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18238.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18987.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18988.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/18989.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19001.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-04",
+      "texto": "Cadastrado no Sistema em: 04/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560169&md5=a1a7676e43b78206d2f2e9f6375036e9",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18238.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Protocolado em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Propõe Substitutivo ao Projeto por Ver.ª Ana Maria de Oliveira de Sá em: 01/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96605"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562504&md5=9efc528e0e7717bc5b0bfea4a4f1594b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18987.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18988.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18989.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19001.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Apreciação em Plenário em: 14/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Prejudicado por Aprovação do Substitutivo 009/25",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-04",
+    "2025-10-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:44"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 96002,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96002",
+  "titulo": "IND 464/2025 - Sugere ao Executivo que estude a possibilidade de implantar iluminação na Estrada João Darci Reinheimer, próximo ao número 2160.",
+  "sigla": "IND",
+  "numero": 464,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de implantar iluminação na Estrada João Darci Reinheimer, próximo ao número 2160.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-05-16",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557828&md5=64cb716cd30d0e2a9b2b81ee3d960170"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17514.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17623.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-16",
+      "texto": "Cadastrado no Sistema em: 16/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557828&md5=64cb716cd30d0e2a9b2b81ee3d960170"
+      ]
+    },
+    {
+      "data": "2025-05-16",
+      "texto": "Protocolado em: 16/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-16",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17514.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17623.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:18:31"
+}

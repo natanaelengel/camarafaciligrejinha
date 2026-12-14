@@ -1,0 +1,75 @@
+{
+  "id": 97897,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97897",
+  "titulo": "VC 589/2026 - A Sra. Bianca Benetti, Presidente do Conselho Municipal de Meio Ambiente, pelo apoio e incentivo às ações de educação ambiental desenvolvidas no Município.",
+  "sigla": "VC",
+  "numero": 589,
+  "ano": 2026,
+  "ementa": "A Sra. Bianca Benetti, Presidente do Conselho Municipal de Meio Ambiente, pelo apoio e incentivo às ações de educação ambiental desenvolvidas no Município.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-06-12",
+  "ultima_movimentacao": "2026-06-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568940&md5=5a716880dfee7076d0e0d2c107d38e7e"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21084.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-12",
+      "texto": "Cadastrado no Sistema em: 12/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568940&md5=5a716880dfee7076d0e0d2c107d38e7e"
+      ]
+    },
+    {
+      "data": "2026-06-12",
+      "texto": "Protocolado em: 12/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-12",
+      "texto": "Apreciação em Plenário em: 16/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21084.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:53:41"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 96511,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96511",
+  "titulo": "PV 046/2025 - Dispõe sobre a obrigatoriedade e substituição de sinais sonoros estridentes por sinais musicais ou visuais adequados a estudantes com Transtorno do Espectro Autista- TEA, nos estabelecimentos de ensino localizados no Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 46,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a obrigatoriedade e substituição de sinais sonoros estridentes por sinais musicais ou visuais adequados a estudantes com Transtorno do Espectro Autista- TEA, nos estabelecimentos de ensino localizados no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-19",
+  "ultima_movimentacao": "2025-10-01",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18366.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-19",
+      "texto": "Cadastrado no Sistema em: 19/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560734&md5=8cbb9aaead7ba864899b75cd2834b943",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18366.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Retirado via Ofícios: Req. 1026/25 e Req. 1026/25 por Neidi Roos",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1026/25 e Req. 1026/25 por Neidi Roos",
+  "situacao_data": "2025-10-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:55:32"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 95484,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95484",
+  "titulo": "REQ 070/2025 - Solicita envio de ofício ao DAER, requerendo a melhoria do acesso e do acostamento na Localidade de Linha Utz, mais precisamente no número 100, na Rodovia ERS 020.",
+  "sigla": "REQ",
+  "numero": 70,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao DAER, requerendo a melhoria do acesso e do acostamento na Localidade de Linha Utz, mais precisamente no número 100, na Rodovia ERS 020.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-20",
+  "ultima_movimentacao": "2025-01-28",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16513.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16602.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-20",
+      "texto": "Cadastrado no Sistema em: 20/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554813&md5=6da17ad2552e056fcc28138f0d9cd045",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16513.jpeg"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Protocolado em: 22/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16602.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-28",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:41:38"
+}

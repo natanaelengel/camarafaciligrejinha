@@ -1,0 +1,142 @@
+{
+  "id": 97948,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97948",
+  "titulo": "PL 040/2026 - Altera dispositivos da Lei Municipal nº 3.389 de 2003, que dispõe sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente, o Conselho Municipal dos Direitos da Criança e do Adolescente – COMUDICA, e dá outras providências.",
+  "sigla": "PL",
+  "numero": 40,
+  "ano": 2026,
+  "ementa": "Altera dispositivos da Lei Municipal nº 3.389 de 2003, que dispõe sobre a Política Municipal de Atendimento dos Direitos da Criança e do Adolescente, o Conselho Municipal dos Direitos da Criança e do Adolescente – COMUDICA, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-06-30",
+  "ultima_movimentacao": "2026-09-08",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21161.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21431.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21432.doc"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/21474.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/21475.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/21781.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-30",
+      "texto": "Cadastrado no Sistema em: 30/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21161.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Protocolado em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-30",
+      "texto": "Apreciação em Plenário em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570228&md5=5dd7a727580a6c2e42007d482527ac1f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21431.docx"
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570230&md5=46ad1170c9f9dc52f0a74c1e317d116e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21432.doc"
+      ]
+    },
+    {
+      "data": "2026-08-04",
+      "texto": "Apreciação em Plenário em: 04/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2026-08-05",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21474.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-06",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21475.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-08",
+      "texto": "Sancionado em: 07/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21781.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 07/08/2026",
+  "situacao_data": "2026-09-08",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-30",
+    "2026-08-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:51:28"
+}

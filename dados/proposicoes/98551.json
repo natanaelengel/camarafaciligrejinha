@@ -1,0 +1,75 @@
+{
+  "id": 98551,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98551",
+  "titulo": "VP 1082/2026 - Aos familiares de Francisco Delmar Griessang, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 1082,
+  "ano": 2026,
+  "ementa": "Aos familiares de Francisco Delmar Griessang, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-11-18",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572923&md5=3e164be93e59b2d09de4c4378b10c82b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22433.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-18",
+      "texto": "Cadastrado no Sistema em: 18/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572923&md5=3e164be93e59b2d09de4c4378b10c82b"
+      ]
+    },
+    {
+      "data": "2026-11-18",
+      "texto": "Protocolado em: 18/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-18",
+      "texto": "Apreciação em Plenário em: 24/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22433.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:24:17"
+}

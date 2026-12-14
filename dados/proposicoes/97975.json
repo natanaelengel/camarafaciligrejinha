@@ -1,0 +1,72 @@
+{
+  "id": 97975,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97975",
+  "titulo": "PV 052/2026 - Institui diretrizes para a Política Municipal do Perímetro Escolar Seguro no Município de Igrejinha e dá outras providências.",
+  "sigla": "PV",
+  "numero": 52,
+  "ano": 2026,
+  "ementa": "Institui diretrizes para a Política Municipal do Perímetro Escolar Seguro no Município de Igrejinha e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-06",
+  "ultima_movimentacao": "2026-07-08",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21196.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-06",
+      "texto": "Cadastrado no Sistema em: 06/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569390&md5=3ecb7911974f5c4159922f1405383ea0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21196.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Protocolado em: 06/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-06",
+      "texto": "Apreciação em Plenário em: 07/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 17/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98202"
+      ]
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:50:24"
+}

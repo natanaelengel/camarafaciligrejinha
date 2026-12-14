@@ -1,0 +1,65 @@
+{
+  "id": 98350,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98350",
+  "titulo": "PV 074/2026 - Dispõe sobre a obrigatoriedade de recomposição integral da pavimentação e do passeio público por empresas concessionárias, permissionárias, autorizatárias e terceirizadas que realizarem intervenções em vias e logradouros públicos no Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 74,
+  "ano": 2026,
+  "ementa": "Dispõe sobre a obrigatoriedade de recomposição integral da pavimentação e do passeio público por empresas concessionárias, permissionárias, autorizatárias e terceirizadas que realizarem intervenções em vias e logradouros públicos no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-09-22",
+  "ultima_movimentacao": "2026-09-30",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21905.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-22",
+      "texto": "Cadastrado no Sistema em: 22/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571639&md5=79d7dd0981fbb777413a8f2104c8dccc",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21905.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Protocolado em: 23/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:33:12"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 96494,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96494",
+  "titulo": "REQ 846/2025 - Solicita à Mesa Diretora o arquivamento do Projeto de Lei do Legislativo nº 040/25.",
+  "sigla": "REQ",
+  "numero": 846,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora o arquivamento do Projeto de Lei do Legislativo nº 040/25.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-15",
+  "ultima_movimentacao": "2025-08-19",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560596&md5=7e5cd9cfc00594fbe88c529cdf6425a3"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-15",
+      "texto": "Cadastrado no Sistema em: 15/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560596&md5=7e5cd9cfc00594fbe88c529cdf6425a3"
+      ]
+    },
+    {
+      "data": "2025-08-15",
+      "texto": "Protocolado em: 15/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-15",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:56:16"
+}

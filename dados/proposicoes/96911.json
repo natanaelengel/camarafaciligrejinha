@@ -1,0 +1,86 @@
+{
+  "id": 96911,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96911",
+  "titulo": "IND 1141/2025 - Sugere ao Executivo a instalação de uma nova parada de ônibus na Rua Sargento José Pereira Martins, Bairro Bom Pastor.",
+  "sigla": "IND",
+  "numero": 1141,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a instalação de uma nova parada de ônibus na Rua Sargento José Pereira Martins, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-11-05",
+  "ultima_movimentacao": "2025-11-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563065&md5=71fab1616f81e9ddc2d0bb87360c002c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19259.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19382.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-05",
+      "texto": "Cadastrado no Sistema em: 05/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563065&md5=71fab1616f81e9ddc2d0bb87360c002c"
+      ]
+    },
+    {
+      "data": "2025-11-10",
+      "texto": "Protocolado em: 10/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-10",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-13",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19259.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19382.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-12",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-11"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:38:02"
+}

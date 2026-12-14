@@ -1,0 +1,139 @@
+{
+  "id": 98093,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98093",
+  "titulo": "DL 001/2026 - Dispõe sobre a Escola do Legislativo de Igrejinha.",
+  "sigla": "DL",
+  "numero": 1,
+  "ano": 2026,
+  "ementa": "Dispõe sobre a Escola do Legislativo de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Decreto Legislativo (DL)",
+  "inicio_tramitacao": "2026-07-27",
+  "ultima_movimentacao": "2026-09-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21392.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21722.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21723.doc"
+    },
+    {
+      "nome": "Promulgado pelo Legislativo Municipal",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=promulgado_pelo_legislativo_municipal&url=uploads/21818.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-27",
+      "texto": "Cadastrado no Sistema em: 27/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570035&md5=f2ef73cd7f8ffda6d59ab9861040106d",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21392.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Protocolado em: 27/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-27",
+      "texto": "Apreciação em Plenário em: 28/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-29",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Emenda por Ver. Neimar Parreira, Ver.ª Patricia Silvana Wallauer, Ver. Maxwel Luis de Matos e Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS em: 01/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98271"
+      ]
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571102&md5=fe304fa4e77e0a94c058763cc2145036",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21722.docx"
+      ]
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571104&md5=6f8c6de82449023f070815ee5de6a2c8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21723.doc"
+      ]
+    },
+    {
+      "data": "2026-09-01",
+      "texto": "Apreciação em Plenário em: 01/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-02",
+      "texto": "Pedido de Vistas por Eliton Freitag",
+      "links": []
+    },
+    {
+      "data": "2026-09-08",
+      "texto": "Apreciação em Plenário em: 08/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-09",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2026-09-09",
+      "texto": "Encaminhado para Promulgação pelo Legislativo",
+      "links": []
+    },
+    {
+      "data": "2026-09-09",
+      "texto": "Promulgado pelo Legislativo Municipal por Neidi Roos em: 09/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21818.pdf"
+      ]
+    }
+  ],
+  "situacao": "promulgada",
+  "situacao_texto": "Promulgado pelo Legislativo Municipal por Neidi Roos em: 09/09/2026",
+  "situacao_data": "2026-09-09",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-28",
+    "2026-09-01",
+    "2026-09-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:45:15"
+}

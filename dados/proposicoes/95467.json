@@ -1,0 +1,65 @@
+{
+  "id": 95467,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95467",
+  "titulo": "REQ 057/2025 - Solicita envio de ofício a EGR, requerendo a melhoria do acesso e do acostamento na Localidade de Linha Utz, mais precisamente no número 100, na Rodovia RS 020.",
+  "sigla": "REQ",
+  "numero": 57,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício a EGR, requerendo a melhoria do acesso e do acostamento na Localidade de Linha Utz, mais precisamente no número 100, na Rodovia RS 020.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-16",
+  "ultima_movimentacao": "2025-01-21",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16495.jpeg"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-16",
+      "texto": "Cadastrado no Sistema em: 16/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554730&md5=c36f01a9a97c5865db028a8e2672fe0f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16495.jpeg"
+      ]
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Protocolado em: 17/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-17",
+      "texto": "Apreciação em Plenário em: 20/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Retirado via Ofício: plenário por autor",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por autor",
+  "situacao_data": "2025-01-21",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-20"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:42:27"
+}

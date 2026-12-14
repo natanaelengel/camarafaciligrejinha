@@ -1,0 +1,76 @@
+{
+  "id": 96024,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96024",
+  "titulo": "REQ 482/2025 - Solicita envio de ofício ao COMTRA, requerendo que seja realizada uma análise técnica da faixa de segurança localizada ao fim da Travessa Pontal (Ponte Prefeito Hugo Sperb), com o objetivo de realizar a realocação para outro local.",
+  "sigla": "REQ",
+  "numero": 482,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, requerendo que seja realizada uma análise técnica da faixa de segurança localizada ao fim da Travessa Pontal (Ponte Prefeito Hugo Sperb), com o objetivo de realizar a realocação para outro local.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-05-23",
+  "ultima_movimentacao": "2025-06-02",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17533.jpg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17578.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-23",
+      "texto": "Cadastrado no Sistema em: 23/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557960&md5=61044cd1bd108af45bc0a5f6974afb73",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17533.jpg"
+      ]
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Protocolado em: 23/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-23",
+      "texto": "Apreciação em Plenário em: 26/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-27",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-02",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17578.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-27",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-26"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:17:27"
+}

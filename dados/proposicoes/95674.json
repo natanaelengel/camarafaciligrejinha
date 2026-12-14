@@ -1,0 +1,86 @@
+{
+  "id": 95674,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95674",
+  "titulo": "PINF 216/2025 - Questiona ao Executivo qual o horário de atendimento aos alunos nos CEMAE's do município.",
+  "sigla": "PINF",
+  "numero": 216,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo qual o horário de atendimento aos alunos nos CEMAE's do município.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-03-20",
+  "ultima_movimentacao": "2025-04-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555977&md5=ae634facd2a44b4d9f22cdee3aefd34d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16936.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17130.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-20",
+      "texto": "Cadastrado no Sistema em: 20/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555977&md5=ae634facd2a44b4d9f22cdee3aefd34d"
+      ]
+    },
+    {
+      "data": "2025-03-20",
+      "texto": "Protocolado em: 20/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-20",
+      "texto": "Apreciação em Plenário em: 24/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16936.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17130.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:32:51"
+}

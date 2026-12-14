@@ -1,0 +1,86 @@
+{
+  "id": 96001,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96001",
+  "titulo": "PDP 462/2025 - Solicita ao Executivo a limpeza da vegetação na Rua João Darcy, nº 1245, Bairro Invernada.",
+  "sigla": "PDP",
+  "numero": 462,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a limpeza da vegetação na Rua João Darcy, nº 1245, Bairro Invernada.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-05-15",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557816&md5=d380315cb91ae19ee42d77bd01ec5eb4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17515.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17624.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-15",
+      "texto": "Cadastrado no Sistema em: 15/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557816&md5=d380315cb91ae19ee42d77bd01ec5eb4"
+      ]
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Protocolado em: 15/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-15",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17515.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17624.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:18:34"
+}

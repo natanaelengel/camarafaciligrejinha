@@ -1,0 +1,75 @@
+{
+  "id": 97773,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97773",
+  "titulo": "REQ 513/2026 - Requer envio de ofício à Defesa Civil Municipal, informando sobre a situação da Rua Alziro Bischoff, localizada no Bairro Saibreira 2.",
+  "sigla": "REQ",
+  "numero": 513,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à Defesa Civil Municipal, informando sobre a situação da Rua Alziro Bischoff, localizada no Bairro Saibreira 2.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-05-11",
+  "ultima_movimentacao": "2026-05-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568149&md5=47555a798f1f2e4c8977e7c8ea450d32"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20797.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-11",
+      "texto": "Cadastrado no Sistema em: 11/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568149&md5=47555a798f1f2e4c8977e7c8ea450d32"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Protocolado em: 11/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-05-14",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20797.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:59:08"
+}

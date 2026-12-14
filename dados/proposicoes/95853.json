@@ -1,0 +1,86 @@
+{
+  "id": 95853,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95853",
+  "titulo": "PINF 355/2025 - Questiona ao Executivo quais são os critérios utilizados na contratação de profissionais que atuam junto aos Centros Municipais de Atividades Educacionais (CEMAEs) e como ocorre o processo de escolha.",
+  "sigla": "PINF",
+  "numero": 355,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo quais são os critérios utilizados na contratação de profissionais que atuam junto aos Centros Municipais de Atividades Educacionais (CEMAEs) e como ocorre o processo de escolha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-04-17",
+  "ultima_movimentacao": "2025-05-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556980&md5=fff54ad88b34655382b8d5712c72b3ae"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17288.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17409.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-17",
+      "texto": "Cadastrado no Sistema em: 17/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556980&md5=fff54ad88b34655382b8d5712c72b3ae"
+      ]
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Protocolado em: 17/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Apreciação em Plenário em: 22/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17288.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17409.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:24:48"
+}

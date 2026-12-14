@@ -1,0 +1,86 @@
+{
+  "id": 96416,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96416",
+  "titulo": "PDP 789/2025 - Solicita ao Executivo a reinstalação da parada de ônibus localizada na Rua Independência, nas proximidades do número 4029.",
+  "sigla": "PDP",
+  "numero": 789,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a reinstalação da parada de ônibus localizada na Rua Independência, nas proximidades do número 4029.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-08-04",
+  "ultima_movimentacao": "2025-08-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560172&md5=b2f68db0a50d08b846d0978ab3dc19d3"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18340.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18518.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-04",
+      "texto": "Cadastrado no Sistema em: 04/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560172&md5=b2f68db0a50d08b846d0978ab3dc19d3"
+      ]
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Protocolado em: 06/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18340.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18518.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-12",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:40"
+}

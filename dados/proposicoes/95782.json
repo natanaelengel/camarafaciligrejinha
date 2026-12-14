@@ -1,0 +1,86 @@
+{
+  "id": 95782,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95782",
+  "titulo": "PDP 300/2025 - Solicita ao Executivo que providencie a manutenção das entradas das Ruas Antônio Carlos Jobim e Raul Seixas, entroncamento com a Rua Norberto Wagner, no Loteamento Panorama.",
+  "sigla": "PDP",
+  "numero": 300,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a manutenção das entradas das Ruas Antônio Carlos Jobim e Raul Seixas, entroncamento com a Rua Norberto Wagner, no Loteamento Panorama.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-04",
+  "ultima_movimentacao": "2025-04-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556500&md5=6862647a8bc4f302bb617f6779f5fdb2"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17077.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17244.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-04",
+      "texto": "Cadastrado no Sistema em: 04/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556500&md5=6862647a8bc4f302bb617f6779f5fdb2"
+      ]
+    },
+    {
+      "data": "2025-04-04",
+      "texto": "Protocolado em: 04/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-04",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17077.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17244.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:28:03"
+}

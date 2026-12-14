@@ -1,0 +1,86 @@
+{
+  "id": 97026,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97026",
+  "titulo": "IND 1221/2025 - Sugere ao Executivo que estude a possibilidade de instituir a validade permanente de laudos médicos e periciais que comprovem deficiências irreversíveis ou doenças incuráveis, para fins de acesso a programas municipais, benefícios sociais, isenções, tratamentos contínuos e demais políticas públicas.",
+  "sigla": "IND",
+  "numero": 1221,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de instituir a validade permanente de laudos médicos e periciais que comprovem deficiências irreversíveis ou doenças incuráveis, para fins de acesso a programas municipais, benefícios sociais, isenções, tratamentos contínuos e demais políticas públicas.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-12-05",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563818&md5=4658f17a7ce550320bdc809bf56818c8"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19507.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19668.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-05",
+      "texto": "Cadastrado no Sistema em: 05/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563818&md5=4658f17a7ce550320bdc809bf56818c8"
+      ]
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Protocolado em: 08/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19507.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19668.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:32:42"
+}

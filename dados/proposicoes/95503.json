@@ -1,0 +1,64 @@
+{
+  "id": 95503,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95503",
+  "titulo": "REQ 085/2025 - Solicita à Mesa Diretora que seja agendada uma data e horário para a realização de uma viagem à cidade de Porto Alegre, com o objetivo de promover uma audiência entre os vereadores do Município de Igrejinha e o DRH (Departamento de Recursos Hídricos), para tratar de assuntos de interesse da nossa comunidade.",
+  "sigla": "REQ",
+  "numero": 85,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora que seja agendada uma data e horário para a realização de uma viagem à cidade de Porto Alegre, com o objetivo de promover uma audiência entre os vereadores do Município de Igrejinha e o DRH (Departamento de Recursos Hídricos), para tratar de assuntos de interesse da nossa comunidade.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-23",
+  "ultima_movimentacao": "2025-01-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554970&md5=50b1793ecb8cb9d001697f52af36b5ce"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-23",
+      "texto": "Cadastrado no Sistema em: 23/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554970&md5=50b1793ecb8cb9d001697f52af36b5ce"
+      ]
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Protocolado em: 24/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-28",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:40:40"
+}

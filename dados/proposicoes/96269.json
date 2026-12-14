@@ -1,0 +1,86 @@
+{
+  "id": 96269,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96269",
+  "titulo": "PDP 681/2025 - Solicita ao Executivo recapeamento asfáltico nas laterais da Rua Osvaldo Cruz, Bairro Centro, no trecho em frente ao Orquidário Maria Flor.",
+  "sigla": "PDP",
+  "numero": 681,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo recapeamento asfáltico nas laterais da Rua Osvaldo Cruz, Bairro Centro, no trecho em frente ao Orquidário Maria Flor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-07-07",
+  "ultima_movimentacao": "2025-07-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559216&md5=6aaf8898dbc1dbc350c57336d1b7c238"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18041.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18204.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-07",
+      "texto": "Cadastrado no Sistema em: 07/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559216&md5=6aaf8898dbc1dbc350c57336d1b7c238"
+      ]
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Protocolado em: 08/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Apreciação em Plenário em: 14/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18041.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18204.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:06:27"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 97851,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97851",
+  "titulo": "REQ 555/2026 - Requer envio de ofício ao COMTRA, solicitando a implantação de uma vaga de estacionamento de curta duração em frente ao estabelecimento comercial Padaria Q'Kuka.",
+  "sigla": "REQ",
+  "numero": 555,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a implantação de uma vaga de estacionamento de curta duração em frente ao estabelecimento comercial Padaria Q'Kuka.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-06-01",
+  "ultima_movimentacao": "2026-06-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20952.jfif"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20993.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-01",
+      "texto": "Cadastrado no Sistema em: 01/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568659&md5=ba9588609827fb06cedbccb134479d05",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20952.jfif"
+      ]
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Protocolado em: 01/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-01",
+      "texto": "Apreciação em Plenário em: 02/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20993.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:55:52"
+}

@@ -1,0 +1,119 @@
+{
+  "id": 95395,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95395",
+  "titulo": "PL 003/2025 - Altera dispositivos na Lei nº 4.249, de 05 de janeiro de 2011, que dispõe sobre a implantação da Estratégia de Saúde da Família e a execução do Programa de Agentes Comunitários e Agentes de Combate às Endemias, mediante contratação de profissionais, que especifica.",
+  "sigla": "PL",
+  "numero": 3,
+  "ano": 2025,
+  "ementa": "Altera dispositivos na Lei nº 4.249, de 05 de janeiro de 2011, que dispõe sobre a implantação da Estratégia de Saúde da Família e a execução do Programa de Agentes Comunitários e Agentes de Combate às Endemias, mediante contratação de profissionais, que especifica.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-01-06",
+  "ultima_movimentacao": "2025-01-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16408.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/16439.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/16451.pdf"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/16452.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-06",
+      "texto": "Cadastrado no Sistema em: 06/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16408.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-06",
+      "texto": "Protocolado em: 06/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-06",
+      "texto": "Apreciação em Plenário em: 06/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-01-10",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554577&md5=cb3120a21536ae1b39fbb4c6c0d2cff3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16439.docx"
+      ]
+    },
+    {
+      "data": "2025-01-09",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16451.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-09",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16452.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-13",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-13",
+      "texto": "Aprovado por 6X0",
+      "links": []
+    },
+    {
+      "data": "2025-01-14",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Sancionado em: 14/01/2025",
+      "links": []
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 14/01/2025",
+  "situacao_data": "2025-01-22",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-06",
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:45:32"
+}

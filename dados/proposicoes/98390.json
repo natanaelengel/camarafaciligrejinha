@@ -1,0 +1,87 @@
+{
+  "id": 98390,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98390",
+  "titulo": "PDP 957/2026 - Solicita ao Executivo a recomposição da valeta da água da chuva na Rua Belmiro Wallauer, em frente ao nº 3330.",
+  "sigla": "PDP",
+  "numero": 957,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a recomposição da valeta da água da chuva na Rua Belmiro Wallauer, em frente ao nº 3330.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-02",
+  "ultima_movimentacao": "2026-11-16",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22014.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22038.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22313.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-02",
+      "texto": "Cadastrado no Sistema em: 02/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571918&md5=9fd8570dbba1a9d1455318379f8c52f6",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22014.jpeg"
+      ]
+    },
+    {
+      "data": "2026-10-05",
+      "texto": "Protocolado em: 05/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-05",
+      "texto": "Apreciação em Plenário em: 06/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-07",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22038.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22313.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-07",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-06"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:31:28"
+}

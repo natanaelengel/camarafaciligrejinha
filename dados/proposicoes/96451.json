@@ -1,0 +1,75 @@
+{
+  "id": 96451,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96451",
+  "titulo": "VC 809/2025 - Ao Piquete Casa de Pedra, pela conquista do 1º lugar na Força F do 35º Campeonato Regional de Laço da 22ª Região Tradicionalista.",
+  "sigla": "VC",
+  "numero": 809,
+  "ano": 2025,
+  "ementa": "Ao Piquete Casa de Pedra, pela conquista do 1º lugar na Força F do 35º Campeonato Regional de Laço da 22ª Região Tradicionalista.",
+  "autores": [
+    {
+      "nome": "Bancada do MDB",
+      "partido": "MDB",
+      "tipo": "bancada",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-08-08",
+  "ultima_movimentacao": "2025-08-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560360&md5=7b82424de72c8d63f69621aa79dd3c36"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18319.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-08",
+      "texto": "Cadastrado no Sistema em: 08/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560360&md5=7b82424de72c8d63f69621aa79dd3c36"
+      ]
+    },
+    {
+      "data": "2025-08-08",
+      "texto": "Protocolado em: 08/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-08",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18319.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-12",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:58:16"
+}

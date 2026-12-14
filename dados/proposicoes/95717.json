@@ -1,0 +1,86 @@
+{
+  "id": 95717,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95717",
+  "titulo": "PDP 247/2025 - Solicita ao Executivo que providencie o serviço de roçada na Rua Guilherme Kirsch, no Bairro Saibreira, especificamente no muro de contenção que faz a divisão das ruas.",
+  "sigla": "PDP",
+  "numero": 247,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie o serviço de roçada na Rua Guilherme Kirsch, no Bairro Saibreira, especificamente no muro de contenção que faz a divisão das ruas.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-03-26",
+  "ultima_movimentacao": "2025-04-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556245&md5=98fc0a92850efc4596b84ef0ceb04d98"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17018.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17201.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-26",
+      "texto": "Cadastrado no Sistema em: 26/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556245&md5=98fc0a92850efc4596b84ef0ceb04d98"
+      ]
+    },
+    {
+      "data": "2025-03-26",
+      "texto": "Protocolado em: 26/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-26",
+      "texto": "Apreciação em Plenário em: 31/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17018.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17201.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-31"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:31:02"
+}

@@ -1,0 +1,93 @@
+{
+  "id": 97816,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97816",
+  "titulo": "EM 017/2026 - Emenda Modificativa 017 ao PLL 026/26, que Denomina o CREAS (Centro de Referência Especializado de Assistência Social) no Bairro Figueira.",
+  "sigla": "EM",
+  "numero": 17,
+  "ano": 2026,
+  "ementa": "Emenda Modificativa 017 ao PLL 026/26, que Denomina o CREAS (Centro de Referência Especializado de Assistência Social) no Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2026-05-21",
+  "ultima_movimentacao": "2026-11-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568412&md5=ade09513eadb720f277e85aa2e5acd64"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22162.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-21",
+      "texto": "Cadastrado no Sistema em: 21/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568412&md5=ade09513eadb720f277e85aa2e5acd64"
+      ]
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Protocolado em: 25/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-25",
+      "texto": "Apreciação em Plenário em: 26/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-27",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572409&md5=d6da208363b0770d21dc443f81f6b21f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22162.docx"
+      ]
+    },
+    {
+      "data": "2026-10-26",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-03",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-26",
+    "2026-10-26",
+    "2026-11-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:57:25"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 96282,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96282",
+  "titulo": "VC 694/2025 - Ao novo presidente do Rotary Club Igrejinha, pela posse realizada no dia 05 de julho, bem como a toda diretoria que assume essa importante missão.",
+  "sigla": "VC",
+  "numero": 694,
+  "ano": 2025,
+  "ementa": "Ao novo presidente do Rotary Club Igrejinha, pela posse realizada no dia 05 de julho, bem como a toda diretoria que assume essa importante missão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-07-08",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559303&md5=068f9e13c3b9cd9751d8bea6308ea041"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18028.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-08",
+      "texto": "Cadastrado no Sistema em: 08/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559303&md5=068f9e13c3b9cd9751d8bea6308ea041"
+      ]
+    },
+    {
+      "data": "2025-07-10",
+      "texto": "Protocolado em: 10/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-10",
+      "texto": "Apreciação em Plenário em: 14/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18028.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:05:49"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 97413,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97413",
+  "titulo": "IND 261/2026 - Sugere ao Executivo realizar melhorias na Praça do Sossego.",
+  "sigla": "IND",
+  "numero": 261,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar melhorias na Praça do Sossego.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-03-02",
+  "ultima_movimentacao": "2026-03-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565950&md5=e78a4bebac1de9f245d736b1ef46b806"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20154.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20246.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-02",
+      "texto": "Cadastrado no Sistema em: 02/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565950&md5=e78a4bebac1de9f245d736b1ef46b806"
+      ]
+    },
+    {
+      "data": "2026-03-02",
+      "texto": "Protocolado em: 02/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-02",
+      "texto": "Apreciação em Plenário em: 03/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-04",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20154.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20246.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-03"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:14:45"
+}

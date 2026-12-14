@@ -1,0 +1,86 @@
+{
+  "id": 96869,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96869",
+  "titulo": "IND 1114/2025 - Sugere ao Executivo realizar pavimentação asfáltica na Rua Coelho Neto, no Bairro Viaduto.",
+  "sigla": "IND",
+  "numero": 1114,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua Coelho Neto, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-10-27",
+  "ultima_movimentacao": "2025-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562800&md5=0231729c2132cfdb2f5c4ae064c92ed5"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19103.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19298.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-27",
+      "texto": "Cadastrado no Sistema em: 27/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562800&md5=0231729c2132cfdb2f5c4ae064c92ed5"
+      ]
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Protocolado em: 27/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Apreciação em Plenário em: 28/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19103.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19298.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:39:40"
+}

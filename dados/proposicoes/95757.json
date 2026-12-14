@@ -1,0 +1,87 @@
+{
+  "id": 95757,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95757",
+  "titulo": "PDP 276/2025 - Solicita à Secretaria de Obras que proceda a roçada no valão que fica entre a ERS-115 e o terreno situado na Rua Pedro Kehl, nº 15.",
+  "sigla": "PDP",
+  "numero": 276,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que proceda a roçada no valão que fica entre a ERS-115 e o terreno situado na Rua Pedro Kehl, nº 15.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-01",
+  "ultima_movimentacao": "2025-04-24",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16997.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17101.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17266.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-01",
+      "texto": "Cadastrado no Sistema em: 01/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556398&md5=0ad94644fe36544fd2116034be271fce",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16997.jpeg"
+      ]
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Protocolado em: 01/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-01",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17101.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17266.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:29:19"
+}

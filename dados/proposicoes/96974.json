@@ -1,0 +1,64 @@
+{
+  "id": 96974,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96974",
+  "titulo": "EM 045/2025 - Emenda Modificativa 045 ao PL 076/25, que Acrescenta o art. 9º-A à Lei Municipal nº 2.619, de 23 de julho de 1998, que autoriza o poder executivo a regulamentar o comércio ambulante e dá outras providências, para dispor sobre a vedação de instalação e comercialização por vendedores ambulantes em logradouros específicos no Município.",
+  "sigla": "EM",
+  "numero": 45,
+  "ano": 2025,
+  "ementa": "Emenda Modificativa 045 ao PL 076/25, que Acrescenta o art. 9º-A à Lei Municipal nº 2.619, de 23 de julho de 1998, que autoriza o poder executivo a regulamentar o comércio ambulante e dá outras providências, para dispor sobre a vedação de instalação e comercialização por vendedores ambulantes em logradouros específicos no Município.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-11-24",
+  "ultima_movimentacao": "2025-11-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563512&md5=cfead187796dd0b81d33b53dc6e0ec5e"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-24",
+      "texto": "Cadastrado no Sistema em: 24/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563512&md5=cfead187796dd0b81d33b53dc6e0ec5e"
+      ]
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Protocolado em: 24/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Apreciação em Plenário em: 24/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:05"
+}

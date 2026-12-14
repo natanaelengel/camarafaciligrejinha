@@ -1,0 +1,75 @@
+{
+  "id": 96862,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96862",
+  "titulo": "VP 1107/2025 - Aos familiares de Itamar Hessler, pelo seu falecimento ocorrido no dia 24/10/25.",
+  "sigla": "VP",
+  "numero": 1107,
+  "ano": 2025,
+  "ementa": "Aos familiares de Itamar Hessler, pelo seu falecimento ocorrido no dia 24/10/25.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-10-27",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562784&md5=e4e1324f7b41ff969ebb8d954b613bc2"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19108.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-27",
+      "texto": "Cadastrado no Sistema em: 27/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562784&md5=e4e1324f7b41ff969ebb8d954b613bc2"
+      ]
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Protocolado em: 27/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-27",
+      "texto": "Apreciação em Plenário em: 28/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19108.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:40:01"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 96347,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96347",
+  "titulo": "PV 035/2025 - Dispõe sobre a divulgação de dados dos Conselhos Municipais no sítio eletrônico oficial do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 35,
+  "ano": 2025,
+  "ementa": "Dispõe sobre a divulgação de dados dos Conselhos Municipais no sítio eletrônico oficial do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-07-21",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18099.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-21",
+      "texto": "Cadastrado no Sistema em: 21/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559737&md5=ea3bef59fc006634f4aef6dba137b7d7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18099.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-21",
+      "texto": "Protocolado em: 18/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-21",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Retirado via Ofício: 771 por Eliton Freitag",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: 771 por Eliton Freitag",
+  "situacao_data": "2025-10-07",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:02:49"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 96003,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96003",
+  "titulo": "PDP 465/2025 - Solicita ao Executivo a limpeza e desassoreamento do Rio Paranhana, especificamente nos arredores da Ponte Prefeito Hugo Sperb, Bairro XV de Novembro/Vila Nova.",
+  "sigla": "PDP",
+  "numero": 465,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a limpeza e desassoreamento do Rio Paranhana, especificamente nos arredores da Ponte Prefeito Hugo Sperb, Bairro XV de Novembro/Vila Nova.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-05-16",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557831&md5=249acefb705a311858bbdd8ab0a1889d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17513.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17622.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-16",
+      "texto": "Cadastrado no Sistema em: 16/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557831&md5=249acefb705a311858bbdd8ab0a1889d"
+      ]
+    },
+    {
+      "data": "2025-05-16",
+      "texto": "Protocolado em: 16/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-16",
+      "texto": "Apreciação em Plenário em: 19/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-20",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-05-21",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17513.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17622.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-05-20",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:18:28"
+}

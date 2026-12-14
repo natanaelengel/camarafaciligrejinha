@@ -1,0 +1,86 @@
+{
+  "id": 96522,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96522",
+  "titulo": "IND 862/2025 - Sugere ao Executivo oferecer um uniforme padronizado de segurança para os vigias que fazem a guarda das escolas municipais e que atuem somente com essa função.",
+  "sigla": "IND",
+  "numero": 862,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo oferecer um uniforme padronizado de segurança para os vigias que fazem a guarda das escolas municipais e que atuem somente com essa função.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-08-20",
+  "ultima_movimentacao": "2025-09-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560803&md5=e7fdb46d9fc554f05446392167efd232"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18482.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18685.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-20",
+      "texto": "Cadastrado no Sistema em: 20/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560803&md5=e7fdb46d9fc554f05446392167efd232"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18482.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18685.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:55:03"
+}

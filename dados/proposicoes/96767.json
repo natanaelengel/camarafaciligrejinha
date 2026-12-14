@@ -1,0 +1,75 @@
+{
+  "id": 96767,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96767",
+  "titulo": "VP 1031/2025 - Aos familiares de Valdir Osvino Binz, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 1031,
+  "ano": 2025,
+  "ementa": "Aos familiares de Valdir Osvino Binz, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-10-01",
+  "ultima_movimentacao": "2025-10-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562160&md5=6c3cf9882339b7bfc60dd5eeeb62fd35"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18975.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-01",
+      "texto": "Cadastrado no Sistema em: 01/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562160&md5=6c3cf9882339b7bfc60dd5eeeb62fd35"
+      ]
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Protocolado em: 02/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-09",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18975.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-08",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:44:17"
+}

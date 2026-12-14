@@ -1,0 +1,86 @@
+{
+  "id": 97263,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97263",
+  "titulo": "PDP 134/2026 - Solicita ao Executivo limpeza, roçada e a colocação de pó de brita no trilho localizado ao lado do SESI.",
+  "sigla": "PDP",
+  "numero": 134,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo limpeza, roçada e a colocação de pó de brita no trilho localizado ao lado do SESI.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-04",
+  "ultima_movimentacao": "2026-03-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564976&md5=c3a6f3810fafac6f273b017c1fe14c7c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19859.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20027.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-04",
+      "texto": "Cadastrado no Sistema em: 04/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564976&md5=c3a6f3810fafac6f273b017c1fe14c7c"
+      ]
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Protocolado em: 06/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-06",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19859.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20027.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:21:30"
+}

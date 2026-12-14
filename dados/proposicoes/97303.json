@@ -1,0 +1,87 @@
+{
+  "id": 97303,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97303",
+  "titulo": "PDP 167/2026 - Solicita ao Executivo a substituição da tampa do esgoto existente na calçada em frente ao imóvel localizado ao lado direito do número 137 da Rua Alfredo Hoffmann.",
+  "sigla": "PDP",
+  "numero": 167,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a substituição da tampa do esgoto existente na calçada em frente ao imóvel localizado ao lado direito do número 137 da Rua Alfredo Hoffmann.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-09",
+  "ultima_movimentacao": "2026-03-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19816.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19829.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20001.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-09",
+      "texto": "Cadastrado no Sistema em: 09/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565258&md5=158c447d774a1eeea100d3048c77a773",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19816.jpeg"
+      ]
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Protocolado em: 09/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-09",
+      "texto": "Apreciação em Plenário em: 10/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19829.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20001.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:19:44"
+}

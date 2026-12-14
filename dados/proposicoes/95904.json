@@ -1,0 +1,86 @@
+{
+  "id": 95904,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95904",
+  "titulo": "IND 392/2025 - Sugere ao Executivo que estude a possibilidade, por meio das Secretarias de Educação, Assistência Social e de Esporte e Lazer, de criar um programa com atividades esportivas, culturais e integrativas voltado a adolescentes em situação de vulnerabilidade social e de baixa renda, a ser realizado no turno inverso ao escolar.",
+  "sigla": "IND",
+  "numero": 392,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade, por meio das Secretarias de Educação, Assistência Social e de Esporte e Lazer, de criar um programa com atividades esportivas, culturais e integrativas voltado a adolescentes em situação de vulnerabilidade social e de baixa renda, a ser realizado no turno inverso ao escolar.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-25",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557245&md5=91ef206474aabc28f21f6a8927601618"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17321.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17473.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-25",
+      "texto": "Cadastrado no Sistema em: 25/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557245&md5=91ef206474aabc28f21f6a8927601618"
+      ]
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Protocolado em: 25/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17321.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17473.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:22:42"
+}

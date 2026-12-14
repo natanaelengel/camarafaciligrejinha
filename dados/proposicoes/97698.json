@@ -1,0 +1,86 @@
+{
+  "id": 97698,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97698",
+  "titulo": "PDP 456/2026 - Solicita ao Executivo uma solução para o acúmulo de água na Rua Bertholdo Huff, nº 264.",
+  "sigla": "PDP",
+  "numero": 456,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo uma solução para o acúmulo de água na Rua Bertholdo Huff, nº 264.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-04-27",
+  "ultima_movimentacao": "2026-06-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567702&md5=1a796cd76c139be98ee7f4ae82c347ac"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20656.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20970.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-27",
+      "texto": "Cadastrado no Sistema em: 27/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567702&md5=1a796cd76c139be98ee7f4ae82c347ac"
+      ]
+    },
+    {
+      "data": "2026-04-27",
+      "texto": "Protocolado em: 27/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-27",
+      "texto": "Apreciação em Plenário em: 28/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20656.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20970.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:02:31"
+}

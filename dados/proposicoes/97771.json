@@ -1,0 +1,86 @@
+{
+  "id": 97771,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97771",
+  "titulo": "REQ 512/2026 - Requer envio de ofício à REGOV/NH da Caixa Econômica Federal, para que preste informações acerca dos apartamentos retomados no Residencial Erna Grings.",
+  "sigla": "REQ",
+  "numero": 512,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à REGOV/NH da Caixa Econômica Federal, para que preste informações acerca dos apartamentos retomados no Residencial Erna Grings.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-05-11",
+  "ultima_movimentacao": "2026-06-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568143&md5=696756c922e1d920e5b8bc372ffd4c28"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20799.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21052.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-11",
+      "texto": "Cadastrado no Sistema em: 11/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568143&md5=696756c922e1d920e5b8bc372ffd4c28"
+      ]
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Protocolado em: 11/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-11",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-05-14",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20799.pdf"
+      ]
+    },
+    {
+      "data": "2026-06-12",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21052.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:59:15"
+}

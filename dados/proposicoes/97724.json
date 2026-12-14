@@ -1,0 +1,86 @@
+{
+  "id": 97724,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97724",
+  "titulo": "IND 480/2026 - Sugere ao Executivo ampliar o acostamento ou criar um acesso facilitado na RS-115, no trecho compreendido entre a Floricultura Rota da Serra até a entrada do Loteamento Müller.",
+  "sigla": "IND",
+  "numero": 480,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo ampliar o acostamento ou criar um acesso facilitado na RS-115, no trecho compreendido entre a Floricultura Rota da Serra até a entrada do Loteamento Müller.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-05-04",
+  "ultima_movimentacao": "2026-05-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567933&md5=141747817fb79502c9a36749a87554e7"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20736.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20918.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-04",
+      "texto": "Cadastrado no Sistema em: 04/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567933&md5=141747817fb79502c9a36749a87554e7"
+      ]
+    },
+    {
+      "data": "2026-05-04",
+      "texto": "Protocolado em: 04/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-04",
+      "texto": "Apreciação em Plenário em: 05/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-06",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-05-07",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20736.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20918.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-05-06",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-05"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:01:20"
+}

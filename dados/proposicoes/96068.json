@@ -1,0 +1,75 @@
+{
+  "id": 96068,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96068",
+  "titulo": "VC 512/2025 - A EMEF Dona Carolina – DOCA, pelos seus 37 anos de história.",
+  "sigla": "VC",
+  "numero": 512,
+  "ano": 2025,
+  "ementa": "A EMEF Dona Carolina – DOCA, pelos seus 37 anos de história.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-06-03",
+  "ultima_movimentacao": "2025-06-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558193&md5=fa0fa6db62a0addd6e7d2bef73b2c8f8"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17681.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-03",
+      "texto": "Cadastrado no Sistema em: 03/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558193&md5=fa0fa6db62a0addd6e7d2bef73b2c8f8"
+      ]
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Protocolado em: 04/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17681.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-10",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:15:23"
+}

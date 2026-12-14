@@ -1,0 +1,72 @@
+{
+  "id": 98324,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98324",
+  "titulo": "PV 073/2026 - Institui a Semana Municipal de Conscientização sobre os Riscos da Automedicação e de Promoção do Uso Racional de Medicamentos no Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 73,
+  "ano": 2026,
+  "ementa": "Institui a Semana Municipal de Conscientização sobre os Riscos da Automedicação e de Promoção do Uso Racional de Medicamentos no Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-09-16",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21824.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571443&md5=3181c343cf26e35edd414effcd1f111e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21824.pdf"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-04",
+      "texto": "Emenda por Ver. Douglas Rodrigues Percoski em: 04/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98632"
+      ]
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:34:27"
+}

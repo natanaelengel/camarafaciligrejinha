@@ -1,0 +1,76 @@
+{
+  "id": 96470,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96470",
+  "titulo": "REQ 824/2025 - Requer envio de ofício a RGE, solicitando a verificação e reparo dos fios elétricos localizados na Rua Anita Garibaldi, número 3064, Bairro Garibaldi.",
+  "sigla": "REQ",
+  "numero": 824,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a RGE, solicitando a verificação e reparo dos fios elétricos localizados na Rua Anita Garibaldi, número 3064, Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-08-12",
+  "ultima_movimentacao": "2025-08-19",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18311.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18391.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-12",
+      "texto": "Cadastrado no Sistema em: 12/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560485&md5=4f6bf03be6f654d4ac07a759e1a58e80",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18311.jpeg"
+      ]
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Protocolado em: 13/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18391.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-08-19",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:57:19"
+}

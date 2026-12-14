@@ -1,0 +1,86 @@
+{
+  "id": 98312,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98312",
+  "titulo": "PDP 892/2026 - Solicita ao Executivo patrolamento e ensaibramento na Rua dos Renck, Rua Jair Antônio da Costa, Bairro Figueira e na Estrada do Seninho, na localidade de Solitária Alta.",
+  "sigla": "PDP",
+  "numero": 892,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo patrolamento e ensaibramento na Rua dos Renck, Rua Jair Antônio da Costa, Bairro Figueira e na Estrada do Seninho, na localidade de Solitária Alta.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-10-21",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571411&md5=bedbb5ea5b7648f7ce9c57e8d5546f7e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21864.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22144.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571411&md5=bedbb5ea5b7648f7ce9c57e8d5546f7e"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21864.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22144.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-16",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:35:01"
+}

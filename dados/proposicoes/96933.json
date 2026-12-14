@@ -1,0 +1,82 @@
+{
+  "id": 96933,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96933",
+  "titulo": "DL 003/2025 - Outorga os títulos de Cidadão Igrejinhense e Cidadão Honorário.",
+  "sigla": "DL",
+  "numero": 3,
+  "ano": 2025,
+  "ementa": "Outorga os títulos de Cidadão Igrejinhense e Cidadão Honorário.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Decreto Legislativo (DL)",
+  "inicio_tramitacao": "2025-11-10",
+  "ultima_movimentacao": "2025-12-10",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19187.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-10",
+      "texto": "Cadastrado no Sistema em: 10/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563153&md5=a9105c241983c85408771931b053d604",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19187.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-10",
+      "texto": "Protocolado em: 10/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-10",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Revogação de Atos",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:36:59"
+}

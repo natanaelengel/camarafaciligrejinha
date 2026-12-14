@@ -1,0 +1,87 @@
+{
+  "id": 96711,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96711",
+  "titulo": "PDP 998/2025 - Solicita ao Executivo o restauro e a ampliação dos banheiros da Praça Dona Helena Leão.",
+  "sigla": "PDP",
+  "numero": 998,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o restauro e a ampliação dos banheiros da Praça Dona Helena Leão.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-22",
+  "ultima_movimentacao": "2025-10-06",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18742.docx"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18790.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18888.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-22",
+      "texto": "Cadastrado no Sistema em: 22/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561834&md5=28b7b41194dead9fe781346b2327f61e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18742.docx"
+      ]
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Protocolado em: 22/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18790.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-06",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18888.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:46:46"
+}

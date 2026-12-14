@@ -1,0 +1,86 @@
+{
+  "id": 96447,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96447",
+  "titulo": "PINF 806/2025 - Questiona ao Executivo sobre falta de professor de português na EMEF Machado de Assis.",
+  "sigla": "PINF",
+  "numero": 806,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo sobre falta de professor de português na EMEF Machado de Assis.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-08-08",
+  "ultima_movimentacao": "2025-08-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560344&md5=62d28b0ef3fe10dfe1edae12b6b3791e"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18322.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18504.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-08",
+      "texto": "Cadastrado no Sistema em: 08/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560344&md5=62d28b0ef3fe10dfe1edae12b6b3791e"
+      ]
+    },
+    {
+      "data": "2025-08-08",
+      "texto": "Protocolado em: 08/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-08",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18322.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18504.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-12",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:58:28"
+}

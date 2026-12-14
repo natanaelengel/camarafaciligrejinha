@@ -1,0 +1,86 @@
+{
+  "id": 96942,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96942",
+  "titulo": "IND 1164/2025 - Sugere ao Executivo que estude a possibilidade de realizar o asfaltamento da Rua Almiro Meinhart, no Bairro XV de Novembro.",
+  "sigla": "IND",
+  "numero": 1164,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de realizar o asfaltamento da Rua Almiro Meinhart, no Bairro XV de Novembro.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-11-11",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563225&md5=aa5bcca98d1b8379e858ef3e80d6d206"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19345.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19474.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-11",
+      "texto": "Cadastrado no Sistema em: 11/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563225&md5=aa5bcca98d1b8379e858ef3e80d6d206"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19345.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19474.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:36:35"
+}

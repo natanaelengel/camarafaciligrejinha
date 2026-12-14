@@ -1,0 +1,86 @@
+{
+  "id": 96466,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96466",
+  "titulo": "PDP 820/2025 - Solicita ao Executivo recapeamento asfáltico na Rua Dona Lídia, no entroncamento com a Rua Delmar Franzen, bem como, tapa-buracos ao longo da Rua Delmar Franzen, Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 820,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo recapeamento asfáltico na Rua Dona Lídia, no entroncamento com a Rua Delmar Franzen, bem como, tapa-buracos ao longo da Rua Delmar Franzen, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-08-12",
+  "ultima_movimentacao": "2025-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560481&md5=ca69bfb4cdd6e4627d58c93eacede344"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18394.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18568.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-12",
+      "texto": "Cadastrado no Sistema em: 12/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560481&md5=ca69bfb4cdd6e4627d58c93eacede344"
+      ]
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Protocolado em: 13/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-13",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18394.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18568.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:57:30"
+}

@@ -1,0 +1,76 @@
+{
+  "id": 96197,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96197",
+  "titulo": "REQ 623/2025 - Requerem à Mesa Diretora a criação da Comissão Especial do Poste Limpo.",
+  "sigla": "REQ",
+  "numero": 623,
+  "ano": 2025,
+  "ementa": "Requerem à Mesa Diretora a criação da Comissão Especial do Poste Limpo.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-06-25",
+  "ultima_movimentacao": "2025-07-01",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558810&md5=baa03ecbad8e34c29e3be4a5074b0465"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-25",
+      "texto": "Cadastrado no Sistema em: 25/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558810&md5=baa03ecbad8e34c29e3be4a5074b0465"
+      ]
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Protocolado em: 26/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-26",
+      "texto": "Apreciação em Plenário em: 30/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-07-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:09:44"
+}

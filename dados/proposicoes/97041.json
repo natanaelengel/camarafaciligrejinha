@@ -1,0 +1,133 @@
+{
+  "id": 97041,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97041",
+  "titulo": "PV 071/2025 - Altera e inclui dispositivos na Lei Municipal nº 4.183, de 14 de julho de 2010, que “Dispõe sobre o desenvolvimento de política antibullying por instituições de ensino e de educação infantil, públicas ou privadas, com ou sem fins lucrativos”.",
+  "sigla": "PV",
+  "numero": 71,
+  "ano": 2025,
+  "ementa": "Altera e inclui dispositivos na Lei Municipal nº 4.183, de 14 de julho de 2010, que “Dispõe sobre o desenvolvimento de política antibullying por instituições de ensino e de educação infantil, públicas ou privadas, com ou sem fins lucrativos”.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-12-08",
+  "ultima_movimentacao": "2026-07-22",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19459.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21344.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/21345.doc"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-08",
+      "texto": "Cadastrado no Sistema em: 08/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563883&md5=e8e6f1623d1c327666b54e6eebd68771",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19459.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Protocolado em: 08/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-08",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-05-18",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 18/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97795"
+      ]
+    },
+    {
+      "data": "2026-05-18",
+      "texto": "Emenda por Ver. Eliton Juliano Freitag em: 18/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97795"
+      ]
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Eliton Juliano Freitag e Ver.ª Neidi Ione Roos Zeni em: 13/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98005"
+      ]
+    },
+    {
+      "data": "2026-07-13",
+      "texto": "Propõe Substitutivo ao Projeto por Ver. Eliton Juliano Freitag e Ver.ª Neidi Ione Roos Zeni em: 13/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98017"
+      ]
+    },
+    {
+      "data": "2026-07-21",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569863&md5=09c87590de2d87ec9441c05fe243ffa9",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21344.docx"
+      ]
+    },
+    {
+      "data": "2026-07-21",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21345.doc"
+      ]
+    },
+    {
+      "data": "2026-07-21",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Prejudicado por Aprovação do Substitutivo 003",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09",
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:31:58"
+}

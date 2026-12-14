@@ -1,0 +1,75 @@
+{
+  "id": 96686,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96686",
+  "titulo": "VC 977/2025 - A Marisângela de Oliveira Lima, pela brilhante participação na 9ª Edição da Corrida dos Bombeiros de Taquara.",
+  "sigla": "VC",
+  "numero": 977,
+  "ano": 2025,
+  "ementa": "A Marisângela de Oliveira Lima, pela brilhante participação na 9ª Edição da Corrida dos Bombeiros de Taquara.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-09-15",
+  "ultima_movimentacao": "2025-09-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561634&md5=88bf5d5f780b72aa2602cefb62ddd3a7"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18718.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-15",
+      "texto": "Cadastrado no Sistema em: 15/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561634&md5=88bf5d5f780b72aa2602cefb62ddd3a7"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Protocolado em: 15/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18718.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:47:52"
+}

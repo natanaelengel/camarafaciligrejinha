@@ -1,0 +1,75 @@
+{
+  "id": 95496,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95496",
+  "titulo": "REQ 078/2025 - Requer envio de ofício ao PROCON-RS, solicitando que o órgão notifique a Corsan acerca dos poços artesianos.",
+  "sigla": "REQ",
+  "numero": 78,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao PROCON-RS, solicitando que o órgão notifique a Corsan acerca dos poços artesianos.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-22",
+  "ultima_movimentacao": "2025-01-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554879&md5=32a9f421df29572eedbc89e3fa772738"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16605.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-22",
+      "texto": "Cadastrado no Sistema em: 22/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554879&md5=32a9f421df29572eedbc89e3fa772738"
+      ]
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Protocolado em: 22/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-22",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16605.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-28",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:41:01"
+}

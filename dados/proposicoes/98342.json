@@ -1,0 +1,87 @@
+{
+  "id": 98342,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98342",
+  "titulo": "PDP 919/2026 - Solicita ao Executivo reparos e melhorias na Rua Lothar Pedro Heidrich, nº 1850, bem como a drenagem de águas pluviais junto à margem da via.",
+  "sigla": "PDP",
+  "numero": 919,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo reparos e melhorias na Rua Lothar Pedro Heidrich, nº 1850, bem como a drenagem de águas pluviais junto à margem da via.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-09-21",
+  "ultima_movimentacao": "2026-10-27",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21883.jfif"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21910.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22166.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-21",
+      "texto": "Cadastrado no Sistema em: 21/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571604&md5=873ca9b82520ec811fb8a28a6d499642",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21883.jfif"
+      ]
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Protocolado em: 21/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-21",
+      "texto": "Apreciação em Plenário em: 22/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-23",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21910.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22166.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-09-23",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-22"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:33:33"
+}

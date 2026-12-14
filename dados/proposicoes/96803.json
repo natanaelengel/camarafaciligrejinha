@@ -1,0 +1,86 @@
+{
+  "id": 96803,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96803",
+  "titulo": "IND 1073/2025 - Sugere ao Executivo providenciar a instalação de um bicicletário na ESF Acácias, no Bairro Figueira.",
+  "sigla": "IND",
+  "numero": 1073,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo providenciar a instalação de um bicicletário na ESF Acácias, no Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-10-07",
+  "ultima_movimentacao": "2025-10-31",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562309&md5=7346a3cbbda44781ede45ef84b56b028"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19023.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19149.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-07",
+      "texto": "Cadastrado no Sistema em: 07/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562309&md5=7346a3cbbda44781ede45ef84b56b028"
+      ]
+    },
+    {
+      "data": "2025-10-13",
+      "texto": "Protocolado em: 13/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-13",
+      "texto": "Apreciação em Plenário em: 14/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19023.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-31",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19149.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:42:39"
+}

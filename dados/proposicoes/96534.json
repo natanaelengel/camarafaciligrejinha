@@ -1,0 +1,86 @@
+{
+  "id": 96534,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96534",
+  "titulo": "IND 868/2025 - Sugere ao Executivo instalar câmeras de monitoramento nas salas de aula das EMEIs e EMEFs do município.",
+  "sigla": "IND",
+  "numero": 868,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo instalar câmeras de monitoramento nas salas de aula das EMEIs e EMEFs do município.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-08-20",
+  "ultima_movimentacao": "2025-09-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560831&md5=d98a60a8bbdde028b98195d0d23fa4db"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18472.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18676.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-20",
+      "texto": "Cadastrado no Sistema em: 20/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560831&md5=d98a60a8bbdde028b98195d0d23fa4db"
+      ]
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Protocolado em: 20/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-20",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18472.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18676.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:54:27"
+}

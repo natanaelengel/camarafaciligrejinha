@@ -1,0 +1,65 @@
+{
+  "id": 98643,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98643",
+  "titulo": "PDP 1157/2026 - Solicita ao Executivo patrolamento e manutenção na Rua dos Renck, próximo ao entroncamento com a Estrada Eduvino Frederico Werb.",
+  "sigla": "PDP",
+  "numero": 1157,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo patrolamento e manutenção na Rua dos Renck, próximo ao entroncamento com a Estrada Eduvino Frederico Werb.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-12-07",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22503.jpeg"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-07",
+      "texto": "Cadastrado no Sistema em: 07/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573465&md5=4794130aa5fbeb2abdf93be411d76c22",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22503.jpeg"
+      ]
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Protocolado em: 07/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-07",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-12-09",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:20:13"
+}

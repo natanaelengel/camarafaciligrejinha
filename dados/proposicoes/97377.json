@@ -1,0 +1,87 @@
+{
+  "id": 97377,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97377",
+  "titulo": "PDP 228/2026 - Solicita ao Executivo operação tapa-buracos na Rua Lili Kunst, Bairro Centro.",
+  "sigla": "PDP",
+  "numero": 228,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo operação tapa-buracos na Rua Lili Kunst, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-02-20",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19929.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19957.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20363.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-20",
+      "texto": "Cadastrado no Sistema em: 20/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565708&md5=e81ceeee30088fd5d63c4a91f548163f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19929.jpeg"
+      ]
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Protocolado em: 20/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19957.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20363.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:16:25"
+}

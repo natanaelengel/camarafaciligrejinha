@@ -1,0 +1,86 @@
+{
+  "id": 97433,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97433",
+  "titulo": "PDP 274/2026 - Solicita ao Executivo a roçada do terreno onde será construído o CEMAE, localizado no Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 274,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a roçada do terreno onde será construído o CEMAE, localizado no Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-03-06",
+  "ultima_movimentacao": "2026-03-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566241&md5=ec0fb707d02cd58dd82fbceca527ab23"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20212.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20271.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-06",
+      "texto": "Cadastrado no Sistema em: 06/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566241&md5=ec0fb707d02cd58dd82fbceca527ab23"
+      ]
+    },
+    {
+      "data": "2026-03-06",
+      "texto": "Protocolado em: 06/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-06",
+      "texto": "Apreciação em Plenário em: 10/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20212.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20271.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:13:51"
+}

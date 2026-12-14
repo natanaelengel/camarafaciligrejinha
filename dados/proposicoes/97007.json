@@ -1,0 +1,93 @@
+{
+  "id": 97007,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97007",
+  "titulo": "VTT 006/2025 - Veto 006 ao Substitutivo 013 do PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "sigla": "VTT",
+  "numero": 6,
+  "ano": 2025,
+  "ementa": "Veto 006 ao Substitutivo 013 do PLL 045/25, que Veda a nomeação para cargo em comissão de pessoas que tenham sido condenadas por crimes contra a dignidade sexual de crianças e adolescentes, conforme previsto no Projeto de Lei Federal nº 6.477/2019 e legislação correlata, no âmbito do Município de Igrejinha, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Veto (VTT)",
+  "inicio_tramitacao": "2025-12-03",
+  "ultima_movimentacao": "2026-02-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19412.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19907.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-03",
+      "texto": "Cadastrado no Sistema em: 03/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19412.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Protocolado em: 03/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-02-18",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565562&md5=bbeae525477937a60e9bfbebc989f7a3",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19907.docx"
+      ]
+    },
+    {
+      "data": "2026-02-18",
+      "texto": "Apreciação em Plenário em: 18/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-23",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Veto Acatado por 6X2",
+      "links": []
+    }
+  ],
+  "situacao": "vetada",
+  "situacao_texto": "Veto Acatado por 6X2",
+  "situacao_data": "2026-02-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": "6x2",
+  "datas_plenario": [
+    "2025-12-09",
+    "2026-02-18",
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:33:34"
+}

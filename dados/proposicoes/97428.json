@@ -1,0 +1,86 @@
+{
+  "id": 97428,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97428",
+  "titulo": "PDP 268/2026 - Solicita ao Executivo a instalação de um quebra-molas na Rua Anita Garibaldi, no Bairro Garibaldi, nas proximidades da escola.",
+  "sigla": "PDP",
+  "numero": 268,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a instalação de um quebra-molas na Rua Anita Garibaldi, no Bairro Garibaldi, nas proximidades da escola.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-03-04",
+  "ultima_movimentacao": "2026-03-16",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566092&md5=f831a1c274d30bfa4514890c439ead47"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20216.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20275.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-04",
+      "texto": "Cadastrado no Sistema em: 04/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566092&md5=f831a1c274d30bfa4514890c439ead47"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Protocolado em: 05/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Apreciação em Plenário em: 10/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20216.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-16",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20275.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:14:06"
+}

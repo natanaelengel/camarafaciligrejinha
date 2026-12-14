@@ -1,0 +1,86 @@
+{
+  "id": 98413,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98413",
+  "titulo": "IND 980/2026 - Sugere ao Executivo a instalação de uma boca de lobo no início da Rua Carlito Rudy Sohne, Bairro Bom Pastor.",
+  "sigla": "IND",
+  "numero": 980,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo a instalação de uma boca de lobo no início da Rua Carlito Rudy Sohne, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-10-07",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572061&md5=43a70df8d1acee3a2d4fa98fdbd752e7"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22086.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22284.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-07",
+      "texto": "Cadastrado no Sistema em: 07/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572061&md5=43a70df8d1acee3a2d4fa98fdbd752e7"
+      ]
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Protocolado em: 09/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Apreciação em Plenário em: 13/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22086.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22284.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-14",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:30:22"
+}

@@ -1,0 +1,69 @@
+{
+  "id": 95593,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95593",
+  "titulo": "VC 150/2025 - Pelo Dia Internacional da Mulher.",
+  "sigla": "VC",
+  "numero": 150,
+  "ano": 2025,
+  "ementa": "Pelo Dia Internacional da Mulher.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-03-06",
+  "ultima_movimentacao": "2025-03-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555473&md5=c9638561f4bc407577e4b388dcbbb065"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-06",
+      "texto": "Cadastrado no Sistema em: 06/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555473&md5=c9638561f4bc407577e4b388dcbbb065"
+      ]
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Protocolado em: 06/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Apreciação em Plenário em: 10/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:36:28"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97529,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97529",
+  "titulo": "REQ 336/2026 - Requer envio de ofício ao COMTRA, solicitando a instalação de um quebra-molas ou redutor de velocidade na Estrada Belmiro Wallauer, próximo à entrada da Associação Atlética Barril.",
+  "sigla": "REQ",
+  "numero": 336,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a instalação de um quebra-molas ou redutor de velocidade na Estrada Belmiro Wallauer, próximo à entrada da Associação Atlética Barril.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-03-30",
+  "ultima_movimentacao": "2026-04-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566844&md5=2fe021cee0820ea7078200bbbfe00aa7"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20433.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-30",
+      "texto": "Cadastrado no Sistema em: 30/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566844&md5=2fe021cee0820ea7078200bbbfe00aa7"
+      ]
+    },
+    {
+      "data": "2026-03-30",
+      "texto": "Protocolado em: 30/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-30",
+      "texto": "Apreciação em Plenário em: 31/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-01",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-02",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20433.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-01",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-31"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:09:40"
+}

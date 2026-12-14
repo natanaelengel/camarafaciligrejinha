@@ -1,0 +1,92 @@
+{
+  "id": 97376,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97376",
+  "titulo": "IND 226/2026 - Sugerem ao Executivo realizar a pavimentação de toda a extensão da Rua Osvaldo Schimitt, Bairro Invernada.",
+  "sigla": "IND",
+  "numero": 226,
+  "ano": 2026,
+  "ementa": "Sugerem ao Executivo realizar a pavimentação de toda a extensão da Rua Osvaldo Schimitt, Bairro Invernada.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-02-20",
+  "ultima_movimentacao": "2026-03-26",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565707&md5=ddb3e62cc8524f9bfcd0cc76172fcd25"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19958.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20364.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-20",
+      "texto": "Cadastrado no Sistema em: 20/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565707&md5=ddb3e62cc8524f9bfcd0cc76172fcd25"
+      ]
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Protocolado em: 20/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-20",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-02-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19958.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20364.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-02-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:16:28"
+}

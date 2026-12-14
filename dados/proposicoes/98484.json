@@ -1,0 +1,104 @@
+{
+  "id": 98484,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98484",
+  "titulo": "PL 063/2026 - Orça a Receita e fixa a Despesa do Município de Igrejinha, através da Lei Orçamentária Anual (LOA) para o exercício de 2027.",
+  "sigla": "PL",
+  "numero": 63,
+  "ano": 2026,
+  "ementa": "Orça a Receita e fixa a Despesa do Município de Igrejinha, através da Lei Orçamentária Anual (LOA) para o exercício de 2027.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-10-30",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22196.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22507.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_orcamento_financas_e_contas_publicas&url=uploads/22508.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-30",
+      "texto": "Cadastrado no Sistema em: 30/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22196.pdf"
+      ]
+    },
+    {
+      "data": "2026-10-30",
+      "texto": "Protocolado em: 30/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-30",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573505&md5=364aca188e560a5db3da1da8beb2d1ea",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22507.docx"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Encaminhado à Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": []
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Parecer da Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573507&md5=c912a51c3d15b01f88e5656f562f962b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22508.docx"
+      ]
+    },
+    {
+      "data": "2026-12-08",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-09",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-03",
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:27:08"
+}

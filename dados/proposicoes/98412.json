@@ -1,0 +1,86 @@
+{
+  "id": 98412,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98412",
+  "titulo": "PDP 978/2026 - Solicita ao Executivo o serviço de tapa-buraco em toda a extensão da Rua Elvira Sohne, Bairro Saibreira II.",
+  "sigla": "PDP",
+  "numero": 978,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o serviço de tapa-buraco em toda a extensão da Rua Elvira Sohne, Bairro Saibreira II.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-07",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572060&md5=4493c19e2538966d998561ff8fc14c3b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22087.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22285.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-07",
+      "texto": "Cadastrado no Sistema em: 07/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572060&md5=4493c19e2538966d998561ff8fc14c3b"
+      ]
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Protocolado em: 09/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Apreciação em Plenário em: 13/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22087.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22285.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-14",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:30:25"
+}

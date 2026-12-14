@@ -1,0 +1,86 @@
+{
+  "id": 95875,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95875",
+  "titulo": "PDP 371/2025 - Solicita ao Executivo a instalação de mais postes de iluminação pública no Balneário do Rincão (Prainha do Juca), sito na Rua Rui Barbosa, Bairro Figueira.",
+  "sigla": "PDP",
+  "numero": 371,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a instalação de mais postes de iluminação pública no Balneário do Rincão (Prainha do Juca), sito na Rua Rui Barbosa, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-22",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557062&md5=d76311b68254cfa8e694b162e0487c20"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17341.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17487.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-22",
+      "texto": "Cadastrado no Sistema em: 22/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557062&md5=d76311b68254cfa8e694b162e0487c20"
+      ]
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Protocolado em: 23/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17341.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17487.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:55"
+}

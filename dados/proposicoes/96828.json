@@ -1,0 +1,75 @@
+{
+  "id": 96828,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96828",
+  "titulo": "REQ 1077/2025 - Requer envio de ofício a EGR, solicitando a pintura e sinalização das lombadas elevadas ao longo da ERS-115, no trecho entre os municípios de Igrejinha e Taquara.",
+  "sigla": "REQ",
+  "numero": 1077,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a EGR, solicitando a pintura e sinalização das lombadas elevadas ao longo da ERS-115, no trecho entre os municípios de Igrejinha e Taquara.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-10-15",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562550&md5=4aecc1328ba5afc1c6b843b7c74d2aac"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19062.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-15",
+      "texto": "Cadastrado no Sistema em: 15/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562550&md5=4aecc1328ba5afc1c6b843b7c74d2aac"
+      ]
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Protocolado em: 15/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Apreciação em Plenário em: 21/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19062.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-10-22",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:41:24"
+}

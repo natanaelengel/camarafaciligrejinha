@@ -1,0 +1,104 @@
+{
+ "ano": 2026,
+ "total_pago": 584099.88,
+ "total_empenhado": 633152.23,
+ "pagamentos_ate": "2026-03-28",
+ "meses_com_dados": [
+  1,
+  2,
+  3
+ ],
+ "por_grupo": {
+  "Salários dos servidores (com encargos)": 216153.0,
+  "Subsídios dos vereadores (com encargos)": 149320.89,
+  "Manutenção, reformas e limpeza": 125342.9,
+  "Comunicação e publicidade": 19102.11,
+  "Equipamentos e móveis": 38277.38,
+  "Materiais de consumo": 3529.73,
+  "Diárias e passagens": 15798.67,
+  "Contas de luz, água e telefone": 5486.49,
+  "Homenagens e festividades": 302.82,
+  "Indenizações e restituições": 432.48,
+  "Serviços técnicos e outros": 10353.41
+ },
+ "por_mes": {
+  "1": 105134.08,
+  "2": 280565.79,
+  "3": 198400.01
+ },
+ "por_grupo_mes": {
+  "Contas de luz, água e telefone": {
+   "1": 350.06,
+   "2": 2735.96,
+   "3": 2400.47
+  },
+  "Salários dos servidores (com encargos)": {
+   "1": 49326.68,
+   "2": 81071.11,
+   "3": 85755.21
+  },
+  "Manutenção, reformas e limpeza": {
+   "1": 5000.0,
+   "2": 116080.6,
+   "3": 4262.3
+  },
+  "Subsídios dos vereadores (com encargos)": {
+   "1": 43661.08,
+   "2": 52829.91,
+   "3": 52829.9
+  },
+  "Diárias e passagens": {
+   "1": 6796.26,
+   "2": 11868.75,
+   "3": -2866.34
+  },
+  "Comunicação e publicidade": {
+   "2": 9275.25,
+   "3": 9826.86
+  },
+  "Materiais de consumo": {
+   "2": 1729.28,
+   "3": 1800.45
+  },
+  "Serviços técnicos e outros": {
+   "2": 4406.63,
+   "3": 5946.78
+  },
+  "Indenizações e restituições": {
+   "2": 265.48,
+   "3": 167.0
+  },
+  "Homenagens e festividades": {
+   "2": 302.82
+  },
+  "Equipamentos e móveis": {
+   "3": 38277.38
+  }
+ },
+ "por_rubrica": {
+  "3.1.90.11 | Vencimentos e vantagens fixas - servidores": 189667.96,
+  "3.1.90.11 | Subsidios": 130983.24,
+  "3.3.90.39 | Manutencao e conservacao de bens imoveis": 116077.6,
+  "4.4.90.52 | Aparelhos e utensilios domesticos": 38277.38,
+  "3.3.90.39 | Serviços de comunicação em geral": 19102.11,
+  "3.1.90.13 | INSS - agentes politicos": 18337.65,
+  "3.1.91.13 | Contribuicoes previdenciarias - RPPS - pessoal ativo - plano financeiro": 14044.12,
+  "3.1.90.13 | INSS - servidores": 12440.92,
+  "3.3.90.14 | Diarias no pais": 9002.41,
+  "3.3.90.33 | Passagens para o pais": 6796.26,
+  "3.3.90.39 | Limpeza e conservacao": 5419.3,
+  "3.3.90.39 | Serviços de estagiarios": 4459.08,
+  "3.3.90.39 | Serviços de energia elétrica": 4446.54,
+  "3.3.90.39 | Manutenção e conservação de máquinas e equipamentos": 3846.0,
+  "3.3.90.30 | Outros materiais de consumo": 3404.14,
+  "3.3.90.36 | Servicos tecnicos profissionais": 3144.87,
+  "3.3.90.39 | Servicos tecnicos profissionais": 2749.46,
+  "3.3.90.39 | Serviços de água e esgoto": 714.14,
+  "3.3.90.93 | Restituicoes de despesas eventuais com alimentacao": 432.48,
+  "3.3.90.39 | Servicos de telecomunicacoes": 325.81,
+  "3.3.90.30 | Material para festividades e homenagens": 302.82,
+  "3.3.90.30 | Combustíveis e lubrificantes automotivos": 125.59
+ },
+ "fonte": "https://dados.tce.rs.gov.br/dados/municipal/empenhos/2026/50001.csv.zip",
+ "atualizado_no_tce": "Sun, 06 Dec 2026 09:45:33 GMT"
+}

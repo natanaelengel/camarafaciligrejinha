@@ -1,0 +1,75 @@
+{
+  "id": 95629,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95629",
+  "titulo": "VC 181/2025 - Ao Super Kraus Redefort, pela reinauguração de sua unidade no Bairro XV de Novembro, realizada no dia 11 de março de 2025.",
+  "sigla": "VC",
+  "numero": 181,
+  "ano": 2025,
+  "ementa": "Ao Super Kraus Redefort, pela reinauguração de sua unidade no Bairro XV de Novembro, realizada no dia 11 de março de 2025.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-03-11",
+  "ultima_movimentacao": "2025-03-18",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555641&md5=4388686e956a7b71f3af42037378be51"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16861.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-11",
+      "texto": "Cadastrado no Sistema em: 11/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555641&md5=4388686e956a7b71f3af42037378be51"
+      ]
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Protocolado em: 13/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16861.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-18",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:34:50"
+}

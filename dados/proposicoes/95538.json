@@ -1,0 +1,75 @@
+{
+  "id": 95538,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95538",
+  "titulo": "REQ 111/2025 - Requer envio de ofício ao COMTRA, solicitando uma placa de sinalização de limite de velocidade na Rua Porto Alegre, Loteamento Moinhos de Vento.",
+  "sigla": "REQ",
+  "numero": 111,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando uma placa de sinalização de limite de velocidade na Rua Porto Alegre, Loteamento Moinhos de Vento.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-02-03",
+  "ultima_movimentacao": "2025-03-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555175&md5=1ab582d634c88a87d8d522427f0b69e2"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16743.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-02-03",
+      "texto": "Cadastrado no Sistema em: 03/02/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555175&md5=1ab582d634c88a87d8d522427f0b69e2"
+      ]
+    },
+    {
+      "data": "2025-02-05",
+      "texto": "Protocolado em: 05/02/2025",
+      "links": []
+    },
+    {
+      "data": "2025-02-05",
+      "texto": "Apreciação em Plenário em: 05/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-03-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16743.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-06",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:39:00"
+}

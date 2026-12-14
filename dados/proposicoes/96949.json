@@ -1,0 +1,86 @@
+{
+  "id": 96949,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96949",
+  "titulo": "PDP 1167/2025 - Solicita ao Executivo que providencie a limpeza na saída do Bairro Lajeadinho para a ERS-020.",
+  "sigla": "PDP",
+  "numero": 1167,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a limpeza na saída do Bairro Lajeadinho para a ERS-020.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-11-13",
+  "ultima_movimentacao": "2025-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563276&md5=bcab062d6c1ba6b72533d54a14125a25"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19339.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19470.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-13",
+      "texto": "Cadastrado no Sistema em: 13/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563276&md5=bcab062d6c1ba6b72533d54a14125a25"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19339.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19470.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-11-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:36:15"
+}

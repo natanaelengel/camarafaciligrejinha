@@ -1,0 +1,64 @@
+{
+  "id": 95502,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95502",
+  "titulo": "REQ 084/2025 - Solicita à Mesa Diretora, a concessão de um espaço na reunião ordinária do dia 27 de janeiro, a fim de que seja feito um convite formal à EMATER, para que tenha a oportunidade de apresentar o seu relatório anual de atividades.",
+  "sigla": "REQ",
+  "numero": 84,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora, a concessão de um espaço na reunião ordinária do dia 27 de janeiro, a fim de que seja feito um convite formal à EMATER, para que tenha a oportunidade de apresentar o seu relatório anual de atividades.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-23",
+  "ultima_movimentacao": "2025-01-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554969&md5=d4088db6aa87d49313fa413e411d05d3"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-23",
+      "texto": "Cadastrado no Sistema em: 23/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554969&md5=d4088db6aa87d49313fa413e411d05d3"
+      ]
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Protocolado em: 24/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-24",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-28",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-28",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:40:42"
+}

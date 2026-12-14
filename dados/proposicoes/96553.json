@@ -1,0 +1,86 @@
+{
+  "id": 96553,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96553",
+  "titulo": "PDP 892/2025 - Solicita ao Executivo a manutenção das luminárias nas praças do Loteamento Müller e Werres, no Bairro Moinho.",
+  "sigla": "PDP",
+  "numero": 892,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a manutenção das luminárias nas praças do Loteamento Müller e Werres, no Bairro Moinho.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-08-22",
+  "ultima_movimentacao": "2025-09-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560928&md5=89f341c476aadf2c7362a2d18e40ef7d"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18456.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18664.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-22",
+      "texto": "Cadastrado no Sistema em: 22/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560928&md5=89f341c476aadf2c7362a2d18e40ef7d"
+      ]
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Protocolado em: 22/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-22",
+      "texto": "Apreciação em Plenário em: 25/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-26",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-27",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18456.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18664.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-26",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-25"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:53:34"
+}

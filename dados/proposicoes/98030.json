@@ -1,0 +1,77 @@
+{
+  "id": 98030,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98030",
+  "titulo": "REQ 682/2026 - Solicitam envio de ofício ao COMTRA, sugerindo que estudem a possibilidade de ampliar a largura da Rua Alziro Bischoff, que liga os Bairros Saibreira I e II.",
+  "sigla": "REQ",
+  "numero": 682,
+  "ano": 2026,
+  "ementa": "Solicitam envio de ofício ao COMTRA, sugerindo que estudem a possibilidade de ampliar a largura da Rua Alziro Bischoff, que liga os Bairros Saibreira I e II.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-07-17",
+  "ultima_movimentacao": "2026-07-22",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21317.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-17",
+      "texto": "Cadastrado no Sistema em: 17/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569751&md5=a976e8750137abb86b46af95805cb390",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21317.docx"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Retirado via Ofício: plenário por Neimar Parreira",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofício: plenário por Neimar Parreira",
+  "situacao_data": "2026-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:48:00"
+}

@@ -1,0 +1,87 @@
+{
+  "id": 96088,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96088",
+  "titulo": "PINF 534/2025 - Questiona ao Executivo se na Área de Recreação, Matrícula 18.467, ao lado da Rua Célia Celma Roos, será realizada alguma obra ou melhoria, como por exemplo, uma área de lazer para os moradores locais.",
+  "sigla": "PINF",
+  "numero": 534,
+  "ano": 2025,
+  "ementa": "Questiona ao Executivo se na Área de Recreação, Matrícula 18.467, ao lado da Rua Célia Celma Roos, será realizada alguma obra ou melhoria, como por exemplo, uma área de lazer para os moradores locais.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-06-06",
+  "ultima_movimentacao": "2025-06-27",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17641.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17664.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17834.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-06",
+      "texto": "Cadastrado no Sistema em: 06/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558302&md5=fec80318d7524746369fb9f951ebc1ce",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17641.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Protocolado em: 06/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-06",
+      "texto": "Apreciação em Plenário em: 09/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-06-11",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17664.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17834.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-06-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:14:29"
+}

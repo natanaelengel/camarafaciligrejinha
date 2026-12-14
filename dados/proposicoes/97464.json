@@ -1,0 +1,134 @@
+{
+  "id": 97464,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97464",
+  "titulo": "PV 018/2026 - Institui o ‘Dia Municipal de Luta pelo Fim da Violência contra a Mulher’ no âmbito do Município de Igrejinha.",
+  "sigla": "PV",
+  "numero": 18,
+  "ano": 2026,
+  "ementa": "Institui o ‘Dia Municipal de Luta pelo Fim da Violência contra a Mulher’ no âmbito do Município de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-03-11",
+  "ultima_movimentacao": "2026-06-10",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20194.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/21009.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/21011.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/21012.doc"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-11",
+      "texto": "Cadastrado no Sistema em: 11/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566380&md5=de577ab07c5e0d0cd20761268e437533",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20194.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Protocolado em: 11/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Apreciação em Plenário em: 17/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-20",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-05-15",
+      "texto": "Propõe Substitutivo ao Projeto por Ver.ª Neidi Ione Roos Zeni em: 15/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97791"
+      ]
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568850&md5=ff30751ba1befc65c938be26ce9388a7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21009.docx"
+      ]
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Encaminhado à",
+      "links": []
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21011.docx"
+      ]
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568856&md5=7983ad3bf8a17c58313b355fd7a5a079",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21012.doc"
+      ]
+    },
+    {
+      "data": "2026-06-09",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Prejudicado por Aprovação do Substitutivo 001",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-17",
+    "2026-03-24",
+    "2026-06-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:12:33"
+}

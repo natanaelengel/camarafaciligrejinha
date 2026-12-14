@@ -1,0 +1,82 @@
+{
+  "id": 95951,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95951",
+  "titulo": "REQ 430/2025 - Solicitam envio de ofício ao COMTRA, requerendo que seja estudada a possibilidade de organizar e sinalizar, com placas ou faixas demarcadas, áreas de estacionamento na lateral da Praça Dona Luíza, onde se realiza a feira do produtor rural, destinadas tanto aos produtores quanto aos compradores, durante os horários de funcionamento da feira.",
+  "sigla": "REQ",
+  "numero": 430,
+  "ano": 2025,
+  "ementa": "Solicitam envio de ofício ao COMTRA, requerendo que seja estudada a possibilidade de organizar e sinalizar, com placas ou faixas demarcadas, áreas de estacionamento na lateral da Praça Dona Luíza, onde se realiza a feira do produtor rural, destinadas tanto aos produtores quanto aos compradores, durante os horários de funcionamento da feira.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-05-07",
+  "ultima_movimentacao": "2025-05-13",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17416.jpg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17452.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-07",
+      "texto": "Cadastrado no Sistema em: 07/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557562&md5=2aba6a7cb84ea272290087ea0685aed8",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17416.jpg"
+      ]
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Protocolado em: 07/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-07",
+      "texto": "Apreciação em Plenário em: 12/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-05-13",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17452.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:20:35"
+}

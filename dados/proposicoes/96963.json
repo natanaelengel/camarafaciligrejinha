@@ -1,0 +1,131 @@
+{
+  "id": 96963,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96963",
+  "titulo": "PL 085/2025 - Estabelece os componentes municipais do Sistema Nacional de Segurança Alimentar e Nutricional – SISAN, criado pela Lei Federal nº 11.346, de 15 de setembro de 2006.",
+  "sigla": "PL",
+  "numero": 85,
+  "ano": 2025,
+  "ementa": "Estabelece os componentes municipais do Sistema Nacional de Segurança Alimentar e Nutricional – SISAN, criado pela Lei Federal nº 11.346, de 15 de setembro de 2006.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-11-17",
+  "ultima_movimentacao": "2026-02-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19308.pdf"
+    },
+    {
+      "nome": "Documento Anexado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=documento_anexado&url=uploads/19414.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/19479.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19480.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19522.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/19698.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-17",
+      "texto": "Cadastrado no Sistema em: 17/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19308.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Protocolado em: 17/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-17",
+      "texto": "Apreciação em Plenário em: 19/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-24",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Documento Anexado",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19414.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563921&md5=7885895165ccbfffe2aa37a5bec71563",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19479.docx"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19480.docx"
+      ]
+    },
+    {
+      "data": "2025-12-09",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-11",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19522.pdf"
+      ]
+    },
+    {
+      "data": "2026-02-05",
+      "texto": "Sancionado em: 11/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19698.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 11/12/2025",
+  "situacao_data": "2026-02-05",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-19",
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:36"
+}

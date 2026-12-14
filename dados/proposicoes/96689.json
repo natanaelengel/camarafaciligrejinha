@@ -1,0 +1,87 @@
+{
+  "id": 96689,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96689",
+  "titulo": "PDP 983/2025 - Solicita ao Executivo que cumpra o que está disposto na legislação municipal acerca do Saneamento Básico e regularize situações de esgoto a céu aberto nos Bairros Bom Pastor, Saibreira e Garibaldi.",
+  "sigla": "PDP",
+  "numero": 983,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que cumpra o que está disposto na legislação municipal acerca do Saneamento Básico e regularize situações de esgoto a céu aberto nos Bairros Bom Pastor, Saibreira e Garibaldi.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-15",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18656.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18716.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18907.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-15",
+      "texto": "Cadastrado no Sistema em: 15/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561637&md5=cf185f5b4a9c38a5d6dc4e5f1fcc9030",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18656.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Protocolado em: 15/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-15",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18716.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18907.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:47:43"
+}

@@ -1,0 +1,70 @@
+{
+  "id": 95491,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95491",
+  "titulo": "PL 014/2025 - Autoriza o Poder Executivo a instituir a Gratificação mensal por assiduidade aos professores e educadores multimeios da Rede Municipal de Ensino de Igrejinha.",
+  "sigla": "PL",
+  "numero": 14,
+  "ano": 2025,
+  "ementa": "Autoriza o Poder Executivo a instituir a Gratificação mensal por assiduidade aos professores e educadores multimeios da Rede Municipal de Ensino de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-01-21",
+  "ultima_movimentacao": "2025-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/16515.pdf"
+    },
+    {
+      "nome": "Retirado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=retirado&url=uploads/16581.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-21",
+      "texto": "Cadastrado no Sistema em: 21/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16515.pdf"
+      ]
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Protocolado em: 21/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-21",
+      "texto": "Apreciação em Plenário em: 27/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-27",
+      "texto": "Retirado via Ofícios: Of. 009/25 e Of. 009/25 por executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16581.pdf"
+      ]
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Of. 009/25 e Of. 009/25 por executivo",
+  "situacao_data": "2025-01-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-27"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:41:16"
+}

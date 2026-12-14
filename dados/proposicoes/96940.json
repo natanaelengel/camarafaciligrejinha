@@ -1,0 +1,70 @@
+{
+  "id": 96940,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96940",
+  "titulo": "EM 041/2025 - Emenda Modificativa 041 ao PLC 003/25, que Inclui dispositivo na Lei Complementar nº 001, de 27 de março de 2018, que “Institui o Novo Código de Posturas e revoga a Lei nº 195, de 01 de dezembro de 1971”.",
+  "sigla": "EM",
+  "numero": 41,
+  "ano": 2025,
+  "ementa": "Emenda Modificativa 041 ao PLC 003/25, que Inclui dispositivo na Lei Complementar nº 001, de 27 de março de 2018, que “Institui o Novo Código de Posturas e revoga a Lei nº 195, de 01 de dezembro de 1971”.",
+  "autores": [
+    {
+      "nome": "Comissão de Constituição e Justiça",
+      "partido": null,
+      "tipo": "comissao",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-11-11",
+  "ultima_movimentacao": "2025-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563172&md5=9d739e7b44204a7375e3bf554d423132"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-11",
+      "texto": "Cadastrado no Sistema em: 11/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563172&md5=9d739e7b44204a7375e3bf554d423132"
+      ]
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Protocolado em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-11",
+      "texto": "Apreciação em Plenário em: 11/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-12",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-12",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-11"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:55:07"
+}

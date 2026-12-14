@@ -1,0 +1,64 @@
+{
+  "id": 98475,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98475",
+  "titulo": "REQ 1028/2026 - Solicita que seja realizada Sessão Solene alusiva aos 50 anos da Empresa Calçados Quintin Ltda, no dia 23 de fevereiro do ano de 2027.",
+  "sigla": "REQ",
+  "numero": 1028,
+  "ano": 2026,
+  "ementa": "Solicita que seja realizada Sessão Solene alusiva aos 50 anos da Empresa Calçados Quintin Ltda, no dia 23 de fevereiro do ano de 2027.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-10-29",
+  "ultima_movimentacao": "2026-11-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572487&md5=866a45da60e3a033c219e0a1e7039c2a"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-29",
+      "texto": "Cadastrado no Sistema em: 29/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572487&md5=866a45da60e3a033c219e0a1e7039c2a"
+      ]
+    },
+    {
+      "data": "2026-10-29",
+      "texto": "Protocolado em: 29/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-29",
+      "texto": "Apreciação em Plenário em: 03/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-04",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-04",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:27:29"
+}

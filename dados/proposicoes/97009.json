@@ -1,0 +1,64 @@
+{
+  "id": 97009,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97009",
+  "titulo": "REQ 1201/2025 - Solicita a retirada do Projeto de Resolução nº 010/25, bem como dos Projetos de Lei do Legislativo nºs 056 e 057/25.",
+  "sigla": "REQ",
+  "numero": 1201,
+  "ano": 2025,
+  "ementa": "Solicita a retirada do Projeto de Resolução nº 010/25, bem como dos Projetos de Lei do Legislativo nºs 056 e 057/25.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-12-03",
+  "ultima_movimentacao": "2025-12-10",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563762&md5=60a28d4d9f1987c858f32e72ece90c0e"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-12-03",
+      "texto": "Cadastrado no Sistema em: 03/12/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563762&md5=60a28d4d9f1987c858f32e72ece90c0e"
+      ]
+    },
+    {
+      "data": "2025-12-04",
+      "texto": "Protocolado em: 04/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-04",
+      "texto": "Apreciação em Plenário em: 09/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-10",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-09"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:33:28"
+}

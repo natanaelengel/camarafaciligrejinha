@@ -1,0 +1,86 @@
+{
+  "id": 96667,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96667",
+  "titulo": "PDP 967/2025 - Solicita ao Executivo a colocação de uma tampa no bueiro localizado na Rua Anselmo Waldemar Linden, em frente ao número 186.",
+  "sigla": "PDP",
+  "numero": 967,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a colocação de uma tampa no bueiro localizado na Rua Anselmo Waldemar Linden, em frente ao número 186.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-12",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561596&md5=b9933a567a3a6e5905366f4859134003"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18730.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18914.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-12",
+      "texto": "Cadastrado no Sistema em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561596&md5=b9933a567a3a6e5905366f4859134003"
+      ]
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Protocolado em: 12/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18730.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18914.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:47"
+}

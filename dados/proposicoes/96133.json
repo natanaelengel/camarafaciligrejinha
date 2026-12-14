@@ -1,0 +1,75 @@
+{
+  "id": 96133,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96133",
+  "titulo": "VC 567/2025 - A APAE, pelo extraordinário resultado alcançado na 20ª Feijoada Beneficente do dia 07 de junho.",
+  "sigla": "VC",
+  "numero": 567,
+  "ano": 2025,
+  "ementa": "A APAE, pelo extraordinário resultado alcançado na 20ª Feijoada Beneficente do dia 07 de junho.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-06-16",
+  "ultima_movimentacao": "2025-06-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558537&md5=36db591067928086d5adc392db79f9ec"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17816.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558537&md5=36db591067928086d5adc392db79f9ec"
+      ]
+    },
+    {
+      "data": "2025-06-16",
+      "texto": "Protocolado em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17816.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:31"
+}

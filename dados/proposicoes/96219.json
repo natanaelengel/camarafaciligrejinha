@@ -1,0 +1,86 @@
+{
+  "id": 96219,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96219",
+  "titulo": "PDP 638/2025 - Solicita ao Executivo limpeza e desobstrução da boca de lobo localizada na esquina das Ruas Theobaldo Guilherme Lanz e Centenário, no Bairro Morada Verde.",
+  "sigla": "PDP",
+  "numero": 638,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo limpeza e desobstrução da boca de lobo localizada na esquina das Ruas Theobaldo Guilherme Lanz e Centenário, no Bairro Morada Verde.",
+  "autores": [
+    {
+      "nome": "Bancada do PSB",
+      "partido": "PSB",
+      "tipo": "bancada",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-06-30",
+  "ultima_movimentacao": "2025-07-28",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558993&md5=bc722e6bf053f24dc650b32b9a168795"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17939.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18163.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-30",
+      "texto": "Cadastrado no Sistema em: 30/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558993&md5=bc722e6bf053f24dc650b32b9a168795"
+      ]
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Protocolado em: 03/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-03",
+      "texto": "Apreciação em Plenário em: 07/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-08",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17939.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18163.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:08:46"
+}

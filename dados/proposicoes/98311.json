@@ -1,0 +1,76 @@
+{
+  "id": 98311,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98311",
+  "titulo": "REQ 890/2026 - Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente e a RGE, solicitando que sejam adotadas as providências necessárias quanto a um poste que se encontra com grande inclinação na Estrada de Nova Aurora, próximo à propriedade do Senhor Adriano Hagg.",
+  "sigla": "REQ",
+  "numero": 890,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à Secretaria de Planejamento e Meio Ambiente e a RGE, solicitando que sejam adotadas as providências necessárias quanto a um poste que se encontra com grande inclinação na Estrada de Nova Aurora, próximo à propriedade do Senhor Adriano Hagg.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-09-14",
+  "ultima_movimentacao": "2026-09-18",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21822.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21865.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-14",
+      "texto": "Cadastrado no Sistema em: 14/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571410&md5=86a17dded8a050a56bea254ba46a0115",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21822.jpeg"
+      ]
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Protocolado em: 14/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-14",
+      "texto": "Apreciação em Plenário em: 15/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-16",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-18",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21865.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-16",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:35:04"
+}

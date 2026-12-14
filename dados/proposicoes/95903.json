@@ -1,0 +1,75 @@
+{
+  "id": 95903,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95903",
+  "titulo": "REQ 391/2025 - Solicita envio de ofício ao COMTRA, para que estudem a possibilidade de instalar um quebra-molas na Rua Werner Lindolfo Reinheimer, próximo ao número 340, Bairro Figueira.",
+  "sigla": "REQ",
+  "numero": 391,
+  "ano": 2025,
+  "ementa": "Solicita envio de ofício ao COMTRA, para que estudem a possibilidade de instalar um quebra-molas na Rua Werner Lindolfo Reinheimer, próximo ao número 340, Bairro Figueira.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-25",
+  "ultima_movimentacao": "2025-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557244&md5=9976eeb71c104dbf83cadb7b3e6bf3b7"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17322.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-25",
+      "texto": "Cadastrado no Sistema em: 25/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557244&md5=9976eeb71c104dbf83cadb7b3e6bf3b7"
+      ]
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Protocolado em: 25/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17322.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:22:45"
+}

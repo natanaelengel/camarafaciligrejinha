@@ -1,0 +1,86 @@
+{
+  "id": 95641,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95641",
+  "titulo": "IND 192/2025 - Sugere ao Executivo que estude a possibilidade de asfaltar a Rua Wili Flesh, no Bairro Viaduto.",
+  "sigla": "IND",
+  "numero": 192,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de asfaltar a Rua Wili Flesh, no Bairro Viaduto.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-03-13",
+  "ultima_movimentacao": "2025-04-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555770&md5=b53291db5ad23848fcfbb5b1930ec02c"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16850.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17048.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-13",
+      "texto": "Cadastrado no Sistema em: 13/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555770&md5=b53291db5ad23848fcfbb5b1930ec02c"
+      ]
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Protocolado em: 13/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16850.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17048.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-18",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:34:17"
+}

@@ -1,0 +1,86 @@
+{
+  "id": 95811,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95811",
+  "titulo": "IND 329/2025 - Sugere ao Executivo que estude a possibilidade de inscrever o projeto da Casa de Pedra (Steinhaus) no edital nº 2 de 2025 do Fundo para Reconstituição de Bens Lesados-FRBL, do Ministério Público.",
+  "sigla": "IND",
+  "numero": 329,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que estude a possibilidade de inscrever o projeto da Casa de Pedra (Steinhaus) no edital nº 2 de 2025 do Fundo para Reconstituição de Bens Lesados-FRBL, do Ministério Público.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-04-10",
+  "ultima_movimentacao": "2025-04-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556762&md5=671b741afd1571ff718dafb44e7ee097"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17174.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17363.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-10",
+      "texto": "Cadastrado no Sistema em: 10/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556762&md5=671b741afd1571ff718dafb44e7ee097"
+      ]
+    },
+    {
+      "data": "2025-04-10",
+      "texto": "Protocolado em: 10/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-10",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17174.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17363.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:26:40"
+}

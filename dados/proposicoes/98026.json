@@ -1,0 +1,75 @@
+{
+  "id": 98026,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98026",
+  "titulo": "VP 680/2026 - Aos familiares de Almiro Alziro Nantal, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 680,
+  "ano": 2026,
+  "ementa": "Aos familiares de Almiro Alziro Nantal, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-07-14",
+  "ultima_movimentacao": "2026-07-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569688&md5=03d48a7d3157fba12ed2335356862543"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21380.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-14",
+      "texto": "Cadastrado no Sistema em: 14/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569688&md5=03d48a7d3157fba12ed2335356862543"
+      ]
+    },
+    {
+      "data": "2026-07-17",
+      "texto": "Protocolado em: 17/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-17",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-07-23",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21380.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-07-22",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:48:12"
+}

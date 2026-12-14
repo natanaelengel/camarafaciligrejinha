@@ -1,0 +1,86 @@
+{
+  "id": 96982,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96982",
+  "titulo": "PDP 1193/2025 - Solicita ao Executivo que providencie a troca da lâmpada queimada na Rua Alberto Bahns, Bairro Invernada, na altura do nº 131.",
+  "sigla": "PDP",
+  "numero": 1193,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que providencie a troca da lâmpada queimada na Rua Alberto Bahns, Bairro Invernada, na altura do nº 131.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-11-27",
+  "ultima_movimentacao": "2026-01-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=563593&md5=1968c92410dcb2d29c49515b7111434b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/19426.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19652.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-27",
+      "texto": "Cadastrado no Sistema em: 27/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563593&md5=1968c92410dcb2d29c49515b7111434b"
+      ]
+    },
+    {
+      "data": "2025-12-01",
+      "texto": "Protocolado em: 01/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-01",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19426.pdf"
+      ]
+    },
+    {
+      "data": "2026-01-27",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19652.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-12-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:34:42"
+}

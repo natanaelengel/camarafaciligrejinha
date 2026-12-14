@@ -1,0 +1,87 @@
+{
+  "id": 96793,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96793",
+  "titulo": "PDP 1054/2025 - Solicita ao Executivo recapeamento asfáltico na Rua Jardelino Robinson, próximo ao nº 216.",
+  "sigla": "PDP",
+  "numero": 1054,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo recapeamento asfáltico na Rua Jardelino Robinson, próximo ao nº 216.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-10-06",
+  "ultima_movimentacao": "2025-10-30",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18881.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18955.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19120.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-06",
+      "texto": "Cadastrado no Sistema em: 06/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562262&md5=e0d8f46d90092cc654c46a8e0294c7d4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18881.jpeg"
+      ]
+    },
+    {
+      "data": "2025-10-06",
+      "texto": "Protocolado em: 06/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-06",
+      "texto": "Apreciação em Plenário em: 07/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18955.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19120.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-10-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:43:09"
+}

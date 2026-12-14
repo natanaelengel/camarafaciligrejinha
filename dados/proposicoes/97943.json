@@ -1,0 +1,99 @@
+{
+  "id": 97943,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97943",
+  "titulo": "PDP 626/2026 - Solicita ao Executivo reparos em um buraco originado pela Corsan na Avenida Prefeito Hugo Sperb, em frente ao número 60, Distrito Industrial, ou que notifique a concessionária para que realize a recomposição.",
+  "sigla": "PDP",
+  "numero": 626,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo reparos em um buraco originado pela Corsan na Avenida Prefeito Hugo Sperb, em frente ao número 60, Distrito Industrial, ou que notifique a concessionária para que realize a recomposição.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-06-29",
+  "ultima_movimentacao": "2026-07-21",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21147.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21181.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21335.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-29",
+      "texto": "Cadastrado no Sistema em: 29/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569222&md5=b515f7e9a52b14ea79d765f3bdada0a6",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21147.jpeg"
+      ]
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Protocolado em: 29/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-29",
+      "texto": "Apreciação em Plenário em: 30/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21181.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-21",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21335.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-30"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:51:43"
+}

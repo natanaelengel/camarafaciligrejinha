@@ -1,0 +1,86 @@
+{
+  "id": 96700,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96700",
+  "titulo": "PDP 989/2025 - Solicita ao Executivo que seja acionado o Setor de Zoonoses, a fim de realizar a captura e recolhimento de cães sem tutor que estão soltos nas proximidades da ponte que liga a Rua Jacob Kondorffer com a Avenida Albino Meinhardt.",
+  "sigla": "PDP",
+  "numero": 989,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que seja acionado o Setor de Zoonoses, a fim de realizar a captura e recolhimento de cães sem tutor que estão soltos nas proximidades da ponte que liga a Rua Jacob Kondorffer com a Avenida Albino Meinhardt.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-16",
+  "ultima_movimentacao": "2025-10-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561741&md5=cf6bd362a8ade80da035a47502df4582"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18799.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18893.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-16",
+      "texto": "Cadastrado no Sistema em: 16/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561741&md5=cf6bd362a8ade80da035a47502df4582"
+      ]
+    },
+    {
+      "data": "2025-09-19",
+      "texto": "Protocolado em: 19/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-19",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-24",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18799.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-06",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18893.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-24",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-23"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:47:18"
+}

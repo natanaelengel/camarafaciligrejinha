@@ -1,0 +1,126 @@
+{
+  "id": 96129,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96129",
+  "titulo": "PS 005/2025 - Substitutivo 005 ao PLL 025/25, que Inclui dispositivo na Lei Municipal nº 4.475, de 19 de abril de 2013, que “Institui o Programa ‘Adote uma Praça’ no Município de Igrejinha”.",
+  "sigla": "PS",
+  "numero": 5,
+  "ano": 2025,
+  "ementa": "Substitutivo 005 ao PLL 025/25, que Inclui dispositivo na Lei Municipal nº 4.475, de 19 de abril de 2013, que “Institui o Programa ‘Adote uma Praça’ no Município de Igrejinha”.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Substitutivo (PS)",
+  "inicio_tramitacao": "2025-06-13",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17700.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17847.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17848.docx"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/18068.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-13",
+      "texto": "Cadastrado no Sistema em: 13/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17700.pdf"
+      ]
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Protocolado em: 13/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-30",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558996&md5=a514923848c0a68c0a7205ef52b065ed",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17847.docx"
+      ]
+    },
+    {
+      "data": "2025-06-30",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17848.docx"
+      ]
+    },
+    {
+      "data": "2025-06-30",
+      "texto": "Apreciação em Plenário em: 30/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": []
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 01/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18068.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 01/07/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16",
+    "2025-06-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:43"
+}

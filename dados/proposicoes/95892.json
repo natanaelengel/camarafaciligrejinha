@@ -1,0 +1,87 @@
+{
+  "id": 95892,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95892",
+  "titulo": "PDP 382/2025 - Solicita ao Executivo a instalação de um bebedouro, com torneira e sistema de escoamento de água, na Praça Venilda Hiller dos Santos, localizada na Cohab.",
+  "sigla": "PDP",
+  "numero": 382,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a instalação de um bebedouro, com torneira e sistema de escoamento de água, na Praça Venilda Hiller dos Santos, localizada na Cohab.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-05-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17275.jpg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17328.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17477.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557175&md5=93763a7d1244f2c8ee48d365476562f9",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17275.jpg"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Protocolado em: 24/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17328.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17477.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-29",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:05"
+}

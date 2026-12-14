@@ -1,0 +1,86 @@
+{
+  "id": 98508,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98508",
+  "titulo": "IND 1058/2026 - Sugere ao Executivo que realize uma revisão dos laudos técnicos de insalubridade dos profissionais da enfermagem da rede municipal de saúde.",
+  "sigla": "IND",
+  "numero": 1058,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo que realize uma revisão dos laudos técnicos de insalubridade dos profissionais da enfermagem da rede municipal de saúde.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-11-09",
+  "ultima_movimentacao": "2026-11-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572648&md5=fd27ab8839f440814b65ff9d48061664"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22260.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22360.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-09",
+      "texto": "Cadastrado no Sistema em: 09/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572648&md5=fd27ab8839f440814b65ff9d48061664"
+      ]
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Protocolado em: 09/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22260.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22360.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-11-11",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:26:08"
+}

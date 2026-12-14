@@ -1,0 +1,146 @@
+{
+  "id": 97431,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97431",
+  "titulo": "ME 010/2026 - Mensagem Retificativa ao PL 011/26, que Altera dispositivos da Lei Municipal nº 5.751, de 19 de março de 2025, que “Autoriza o Poder Executivo a instituir gratificação mensal por assiduidade aos profissionais da Rede Municipal de Ensino”.",
+  "sigla": "ME",
+  "numero": 10,
+  "ano": 2026,
+  "ementa": "Mensagem Retificativa ao PL 011/26, que Altera dispositivos da Lei Municipal nº 5.751, de 19 de março de 2025, que “Autoriza o Poder Executivo a instituir gratificação mensal por assiduidade aos profissionais da Rede Municipal de Ensino”.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2026-03-05",
+  "ultima_movimentacao": "2026-03-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20142.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566537&md5=48204e3d79a8e26a058f064721b61071"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/20287.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/20288.doc"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/20289.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-05",
+      "texto": "Cadastrado no Sistema em: 05/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20142.pdf"
+      ]
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Protocolado em: 05/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-05",
+      "texto": "Apreciação em Plenário em: 10/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-11",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566537&md5=48204e3d79a8e26a058f064721b61071"
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Encaminhado à Comissão de Orçamento, Finanças e Contas Públicas",
+      "links": []
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20287.docx"
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20288.doc"
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20289.docx"
+      ]
+    },
+    {
+      "data": "2026-03-17",
+      "texto": "Apreciação em Plenário em: 17/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 23/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-23",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Aprovado por 6X1",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por 6X1",
+  "situacao_data": "2026-03-25",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": "6x1",
+  "datas_plenario": [
+    "2026-03-10",
+    "2026-03-17",
+    "2026-03-23",
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:13:57"
+}

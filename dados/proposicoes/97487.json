@@ -1,0 +1,86 @@
+{
+  "id": 97487,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97487",
+  "titulo": "PDP 309/2026 - Solicita ao Executivo recapeamento asfáltico ou operação tapa-buracos em toda a extensão da Rua Professora Eny Haidée Gutheil, Bairro Garibaldi.",
+  "sigla": "PDP",
+  "numero": 309,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo recapeamento asfáltico ou operação tapa-buracos em toda a extensão da Rua Professora Eny Haidée Gutheil, Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-03-19",
+  "ultima_movimentacao": "2026-04-22",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=566561&md5=7605cac5550940466d3ebce341aaf323"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/20329.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/20568.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-03-19",
+      "texto": "Cadastrado no Sistema em: 19/03/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=566561&md5=7605cac5550940466d3ebce341aaf323"
+      ]
+    },
+    {
+      "data": "2026-03-20",
+      "texto": "Protocolado em: 20/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-20",
+      "texto": "Apreciação em Plenário em: 24/03/2026",
+      "links": []
+    },
+    {
+      "data": "2026-03-25",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-03-26",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20329.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20568.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-03-25",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-03-24"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:11:25"
+}

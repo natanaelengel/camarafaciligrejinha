@@ -1,0 +1,87 @@
+{
+  "id": 96590,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96590",
+  "titulo": "PDP 911/2025 - Solicita ao Executivo a substituição dos equipamentos da academia ao ar livre do Bairro Cohab, situados na praça da Rua Anita Garibaldi.",
+  "sigla": "PDP",
+  "numero": 911,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo a substituição dos equipamentos da academia ao ar livre do Bairro Cohab, situados na praça da Rua Anita Garibaldi.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-01",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18526.jpeg"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18583.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18757.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-01",
+      "texto": "Cadastrado no Sistema em: 01/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561162&md5=cc48de4251ea4251daf2679e89cf6e83",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18526.jpeg"
+      ]
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Protocolado em: 01/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-01",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18583.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18757.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:52:11"
+}

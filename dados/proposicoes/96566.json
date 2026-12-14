@@ -1,0 +1,86 @@
+{
+  "id": 96566,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96566",
+  "titulo": "IND 902/2025 - Sugere ao Executivo a atualização do valor do auxílio funeral, passando de R$ 732,00 para R$ 1.000,00.",
+  "sigla": "IND",
+  "numero": 902,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a atualização do valor do auxílio funeral, passando de R$ 732,00 para R$ 1.000,00.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-08-27",
+  "ultima_movimentacao": "2025-09-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561032&md5=f275c518e008ef14caad7ec99246eae6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18598.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18769.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-27",
+      "texto": "Cadastrado no Sistema em: 27/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561032&md5=f275c518e008ef14caad7ec99246eae6"
+      ]
+    },
+    {
+      "data": "2025-08-29",
+      "texto": "Protocolado em: 29/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-29",
+      "texto": "Apreciação em Plenário em: 02/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-04",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18598.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-23",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18769.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-03",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-02"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:53:10"
+}

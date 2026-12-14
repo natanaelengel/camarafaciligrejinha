@@ -1,0 +1,64 @@
+{
+  "id": 95855,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95855",
+  "titulo": "REQ 357/2025 - Solicita à Mesa Diretora que seja realizada Reunião Solene alusiva aos 55 anos de comemoração da Associação Equipif, no dia 17 de junho do corrente ano.",
+  "sigla": "REQ",
+  "numero": 357,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora que seja realizada Reunião Solene alusiva aos 55 anos de comemoração da Associação Equipif, no dia 17 de junho do corrente ano.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-17",
+  "ultima_movimentacao": "2025-04-23",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556990&md5=efdcb31a22706bc4d89926533744649c"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-17",
+      "texto": "Cadastrado no Sistema em: 17/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556990&md5=efdcb31a22706bc4d89926533744649c"
+      ]
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Protocolado em: 17/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Apreciação em Plenário em: 22/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:24:43"
+}

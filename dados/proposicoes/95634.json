@@ -1,0 +1,86 @@
+{
+  "id": 95634,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95634",
+  "titulo": "PINF 185/2025 - Solicita ao Executivo que informe o nome, a escala de trabalho e o local de atendimento de cada um dos psicólogos do município.",
+  "sigla": "PINF",
+  "numero": 185,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo que informe o nome, a escala de trabalho e o local de atendimento de cada um dos psicólogos do município.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2025-03-13",
+  "ultima_movimentacao": "2025-04-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555733&md5=45879af0e412a71fa38053b07f451dbc"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/16857.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17054.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-13",
+      "texto": "Cadastrado no Sistema em: 13/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555733&md5=45879af0e412a71fa38053b07f451dbc"
+      ]
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Protocolado em: 13/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-13",
+      "texto": "Apreciação em Plenário em: 17/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-03-18",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16857.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17054.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-03-18",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-17"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:34:38"
+}

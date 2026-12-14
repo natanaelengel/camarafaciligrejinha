@@ -1,0 +1,64 @@
+{
+  "id": 98635,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98635",
+  "titulo": "IND 1151/2026 - Sugere ao Executivo instalar câmera de videomonitoramento na Cascatinha da Solitária.",
+  "sigla": "IND",
+  "numero": 1151,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo instalar câmera de videomonitoramento na Cascatinha da Solitária.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-12-04",
+  "ultima_movimentacao": "2026-12-09",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573430&md5=92a6cab32dcf1e2019a7083e54ab780c"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-04",
+      "texto": "Cadastrado no Sistema em: 04/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573430&md5=92a6cab32dcf1e2019a7083e54ab780c"
+      ]
+    },
+    {
+      "data": "2026-12-04",
+      "texto": "Protocolado em: 04/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-04",
+      "texto": "Apreciação em Plenário em: 08/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-09",
+      "texto": "Deferido",
+      "links": []
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-12-09",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-08"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:20:37"
+}

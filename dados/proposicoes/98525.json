@@ -1,0 +1,75 @@
+{
+  "id": 98525,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98525",
+  "titulo": "VP 1065/2026 - Aos familiares de Arneldo Feld, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 1065,
+  "ano": 2026,
+  "ementa": "Aos familiares de Arneldo Feld, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2026-11-10",
+  "ultima_movimentacao": "2026-11-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572700&md5=0b6f2a74d1cff597fb654fb5dc681e71"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22334.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-10",
+      "texto": "Cadastrado no Sistema em: 10/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572700&md5=0b6f2a74d1cff597fb654fb5dc681e71"
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Protocolado em: 12/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Apreciação em Plenário em: 16/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22334.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:25"
+}

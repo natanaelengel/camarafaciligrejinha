@@ -1,0 +1,142 @@
+{
+  "id": 97579,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97579",
+  "titulo": "PL 019/2026 - Prorroga o prazo da concessão de direito real de uso autorizada pela Lei Municipal nº 2.448, de 24 de abril de 1997, e dá outras providências.",
+  "sigla": "PL",
+  "numero": 19,
+  "ano": 2026,
+  "ementa": "Prorroga o prazo da concessão de direito real de uso autorizada pela Lei Municipal nº 2.448, de 24 de abril de 1997, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-04-07",
+  "ultima_movimentacao": "2026-05-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20449.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/20509.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/20510.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/20511.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/20542.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/20722.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-07",
+      "texto": "Cadastrado no Sistema em: 07/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20449.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Protocolado em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567278&md5=9903c2699ab790b1d2c504d1c1a6c42e",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20509.docx"
+      ]
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567280&md5=8367f35de09f7eb5acb1e87c56cab536",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20510.doc"
+      ]
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20511.docx"
+      ]
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Apreciação em Plenário em: 14/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-16",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20542.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-07",
+      "texto": "Sancionado em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20722.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 20/04/2026",
+  "situacao_data": "2026-05-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-07",
+    "2026-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:07:53"
+}

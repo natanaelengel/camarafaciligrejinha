@@ -1,0 +1,75 @@
+{
+  "id": 97909,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97909",
+  "titulo": "VC 596/2026 - À Empresa Calçados Status, pela celebração de seus 50 anos de fundação.",
+  "sigla": "VC",
+  "numero": 596,
+  "ano": 2026,
+  "ementa": "À Empresa Calçados Status, pela celebração de seus 50 anos de fundação.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-06-16",
+  "ultima_movimentacao": "2026-06-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568993&md5=20f6ffa621840c3c7fce857b3d0b1b8b"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21124.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-16",
+      "texto": "Cadastrado no Sistema em: 16/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568993&md5=20f6ffa621840c3c7fce857b3d0b1b8b"
+      ]
+    },
+    {
+      "data": "2026-06-18",
+      "texto": "Protocolado em: 18/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-18",
+      "texto": "Apreciação em Plenário em: 23/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21124.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:53:17"
+}

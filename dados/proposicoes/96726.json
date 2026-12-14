@@ -1,0 +1,121 @@
+{
+  "id": 96726,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96726",
+  "titulo": "PV 058/2025 - Denomina via pública no Loteamento São Pedro, Bairro Casa de Pedra.",
+  "sigla": "PV",
+  "numero": 58,
+  "ano": 2025,
+  "ementa": "Denomina via pública no Loteamento São Pedro, Bairro Casa de Pedra.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-09-26",
+  "ultima_movimentacao": "2025-12-04",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18822.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18999.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/19000.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/19028.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/19444.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-26",
+      "texto": "Cadastrado no Sistema em: 26/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561987&md5=9e1a6d0fe7a8307b0636a301d3d4b3e5",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18822.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Protocolado em: 26/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer Jurídico (Requerente: Comissão de Constituição e Justiça)",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562520&md5=9efc528e0e7717bc5b0bfea4a4f1594b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18999.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19000.docx"
+      ]
+    },
+    {
+      "data": "2025-10-14",
+      "texto": "Apreciação em Plenário em: 14/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-10-16",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19028.pdf"
+      ]
+    },
+    {
+      "data": "2025-12-04",
+      "texto": "Sancionado em: 17/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19444.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 17/10/2025",
+  "situacao_data": "2025-12-04",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30",
+    "2025-10-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:46:07"
+}

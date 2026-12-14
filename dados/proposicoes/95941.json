@@ -1,0 +1,106 @@
+{
+  "id": 95941,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95941",
+  "titulo": "PR 001/2025 - Institui o Título de Louvor e Agradecimento às Pessoas Físicas e Jurídicas que prestaram relevantes serviços comunitários e voluntários ao Município de Igrejinha no período pós-enchente de 02 de maio de 2024.",
+  "sigla": "PR",
+  "numero": 1,
+  "ano": 2025,
+  "ementa": "Institui o Título de Louvor e Agradecimento às Pessoas Físicas e Jurídicas que prestaram relevantes serviços comunitários e voluntários ao Município de Igrejinha no período pós-enchente de 02 de maio de 2024.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Projeto de Resolução (PR)",
+  "inicio_tramitacao": "2025-04-30",
+  "ultima_movimentacao": "2025-06-04",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17375.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-30",
+      "texto": "Cadastrado no Sistema em: 30/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557470&md5=f48e23728c77c9c39146b9ce3929b26b",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17375.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Protocolado em: 30/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-30",
+      "texto": "Apreciação em Plenário em: 05/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-06",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-04",
+      "texto": "Retirado via Ofícios: Req. 494/25 e Req. 494/25 por Eliton Freitag",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 494/25 e Req. 494/25 por Eliton Freitag",
+  "situacao_data": "2025-06-04",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-05-05"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:21:04"
+}

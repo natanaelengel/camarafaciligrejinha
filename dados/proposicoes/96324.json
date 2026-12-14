@@ -1,0 +1,86 @@
+{
+  "id": 96324,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96324",
+  "titulo": "IND 721/2025 - Sugere ao Executivo que seja realizada a pavimentação asfáltica da Rua Oscar Otto, no Bairro Garibaldi.",
+  "sigla": "IND",
+  "numero": 721,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo que seja realizada a pavimentação asfáltica da Rua Oscar Otto, no Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-07-17",
+  "ultima_movimentacao": "2025-08-05",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559644&md5=e2f8bc54e08cff3e473744b753764d1b"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18122.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18267.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-17",
+      "texto": "Cadastrado no Sistema em: 17/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559644&md5=e2f8bc54e08cff3e473744b753764d1b"
+      ]
+    },
+    {
+      "data": "2025-07-17",
+      "texto": "Protocolado em: 17/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-17",
+      "texto": "Apreciação em Plenário em: 21/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-07-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18122.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-05",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18267.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:03:50"
+}

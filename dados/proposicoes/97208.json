@@ -1,0 +1,82 @@
+{
+  "id": 97208,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97208",
+  "titulo": "REQ 098/2026 - Inscrição de chapa para a Comissão de Constituição e Justiça – CCJ: Presidente: Vereador Maxwel de Matos; Vice-presidente: Vereador Átila de Souza; Secretária: Vereadora Ana de Oliveira e Assessoria: Jonathan de Oliveira.",
+  "sigla": "REQ",
+  "numero": 98,
+  "ano": 2026,
+  "ementa": "Inscrição de chapa para a Comissão de Constituição e Justiça – CCJ: Presidente: Vereador Maxwel de Matos; Vice-presidente: Vereador Átila de Souza; Secretária: Vereadora Ana de Oliveira e Assessoria: Jonathan de Oliveira.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-02-02",
+  "ultima_movimentacao": "2026-02-04",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=564752&md5=3872e296624225c81ac612e3f146cb33"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-02",
+      "texto": "Cadastrado no Sistema em: 02/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=564752&md5=3872e296624225c81ac612e3f146cb33"
+      ]
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Protocolado em: 02/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-02",
+      "texto": "Apreciação em Plenário em: 03/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-04",
+      "texto": "Aprovado por 7X1",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por 7X1",
+  "situacao_data": "2026-02-04",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": "7x1",
+  "datas_plenario": [
+    "2026-02-03"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:24:02"
+}

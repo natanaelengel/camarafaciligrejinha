@@ -1,0 +1,86 @@
+{
+  "id": 98035,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98035",
+  "titulo": "PDP 689/2026 - Solicita ao Executivo a limpeza e o desentupimento dos bueiros localizados na Rua do Louro, nº 25, Bairro Bom Pastor.",
+  "sigla": "PDP",
+  "numero": 689,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a limpeza e o desentupimento dos bueiros localizados na Rua do Louro, nº 25, Bairro Bom Pastor.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-07-17",
+  "ultima_movimentacao": "2026-08-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569756&md5=9ff7651f7baa1dbf491c14a7f11566f4"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21372.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21669.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-17",
+      "texto": "Cadastrado no Sistema em: 17/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569756&md5=9ff7651f7baa1dbf491c14a7f11566f4"
+      ]
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Protocolado em: 20/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-20",
+      "texto": "Apreciação em Plenário em: 21/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-22",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-07-23",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21372.pdf"
+      ]
+    },
+    {
+      "data": "2026-08-25",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21669.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-07-22",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-21"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:47:45"
+}

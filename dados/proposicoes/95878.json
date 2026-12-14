@@ -1,0 +1,93 @@
+{
+  "id": 95878,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95878",
+  "titulo": "MOC 372/2025 - Moção de Apoio ao Projeto de Lei nº 599/23, da Assembleia Legislativa do Estado do Rio Grande do Sul, que propõe a extinção da taxa de emissão do certificado de registro e licenciamento de veículos.",
+  "sigla": "MOC",
+  "numero": 372,
+  "ano": 2025,
+  "ementa": "Moção de Apoio ao Projeto de Lei nº 599/23, da Assembleia Legislativa do Estado do Rio Grande do Sul, que propõe a extinção da taxa de emissão do certificado de registro e licenciamento de veículos.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2025-04-24",
+  "ultima_movimentacao": "2025-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557109&md5=3119acb0c17fad3eaa87920652f76220"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17340.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-24",
+      "texto": "Cadastrado no Sistema em: 24/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557109&md5=3119acb0c17fad3eaa87920652f76220"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Protocolado em: 24/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Apreciação em Plenário em: 28/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17340.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:23:45"
+}

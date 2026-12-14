@@ -1,0 +1,86 @@
+{
+ "_leia": "Vereadores mostrados no site. 'situacao': ativo ou licenciado. Licenciado aparece no painel, mas fica fora do ranking e não ganha perfil.",
+ "vereadores": [
+  {
+   "slug": "eliton",
+   "nome": "Eliton Juliano Freitag",
+   "curto": "Eliton",
+   "genero": "M",
+   "foto": "eliton.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "neidi",
+   "nome": "Neidi Ione Roos Zeni",
+   "curto": "Neidi",
+   "genero": "F",
+   "foto": "neidi.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "atila",
+   "nome": "Atila Rodrigo de Souza",
+   "curto": "Atila",
+   "genero": "M",
+   "foto": "atila.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "patricia",
+   "nome": "Patricia Silvana Wallauer",
+   "curto": "Patricia",
+   "genero": "F",
+   "foto": "patricia.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "maxwel",
+   "nome": "Maxwel Luis de Matos",
+   "curto": "Maxwel",
+   "genero": "M",
+   "foto": "maxwel.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "neimar",
+   "nome": "Neimar Luiz Parreira",
+   "curto": "Neimar",
+   "genero": "M",
+   "foto": "neimar.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "douglas",
+   "nome": "Douglas Rodrigues Percoski",
+   "curto": "Douglas",
+   "genero": "M",
+   "foto": "douglas.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "silvestre",
+   "nome": "Silvestre de Oliveira Garcia",
+   "curto": "Silvestre",
+   "genero": "M",
+   "foto": "silvestre.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "ana-maria",
+   "nome": "Ana Maria de Oliveira de Sá",
+   "curto": "Ana Maria",
+   "genero": "F",
+   "foto": "ana-maria.jpg",
+   "situacao": "ativo"
+  },
+  {
+   "slug": "dirceu",
+   "nome": "Dirceu Valdir Linden Junior",
+   "curto": "Dirceu",
+   "genero": "M",
+   "foto": "dirceu.jpg",
+   "situacao": "licenciado",
+   "nota": "licenciado (secretário municipal)"
+  }
+ ]
+}

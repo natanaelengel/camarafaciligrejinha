@@ -1,0 +1,86 @@
+{
+  "id": 98452,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98452",
+  "titulo": "PINF 1012/2026 - Solicita ao Executivo que informe acerca das condições e das intervenções realizadas no arroio que passa pelo loteamento Morada Verde, bem como sobre o planejamento de futuras ações no local.",
+  "sigla": "PINF",
+  "numero": 1012,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo que informe acerca das condições e das intervenções realizadas no arroio que passa pelo loteamento Morada Verde, bem como sobre o planejamento de futuras ações no local.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Informação (PINF)",
+  "inicio_tramitacao": "2026-10-23",
+  "ultima_movimentacao": "2026-11-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572351&md5=ddfbefbe35bf39460af4f8111cbab240"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22182.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22446.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-23",
+      "texto": "Cadastrado no Sistema em: 23/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572351&md5=ddfbefbe35bf39460af4f8111cbab240"
+      ]
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Protocolado em: 23/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-23",
+      "texto": "Apreciação em Plenário em: 26/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-27",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-28",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22182.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-30",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22446.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-27",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-26"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:28:31"
+}

@@ -1,0 +1,75 @@
+{
+  "id": 97917,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97917",
+  "titulo": "REQ 600/2026 - Requer envio de ofício à EGR, solicitando a realização da sinalização de todo o trecho da ERS-115, entre os municípios de Taquara e Três Coroas.",
+  "sigla": "REQ",
+  "numero": 600,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à EGR, solicitando a realização da sinalização de todo o trecho da ERS-115, entre os municípios de Taquara e Três Coroas.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-06-22",
+  "ultima_movimentacao": "2026-06-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=569049&md5=a9d2d16b0326075f578ecb443c98bb6e"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21116.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-22",
+      "texto": "Cadastrado no Sistema em: 22/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569049&md5=a9d2d16b0326075f578ecb443c98bb6e"
+      ]
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Protocolado em: 22/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-22",
+      "texto": "Apreciação em Plenário em: 23/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-06-24",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21116.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-06-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:52:54"
+}

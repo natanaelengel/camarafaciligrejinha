@@ -1,0 +1,82 @@
+{
+  "id": 97329,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97329",
+  "titulo": "REQ 187/2026 - Solicitam à Mesa Diretora que seja realizada Sessão Solene alusiva aos 40 anos da Escola Municipal de Ensino Fundamental Vila Nova, no dia 09 de junho.",
+  "sigla": "REQ",
+  "numero": 187,
+  "ano": 2026,
+  "ementa": "Solicitam à Mesa Diretora que seja realizada Sessão Solene alusiva aos 40 anos da Escola Municipal de Ensino Fundamental Vila Nova, no dia 09 de junho.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-02-13",
+  "ultima_movimentacao": "2026-02-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=565506&md5=2f1e98cee896d832bc9ecc34ae45295d"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-02-13",
+      "texto": "Cadastrado no Sistema em: 13/02/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=565506&md5=2f1e98cee896d832bc9ecc34ae45295d"
+      ]
+    },
+    {
+      "data": "2026-02-13",
+      "texto": "Protocolado em: 13/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-13",
+      "texto": "Apreciação em Plenário em: 18/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-19",
+      "texto": "Apreciação em Plenário em: 23/02/2026",
+      "links": []
+    },
+    {
+      "data": "2026-02-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-02-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-02-18",
+    "2026-02-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:18:31"
+}

@@ -1,0 +1,124 @@
+{
+  "id": 96059,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96059",
+  "titulo": "PL 047/2025 - Disciplina a veiculação de publicidade de mídia exterior no Município de Igrejinha, na forma que especifica, e dá outras providências.",
+  "sigla": "PL",
+  "numero": 47,
+  "ano": 2025,
+  "ementa": "Disciplina a veiculação de publicidade de mídia exterior no Município de Igrejinha, na forma que especifica, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2025-05-30",
+  "ultima_movimentacao": "2025-07-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/17570.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/17706.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17707.docx"
+    },
+    {
+      "nome": "Parecer da Comissão",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao&url=uploads/17708.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/17739.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-05-30",
+      "texto": "Cadastrado no Sistema em: 30/05/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17570.pdf"
+      ]
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Protocolado em: 30/05/2025",
+      "links": []
+    },
+    {
+      "data": "2025-05-30",
+      "texto": "Apreciação em Plenário em: 02/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-03",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-06-12",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17706.docx"
+      ]
+    },
+    {
+      "data": "2025-06-12",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17707.docx"
+      ]
+    },
+    {
+      "data": "2025-06-12",
+      "texto": "Parecer da",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17708.docx"
+      ]
+    },
+    {
+      "data": "2025-06-16",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17739.pdf"
+      ]
+    },
+    {
+      "data": "2025-07-15",
+      "texto": "Sancionado em: 23/06/2025",
+      "links": []
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 23/06/2025",
+  "situacao_data": "2025-07-15",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-02",
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:15:50"
+}

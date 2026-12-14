@@ -1,0 +1,75 @@
+{
+  "id": 96165,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96165",
+  "titulo": "VP 591/2025 - Aos familiares de Antoninho Batista de Souza, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 591,
+  "ano": 2025,
+  "ementa": "Aos familiares de Antoninho Batista de Souza, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-06-23",
+  "ultima_movimentacao": "2025-06-27",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558692&md5=18e9ae2e5d3a65515a3322ebf5c2c071"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17794.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-23",
+      "texto": "Cadastrado no Sistema em: 23/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558692&md5=18e9ae2e5d3a65515a3322ebf5c2c071"
+      ]
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Protocolado em: 23/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-23",
+      "texto": "Apreciação em Plenário em: 24/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-25",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-27",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17794.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-25",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-24"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:11:17"
+}

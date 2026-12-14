@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<h1>Fontes e método</h1>
+<p class="lead">O Câmara Fácil não produz dado nenhum: organiza o que já é público e mostra a origem de tudo.</p>
+</section>
+<section class="secao">
+<h2>De onde vem cada número</h2>
+<div class="grade g2">{% for f in fontes %}<div class="cartao compacto"><div class="lin" style="align-items: flex-start; gap: 10px"><b style="font-size: 16px">{{ f.nome }}</b><span class="chip {{ f.tipo }}" style="white-space: nowrap">{{ f.status }}</span></div><p style="font-size: 14px; color: var(--meio)">{{ f.desc }}</p><span class="peq">{{ f.site }}</span></div>{% endfor %}</div>
+</section>
+<section class="secao">
+<h2>Como agrupamos e contamos</h2>
+<div class="grade g2">{% for g in regras %}<div class="cartao compacto"><b>{{ g.nome }}</b><p style="font-size: 14px; color: var(--meio)">{{ g.regra }}</p></div>{% endfor %}</div>
+</section>
+<section class="texto">
+<h2>O resumo de cada vereador</h2>
+<p>O texto de cada perfil é montado por uma regra fixa, igual para todos: cita os dois tipos de trabalho mais frequentes e o resultado dos projetos de lei. Não usa adjetivos nem dá notas. Quem lê tira as próprias conclusões.</p>
+<p>Os resumos de projetos de lei em linguagem simples foram escritos a partir da ementa oficial. Projetos novos aparecem com a própria ementa até ganharem resumo. Cada projeto leva ao documento oficial.</p>
+<h2>O que os números não mostram</h2>
+<ul>
+<li><strong>Votos de cada vereador.</strong> O painel de votação nominal da Câmara só vai até maio de 2021. Pedimos os dados desta legislatura pela Lei de Acesso à Informação.</li>
+<li><strong>Debates e negociação</strong> em plenário e nas comissões.</li>
+<li><strong>Qualidade.</strong> Uma indicação de asfalto e um projeto de lei contam como uma proposição cada.</li>
+</ul>
+<h2>Como a coleta funciona</h2>
+<p>Um programa visita os sites públicos uma vez por dia, uma página por vez, com pausa entre elas, identificado e sem login. Respeita as regras de cada site (robots.txt) e não passa por verificações de "não sou robô". O código e os dados ficam abertos no <a href="{{ repo_url }}">GitHub</a>.</p>
+<h2>Encontrou um erro?</h2>
+<p>Qualquer pessoa, inclusive vereadores e assessorias, pode pedir correção. Mande o link do documento oficial; a correção é feita com registro público da mudança.</p>
+<p><a class="botao" href="{{ correcao_url }}">Pedir correção</a> <a class="botao claro" href="dados/">Baixar os dados</a></p>
+</section>
+{% endblock %}

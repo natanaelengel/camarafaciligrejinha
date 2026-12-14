@@ -1,0 +1,70 @@
+{
+  "id": 96725,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96725",
+  "titulo": "PV 057/2025 - Institui, no âmbito das Escolas da Rede Pública Municipal de Ensino, a promoção de ações educativas sobre o combate ao bullying e a prevenção do feminicídio, e dá outras providências.",
+  "sigla": "PV",
+  "numero": 57,
+  "ano": 2025,
+  "ementa": "Institui, no âmbito das Escolas da Rede Pública Municipal de Ensino, a promoção de ações educativas sobre o combate ao bullying e a prevenção do feminicídio, e dá outras providências.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-09-23",
+  "ultima_movimentacao": "2025-12-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18782.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-23",
+      "texto": "Cadastrado no Sistema em: 23/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561918&md5=5194d88708772790e0cf12210720234f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18782.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Protocolado em: 26/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-12-15",
+      "texto": "Retirado via Ofícios: Req. 1201/25 e Req. 1201/25 por Neidi Roos",
+      "links": []
+    }
+  ],
+  "situacao": "retirada",
+  "situacao_texto": "Retirado via Ofícios: Req. 1201/25 e Req. 1201/25 por Neidi Roos",
+  "situacao_data": "2025-12-15",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:46:10"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 95576,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95576",
+  "titulo": "REQ 142/2025 - Solicita à Mesa Diretora que faça abertura de uma Comissão Especial da Câmara de Vereadores, para tratar de assuntos pertinentes a Segurança Pública no município.",
+  "sigla": "REQ",
+  "numero": 142,
+  "ano": 2025,
+  "ementa": "Solicita à Mesa Diretora que faça abertura de uma Comissão Especial da Câmara de Vereadores, para tratar de assuntos pertinentes a Segurança Pública no município.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-03-05",
+  "ultima_movimentacao": "2025-03-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=555326&md5=0426e24e9046e4c518052abbed711ec6"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-03-05",
+      "texto": "Cadastrado no Sistema em: 05/03/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=555326&md5=0426e24e9046e4c518052abbed711ec6"
+      ]
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Protocolado em: 06/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-06",
+      "texto": "Apreciação em Plenário em: 10/03/2025",
+      "links": []
+    },
+    {
+      "data": "2025-03-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-03-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-03-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:37:17"
+}

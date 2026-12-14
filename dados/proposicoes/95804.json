@@ -1,0 +1,75 @@
+{
+  "id": 95804,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95804",
+  "titulo": "REQ 322/2025 - Requer envio de ofício a AGESAN, sugerindo que a mesma se adeque à Lei n° 14.898, de 13 de junho de 2024, que ‘Institui diretrizes para a Tarifa Social de Água e Esgoto em âmbito nacional’.",
+  "sigla": "REQ",
+  "numero": 322,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a AGESAN, sugerindo que a mesma se adeque à Lei n° 14.898, de 13 de junho de 2024, que ‘Institui diretrizes para a Tarifa Social de Água e Esgoto em âmbito nacional’.",
+  "autores": [
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-04-09",
+  "ultima_movimentacao": "2025-04-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556738&md5=58e420b454fff8ad61508ca986e24851"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17180.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-09",
+      "texto": "Cadastrado no Sistema em: 09/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556738&md5=58e420b454fff8ad61508ca986e24851"
+      ]
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Protocolado em: 09/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Apreciação em Plenário em: 14/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-15",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17180.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-15",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:26:59"
+}

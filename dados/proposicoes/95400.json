@@ -1,0 +1,75 @@
+{
+  "id": 95400,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95400",
+  "titulo": "REQ 004/2025 - Requer envio de ofício ao COMTRA, solicitando a colocação de um quebra-molas na Avenida Ildo Meneghetti, próximo à Rua Halley do Amaral Cardoso, Bairro 15 de Novembro.",
+  "sigla": "REQ",
+  "numero": 4,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a colocação de um quebra-molas na Avenida Ildo Meneghetti, próximo à Rua Halley do Amaral Cardoso, Bairro 15 de Novembro.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-01-07",
+  "ultima_movimentacao": "2025-01-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=554429&md5=8925cc1e8f0ba7bfee3e9912b72823a8"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/16463.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-01-07",
+      "texto": "Cadastrado no Sistema em: 07/01/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=554429&md5=8925cc1e8f0ba7bfee3e9912b72823a8"
+      ]
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Protocolado em: 08/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-08",
+      "texto": "Apreciação em Plenário em: 13/01/2025",
+      "links": []
+    },
+    {
+      "data": "2025-01-14",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-01-14",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/16463.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-01-14",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-01-13"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:45:23"
+}

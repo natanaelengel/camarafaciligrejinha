@@ -1,0 +1,87 @@
+{
+  "id": 96721,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96721",
+  "titulo": "PDP 1008/2025 - Solicita ao Executivo o ensaibramento da parada de ônibus localizada na Rua Anita Garibaldi, nº 2228, Bairro Garibaldi.",
+  "sigla": "PDP",
+  "numero": 1008,
+  "ano": 2025,
+  "ementa": "Solicita ao Executivo o ensaibramento da parada de ônibus localizada na Rua Anita Garibaldi, nº 2228, Bairro Garibaldi.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-09-23",
+  "ultima_movimentacao": "2025-10-22",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18745.png"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18868.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/19087.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-23",
+      "texto": "Cadastrado no Sistema em: 23/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561874&md5=a742cbdf1d910083e9cd9569f2baabe9",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18745.png"
+      ]
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Protocolado em: 26/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-26",
+      "texto": "Apreciação em Plenário em: 30/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-01",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-10-02",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18868.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-22",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19087.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-10-01",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-30"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:46:16"
+}

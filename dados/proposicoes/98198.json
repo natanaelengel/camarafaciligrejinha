@@ -1,0 +1,75 @@
+{
+  "id": 98198,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98198",
+  "titulo": "VC 803/2026 - À Escola Princesa Isabel, pela conquista do maior índice no IDEB nos anos finais do Ensino Fundamental entre as escolas de Igrejinha.",
+  "sigla": "VC",
+  "numero": 803,
+  "ano": 2026,
+  "ementa": "À Escola Princesa Isabel, pela conquista do maior índice no IDEB nos anos finais do Ensino Fundamental entre as escolas de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-08-17",
+  "ultima_movimentacao": "2026-08-19",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=570656&md5=20d9be85394f289ace0a564d522bba10"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21625.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-08-17",
+      "texto": "Cadastrado no Sistema em: 17/08/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=570656&md5=20d9be85394f289ace0a564d522bba10"
+      ]
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Protocolado em: 17/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-17",
+      "texto": "Apreciação em Plenário em: 18/08/2026",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-08-19",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21625.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-08-19",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:40:29"
+}

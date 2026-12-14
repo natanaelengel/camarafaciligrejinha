@@ -1,0 +1,132 @@
+{
+  "id": 97994,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97994",
+  "titulo": "PV 056/2026 - Denomina via pública no Loteamento Wagner- Bairro Lajeadinho.",
+  "sigla": "PV",
+  "numero": 56,
+  "ano": 2026,
+  "ementa": "Denomina via pública no Loteamento Wagner- Bairro Lajeadinho.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-07-09",
+  "ultima_movimentacao": "2026-11-05",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21259.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22063.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/22064.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22093.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/22231.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-07-09",
+      "texto": "Cadastrado no Sistema em: 09/07/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=569561&md5=8375bc0784cd408db9b4daa8c48012d4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21259.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Protocolado em: 09/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-09",
+      "texto": "Apreciação em Plenário em: 14/07/2026",
+      "links": []
+    },
+    {
+      "data": "2026-07-15",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-10-13",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572146&md5=ae2e760df6964f16a55fd8288cb607ca",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22063.docx"
+      ]
+    },
+    {
+      "data": "2026-10-13",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572147&md5=ae2e760df6964f16a55fd8288cb607ca",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22064.docx"
+      ]
+    },
+    {
+      "data": "2026-10-13",
+      "texto": "Encaminhado à",
+      "links": []
+    },
+    {
+      "data": "2026-10-13",
+      "texto": "Parecer da",
+      "links": []
+    },
+    {
+      "data": "2026-10-13",
+      "texto": "Apreciação em Plenário em: 13/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22093.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-05",
+      "texto": "Sancionado em: 14/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22231.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 14/10/2026",
+  "situacao_data": "2026-11-05",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-07-14",
+    "2026-10-13"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:49:26"
+}

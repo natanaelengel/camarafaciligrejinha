@@ -1,0 +1,111 @@
+{
+  "id": 95861,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95861",
+  "titulo": "MOC 359/2025 - Moção de Apoio à concessão de anistia aos envolvidos em decorrência dos acontecimentos ocorridos em 8 de janeiro de 2023, em Brasília/DF.",
+  "sigla": "MOC",
+  "numero": 359,
+  "ano": 2025,
+  "ementa": "Moção de Apoio à concessão de anistia aos envolvidos em decorrência dos acontecimentos ocorridos em 8 de janeiro de 2023, em Brasília/DF.",
+  "autores": [
+    {
+      "nome": "Selecione o Proponente",
+      "partido": null,
+      "tipo": "outro",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2025-04-17",
+  "ultima_movimentacao": "2025-04-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=557008&md5=bca0cd4958a8f7b05d482cdaaeb8e57a"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17283.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-17",
+      "texto": "Cadastrado no Sistema em: 17/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=557008&md5=bca0cd4958a8f7b05d482cdaaeb8e57a"
+      ]
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Protocolado em: 17/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-17",
+      "texto": "Apreciação em Plenário em: 22/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-23",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-04-25",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17283.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-04-23",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-22"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T17:55:30"
+}

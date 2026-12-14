@@ -1,0 +1,75 @@
+{
+  "id": 98501,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98501",
+  "titulo": "VC 1040/2026 - À Major Francieli Ronsoni Damásio, pela sua nomeação para assumir o comando da 2ª Companhia Independente da Brigada Militar da cidade de Taquara e ao Major Gabriel Enzweiler Damásio, pelos relevantes serviços prestados à comunidade durante o período em que esteve à frente da Companhia.",
+  "sigla": "VC",
+  "numero": 1040,
+  "ano": 2026,
+  "ementa": "À Major Francieli Ronsoni Damásio, pela sua nomeação para assumir o comando da 2ª Companhia Independente da Brigada Militar da cidade de Taquara e ao Major Gabriel Enzweiler Damásio, pelos relevantes serviços prestados à comunidade durante o período em que esteve à frente da Companhia.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-11-06",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572615&md5=6b50824f5666e2833e2d3dc8ddbdf7c6"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22267.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-06",
+      "texto": "Cadastrado no Sistema em: 06/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572615&md5=6b50824f5666e2833e2d3dc8ddbdf7c6"
+      ]
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Protocolado em: 06/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-06",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22267.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:26:29"
+}

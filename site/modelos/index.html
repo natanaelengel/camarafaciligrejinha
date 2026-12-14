@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<div class="sobretitulo">Legislatura 2025–2028</div>
+<h1>O que a Câmara de Igrejinha fez desde 2025</h1>
+<p class="lead">Tudo o que os vereadores apresentaram, aprovaram e cobraram da Prefeitura, explicado em palavras simples. Os números vêm direto dos sites públicos da Câmara.</p>
+<div class="selos"><span class="selo forte">Atualizado em {{ atualizado }}</span><span class="selo">Projeto cidadão independente</span><span class="selo">Sem vínculo com Câmara, Prefeitura ou partidos</span></div>
+</section>
+
+<section class="grade g4" aria-label="Números principais">
+{% for k in P.kpis %}<div class="kpi"><div class="n num">{{ k.n }}</div><div class="t">{{ k.titulo }}</div><div class="s">{{ k.sub }}</div></div>
+{% endfor %}
+</section>
+
+<section class="grade g2">
+<div class="cartao">
+<div><h2>Os projetos de lei viraram lei?</h2><p class="sub">Os {{ P.leis_total }} projetos de lei apresentados desde 2025: {{ P.leis_camara }} de vereadores e {{ P.leis_prefeitura }} da Prefeitura.</p></div>
+<div class="grade g2" style="gap: 10px">
+{% for t in P.tiles_leis %}<div class="ladrilho {{ t.tipo }}"><span class="r">{{ t.rot }}</span><span class="n num">{{ t.n }}</span><span class="s">{{ t.sub }}</span></div>
+{% endfor %}
+</div>
+<p class="caixa-cinza peq">{{ P.nota_leis }}</p>
+</div>
+<div class="cartao">
+<div><h2>A Prefeitura responde à Câmara?</h2><p class="sub">Os {{ P.enviados }} pedidos de conserto e perguntas oficiais que já foram enviados à Prefeitura.</p></div>
+<div class="grade g2" style="gap: 10px">
+<div class="ladrilho pos"><span class="r">✓ Respondidos</span><span class="n num">{{ P.resp_pct }}</span><span class="s">{{ P.resp_ok }} respostas: {{ P.resp_ok_sub }}</span></div>
+<div class="ladrilho neg"><span class="r">⏳ Sem resposta</span><span class="n num">{{ P.resp_sem }}</span><span class="s">{{ P.resp_sem_sub }}</span></div>
+</div>
+{% if P.mediana is not none %}<div style="display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap"><span style="font-family: var(--titulo); font-size: 22px; font-weight: 700">{{ P.mediana }} dias</span><span class="sub">é o tempo até a resposta, na metade dos casos.</span></div>{% endif %}
+<p class="caixa-cinza peq">Responder não é o mesmo que resolver: a resposta pode dizer que a obra foi feita, que entrou na fila ou que não será feita. O texto de cada resposta está no documento oficial.</p>
+</div>
+</section>
+
+<section class="grade g-7-5">
+<div class="cartao">
+<div><h2>No que a Câmara mais trabalha</h2><p class="sub">As {{ total }} proposições, agrupadas pelo que elas fazem de verdade.</p></div>
+{% for g in P.grupos %}<div class="grupo-linha">
+<span class="nome">{{ g.nome }}</span><strong class="num" style="text-align: right">{{ g.n }}</strong><span class="peq num" style="text-align: right">{{ g.pct }}</span>
+<div class="trilho"><div style="width: {{ g.largura }}; background: {{ g.cor }}"></div></div>
+<span class="exp">{{ g.explica }}</span>
+</div>
+{% endfor %}
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="cartao">
+<h2>De quem vêm as leis</h2>
+<div class="empilhada alta"><div class="b-pos" style="width: {{ P.largura_camara }}"></div><div style="width: {{ P.largura_prefeitura }}; background: var(--azul)"></div></div>
+<div class="grade g2" style="gap: 10px">
+<div><div class="peq">Vereadores, Mesa e comissões</div><div style="font-family: var(--titulo); font-size: 36px; font-weight: 700">{{ P.leis_camara }}</div></div>
+<div><div class="peq">Prefeitura</div><div style="font-family: var(--titulo); font-size: 36px; font-weight: 700">{{ P.leis_prefeitura }}</div></div>
+</div>
+<p class="caixa-cinza"><strong>{{ P.rua_camara }} dos {{ P.leis_camara }} projetos de lei dos vereadores só dão nome a ruas e locais públicos.</strong> São leis de verdade, mas não mudam serviços nem regras. Por isso aparecem separadas no perfil de cada vereador.</p>
+</div>
+<div class="cartao">
+<div class="secao-cab"><h2>Quem foi às sessões</h2><span class="peq">{{ P.sessoes_anos }}, até {{ P.sessoes_ate }}</span></div>
+<div class="grade g2" style="gap: 10px">
+<div><div style="font-family: var(--titulo); font-size: 28px; font-weight: 700">{{ P.n_sessoes }}</div><div class="peq">sessões e reuniões</div></div>
+<div><div style="font-family: var(--titulo); font-size: 28px; font-weight: 700">{{ P.horas }}</div><div class="peq">de sessão, {{ P.media_sessao }} em média</div></div>
+<div><div style="font-family: var(--titulo); font-size: 28px; font-weight: 700; color: var(--pos)">{{ P.presenca_media }}</div><div class="peq">de presença média</div></div>
+<div><div style="font-family: var(--titulo); font-size: 28px; font-weight: 700; color: var(--neg)">{{ P.faltas_total }}</div><div class="peq">faltas somadas</div></div>
+</div>
+{% for p in P.presenca %}<div style="display: flex; flex-direction: column; gap: 4px">
+<div class="lin"><a href="vereadores/{{ p.slug }}.html" style="color: var(--tinta); text-decoration: none"><b>{{ p.nome }}</b> <span class="peq">{{ p.partido }}</span></a><span class="num"><b>{{ p.pct }}</b> <span class="{{ 't-pos' if p.sem_faltas else 't-neg' }}">{{ p.faltas }}</span></span></div>
+<div class="trilho" style="height: 6px"><div class="b-pos" style="height: 6px; width: {{ p.largura }}"></div></div>
+</div>
+{% endfor %}
+</div>
+</div>
+</section>
+
+{% if G %}
+<section class="secao" id="gastos">
+<div class="secao-cab"><div><h2>Quanto custa a Câmara</h2><p class="sub">Tudo o que a Câmara pagou, somado por tipo de despesa. Fonte: dados abertos do Tribunal de Contas do Estado (TCE-RS).</p></div><span class="peq">Arquivo do TCE baixado 1 vez por mês</span></div>
+<div class="grade g4">
+{% for k in G.kpis %}<div class="kpi"><div class="n num">{{ k.n }}</div><div class="t">{{ k.titulo }}</div><div class="s">{{ k.sub }}</div></div>
+{% endfor %}
+</div>
+<div class="grade g2">
+<div class="cartao">
+<div class="secao-cab"><h3>No que o dinheiro foi gasto em {{ G.ref }}</h3><span class="peq">R$ pagos no ano</span></div>
+{% for g in G.grupos %}<div class="linha-barra"><span style="font-weight: 600; line-height: 1.25">{{ g.nome }}</span><div class="trilho"><div class="b-pos" style="width: {{ g.largura }}; background: var(--azul)"></div></div><span class="valor"><strong>{{ g.valor }}</strong> <span class="peq">{{ g.pct }}</span></span></div>
+{% endfor %}
+<p class="peq">"Com encargos" inclui INSS e outras contribuições que a Câmara paga sobre a folha.</p>
+</div>
+<div class="cartao">
+<div class="secao-cab"><h3>Mês a mês</h3><div class="legenda"><span><i style="background: var(--azul)"></i>{{ G.ref }}</span>{% if G.dois_anos %}<span><i style="background: var(--laranja)"></i>{{ G.atual }}</span>{% endif %}</div></div>
+<div class="meses" role="img" aria-label="Gastos mensais da Câmara">{% for m in G.barras %}<div title="{{ m.dica }}"><div class="a" style="height: {{ m.h_a }}"></div>{% if G.dois_anos %}<div class="b" style="height: {{ m.h_b }}"></div>{% endif %}</div>{% endfor %}</div>
+<div class="meses-rot">{% for m in G.barras %}<span>{{ m.mes }}</span>{% endfor %}</div>
+<p class="peq">Dezembro e julho costumam ser mais altos por causa do 13º salário e das férias.{% if G.dois_anos %} Em {{ G.atual }}, o TCE tem dados até {{ G.ate_atual }}.{% endif %}</p>
+</div>
+</div>
+{% if G.comp %}
+<div class="cartao">
+<div class="secao-cab"><h3>{{ G.comp.ano_b }} comparado com {{ G.comp.ano_a }}, nos mesmos meses ({{ G.comp.periodo }})</h3><span><strong>{{ G.comp.total_a }}</strong> <span class="peq">→</span> <strong>{{ G.comp.total_b }}</strong> <span class="peq">({{ G.comp.variacao }})</span></span></div>
+<div class="rolagem"><table>
+<thead><tr><th>Tipo de despesa</th><th class="d">{{ G.comp.rotulo }} {{ G.comp.ano_a }}</th><th class="d">{{ G.comp.rotulo }} {{ G.comp.ano_b }}</th><th class="d">Diferença</th><th>Observação</th></tr></thead>
+<tbody>{% for l in G.comp.linhas %}<tr{% if l.destaque %} class="destaque"{% endif %}><td><strong>{{ l.nome }}</strong></td><td class="d">{{ l.a }}</td><td class="d">{{ l.b }}</td><td class="d"><strong>{{ l.dif }}</strong></td><td class="peq">{{ l.nota }}</td></tr>{% endfor %}</tbody>
+</table></div>
+</div>
+{% endif %}
+<div class="aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><div><strong>Como ler estes números.</strong> São valores pagos, informados pela própria Câmara ao TCE; o Tribunal avisa que ainda não os analisou.{% if G.dois_anos %} Os dados de {{ G.atual }} vão só até {{ G.ate_atual }}, e a folha do último mês pode estar incompleta.{% endif %} Não mostramos nomes de fornecedores: no arquivo do TCE eles não conferem com o portal da Câmara. Os totais por tipo e por mês conferem.</div></div>
+</section>
+{% endif %}
+
+<section class="secao" id="recursos">
+<div class="secao-cab"><div><h2>Recursos anunciados pelos vereadores</h2><p class="sub">Verbas de deputados e senadores que os vereadores dizem ter conseguido para Igrejinha.</p></div></div>
+<div class="aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><div><strong>Estes valores não são dados oficiais.</strong> Foram divulgados pelos próprios vereadores, em notícias publicadas no site da Câmara. O dinheiro vem de deputados e senadores; o vereador pede e intermedeia. Um anúncio não garante que o valor foi pago. Quando um item bate com dados oficiais, ele ganha o selo "Confere com dado oficial".</div></div>
+<div class="grade g-7-5">
+<div class="cartao">
+<h3>Por vereador</h3>
+{% for r in R.por_vereador %}<div class="linha-barra"><a href="vereadores/{{ r.slug }}.html" style="color: var(--tinta); text-decoration: none"><strong>{{ r.nome }}</strong> <span class="peq">{{ r.partido }}</span></a><div class="trilho"><div style="width: {{ r.largura }}; background: #C9A54A"></div></div><span class="valor"><strong>{{ r.valor }}</strong></span></div>
+{% endfor %}
+{% if R.sem %}<p class="peq">{{ R.sem|join(', ') }} não {{ 'divulgou' if R.sem|length == 1 else 'divulgaram' }} recursos no período.</p>{% endif %}
+</div>
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div class="cartao"><span class="peq">Total anunciado</span><span style="font-family: var(--titulo); font-size: 36px; font-weight: 700">{{ R.total }}</span><p class="peq">em {{ R.n }} anúncios. Repetições e compromissos sem valor ficaram de fora da soma.{% if R.conferidos %} {{ R.conferidos }} {{ 'anúncio confere' if R.conferidos == 1 else 'anúncios conferem' }}, no todo ou em parte, com emendas registradas no Portal da Transparência.{% endif %}</p></div>
+<div class="cartao"><h3>Por partido do vereador</h3>{% for p in R.partidos %}<div class="lin" style="font-size: 15px"><b>{{ p.nome }}</b><span class="num">{{ p.valor }}</span></div>{% endfor %}</div>
+<a class="botao claro" href="recursos.html">Ver a lista com o link de cada notícia</a>
+</div>
+</div>
+</section>
+
+<section class="secao" id="vereadores">
+<div class="secao-cab"><div><h2>Os vereadores</h2><p class="sub">Clique para ver tudo o que cada um fez.</p></div><a href="ranking.html">Ver o ranking completo</a></div>
+<div class="vereadores">
+{% for v in vereadores %}{% if v.ativo %}<a class="cartao-ver" href="vereadores/{{ v.slug }}.html"><img src="fotos/{{ v.cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600"><div><strong>{{ v.nome }}</strong><small>{{ v.partido }} · presença {{ v.pres }}</small></div></a>
+{% else %}<div class="cartao-ver"><img src="fotos/{{ v.cfg.foto }}" alt="Foto de {{ v.nome }}" width="480" height="600"><div><strong>{{ v.nome }}</strong><small>{{ v.partido }} · {{ v.cfg.nota or 'licenciado' }}</small></div></div>
+{% endif %}{% endfor %}
+</div>
+</section>
+
+<section class="secao" id="termos">
+<div class="secao-cab"><div><h2>Entenda os termos</h2><p class="sub">O que cada palavra da Câmara quer dizer, sem juridiquês.</p></div><a href="termos.html">Ver todos os termos</a></div>
+<dl class="termos" style="margin: 0">{% for t in termos[:6] %}<div class="termo"><dt>{{ t.termo }}</dt><dd>{{ t.def }}</dd></div>{% endfor %}</dl>
+</section>
+{% endblock %}

@@ -1,0 +1,123 @@
+{
+  "id": 97707,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97707",
+  "titulo": "MOC 465/2026 - Moção de Apoio ao Projeto de Lei nº 118/26, que estabelece prazos máximos para a realização de exames diagnósticos e para o início do tratamento de pacientes com suspeita ou diagnóstico de neoplasia maligna no âmbito do Sistema Estadual de Saúde do Estado do Rio Grande do Sul.",
+  "sigla": "MOC",
+  "numero": 465,
+  "ano": 2026,
+  "ementa": "Moção de Apoio ao Projeto de Lei nº 118/26, que estabelece prazos máximos para a realização de exames diagnósticos e para o início do tratamento de pacientes com suspeita ou diagnóstico de neoplasia maligna no âmbito do Sistema Estadual de Saúde do Estado do Rio Grande do Sul.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Moção (MOC)",
+  "inicio_tramitacao": "2026-04-27",
+  "ultima_movimentacao": "2026-04-29",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=567743&md5=af32c01cac7dd9ad7af21c5b27ad4b22"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/20648.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-04-27",
+      "texto": "Cadastrado no Sistema em: 27/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567743&md5=af32c01cac7dd9ad7af21c5b27ad4b22"
+      ]
+    },
+    {
+      "data": "2026-04-28",
+      "texto": "Protocolado em: 28/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-28",
+      "texto": "Apreciação em Plenário em: 28/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-29",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-29",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20648.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-04-29",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-04-28"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:02:08"
+}

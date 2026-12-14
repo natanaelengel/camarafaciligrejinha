@@ -1,0 +1,86 @@
+{
+  "id": 96677,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96677",
+  "titulo": "IND 971/2025 - Sugere ao Executivo a criação de grupos de WhatsApp em cada Unidade Básica de Saúde, com participação dos pacientes e moradores da respectiva área de abrangência.",
+  "sigla": "IND",
+  "numero": 971,
+  "ano": 2025,
+  "ementa": "Sugere ao Executivo a criação de grupos de WhatsApp em cada Unidade Básica de Saúde, com participação dos pacientes e moradores da respectiva área de abrangência.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2025-09-12",
+  "ultima_movimentacao": "2025-10-07",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561616&md5=11f2ae92fe41a505063077a3b6c4cef6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18727.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18911.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-12",
+      "texto": "Cadastrado no Sistema em: 12/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561616&md5=11f2ae92fe41a505063077a3b6c4cef6"
+      ]
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Protocolado em: 12/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-12",
+      "texto": "Apreciação em Plenário em: 16/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-17",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18727.pdf"
+      ]
+    },
+    {
+      "data": "2025-10-07",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18911.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-09-17",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-16"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:48:19"
+}

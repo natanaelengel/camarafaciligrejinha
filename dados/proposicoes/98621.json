@@ -1,0 +1,64 @@
+{
+  "id": 98621,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98621",
+  "titulo": "PCE 002/2026 - Altera o zoneamento de áreas delimitadas no Anexo III da Lei Complementar nº 006, de 15 de outubro de 2020, que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2001.",
+  "sigla": "PCE",
+  "numero": 2,
+  "ano": 2026,
+  "ementa": "Altera o zoneamento de áreas delimitadas no Anexo III da Lei Complementar nº 006, de 15 de outubro de 2020, que dispõe sobre a política local de desenvolvimento territorial e reinstitui o Plano Diretor de Desenvolvimento Urbano, Rural e Ambiental PDDURA do Município de Igrejinha, nos termos dos artigos 39, 40, 41 e 42 da Lei Federal nº 10.257/2001.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei Complementar do Executivo (PCE)",
+  "inicio_tramitacao": "2026-12-01",
+  "ultima_movimentacao": "2026-12-02",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22452.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-01",
+      "texto": "Cadastrado no Sistema em: 01/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22452.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Protocolado em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-01",
+      "texto": "Apreciação em Plenário em: 01/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-02",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-01"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:21:15"
+}

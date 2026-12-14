@@ -1,0 +1,86 @@
+{
+  "id": 98411,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98411",
+  "titulo": "PDP 977/2026 - Solicita ao Executivo o recolhimento de galhos acumulados na Rua Alziro Bischoff, Bairro Saibreira II, em frente ao imóvel de nº 115.",
+  "sigla": "PDP",
+  "numero": 977,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo o recolhimento de galhos acumulados na Rua Alziro Bischoff, Bairro Saibreira II, em frente ao imóvel de nº 115.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-10-07",
+  "ultima_movimentacao": "2026-11-12",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572059&md5=0c4b3b9cb75f1ca6b7f55dd3f8c7a008"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22088.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22286.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-10-07",
+      "texto": "Cadastrado no Sistema em: 07/10/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572059&md5=0c4b3b9cb75f1ca6b7f55dd3f8c7a008"
+      ]
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Protocolado em: 09/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-09",
+      "texto": "Apreciação em Plenário em: 13/10/2026",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-10-14",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22088.pdf"
+      ]
+    },
+    {
+      "data": "2026-11-12",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22286.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-10-14",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-10-13"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:30:28"
+}

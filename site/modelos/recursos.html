@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<div class="sobretitulo">Não são dados oficiais</div>
+<h1>Recursos anunciados pelos vereadores</h1>
+<p class="lead">Cada anúncio de verba de deputado ou senador que os vereadores divulgaram em notícias do site da Câmara, com o link da notícia. Total: {{ R.total }} em {{ R.n }} anúncios.</p>
+</section>
+<div class="aviso"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A5A00" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v5"/><path d="M12 16h.01"/></svg><div>Um anúncio mostra o que o vereador divulgou, não o que foi pago. O vereador pede e intermedeia; quem destina a verba é o deputado ou senador. Repetições do mesmo recurso e compromissos sem valor ficaram de fora. Quando um item bate com emenda registrada no Portal da Transparência, ele ganha o selo verde.</div></div>
+<section class="cartao" style="padding: 12px">
+<div class="rolagem"><table style="min-width: 760px">
+<thead><tr><th>Data</th><th>Vereador</th><th>Destino</th><th>De quem</th><th class="d">Valor</th><th>Situação</th></tr></thead>
+<tbody>{% for r in R.itens %}<tr><td class="num">{{ r.data }}</td><td>{{ r.vereador }}</td><td><a href="{{ r.url }}">{{ r.destino }}</a></td><td>{{ r.origem }}</td><td class="d"><strong>{{ r.valor }}</strong></td><td>{% if r.conf %}<span class="chip pos" title="{{ r.conf.nota }}">{{ 'Confere' if r.conf.nivel == 'total' else 'Parte confere' }}</span>{% else %}<span class="chip aviso-chip">Só anunciado</span>{% endif %}</td></tr>{% endfor %}</tbody>
+</table></div>
+</section>
+{% endblock %}

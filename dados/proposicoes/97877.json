@@ -1,0 +1,86 @@
+{
+  "id": 97877,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97877",
+  "titulo": "IND 575/2026 - Sugere ao Executivo instalar câmera de monitoramento e bicicletário nas proximidades da antiga estação rodoviária do município.",
+  "sigla": "IND",
+  "numero": 575,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo instalar câmera de monitoramento e bicicletário nas proximidades da antiga estação rodoviária do município.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-06-08",
+  "ultima_movimentacao": "2026-07-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=568814&md5=1daf6d9b01e3f8d8e64431607019c5b5"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/21024.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/21275.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-06-08",
+      "texto": "Cadastrado no Sistema em: 08/06/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568814&md5=1daf6d9b01e3f8d8e64431607019c5b5"
+      ]
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Protocolado em: 08/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-08",
+      "texto": "Apreciação em Plenário em: 09/06/2026",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2026-06-10",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21024.pdf"
+      ]
+    },
+    {
+      "data": "2026-07-14",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21275.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2026-06-10",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-06-09"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:54:41"
+}

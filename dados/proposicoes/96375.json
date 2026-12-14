@@ -1,0 +1,105 @@
+{
+  "id": 96375,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96375",
+  "titulo": "EM 017/2025 - Emenda Modificativa 017 ao PR 002/25, que Dispõe sobre o Regimento Interno da Câmara Municipal de Igrejinha.",
+  "sigla": "EM",
+  "numero": 17,
+  "ano": 2025,
+  "ementa": "Emenda Modificativa 017 ao PR 002/25, que Dispõe sobre o Regimento Interno da Câmara Municipal de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Emenda (EM)",
+  "inicio_tramitacao": "2025-07-25",
+  "ultima_movimentacao": "2025-08-19",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=559859&md5=bd040ce36f268b4f0778c4a825baf32f"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18297.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-07-25",
+      "texto": "Cadastrado no Sistema em: 25/07/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=559859&md5=bd040ce36f268b4f0778c4a825baf32f"
+      ]
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Protocolado em: 28/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-28",
+      "texto": "Apreciação em Plenário em: 29/07/2025",
+      "links": []
+    },
+    {
+      "data": "2025-07-30",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-11",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560390&md5=3b4593f7604b5ef76514c9e8066cbeb0",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18297.docx"
+      ]
+    },
+    {
+      "data": "2025-08-11",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Rejeitado por Parecer contrário da comissão",
+      "links": []
+    }
+  ],
+  "situacao": "rejeitada",
+  "situacao_texto": "Rejeitado por Parecer contrário da comissão",
+  "situacao_data": "2025-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-07-29",
+    "2025-08-11",
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:01:34"
+}

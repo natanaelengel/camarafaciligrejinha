@@ -1,0 +1,240 @@
+{
+  "id": 96424,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96424",
+  "titulo": "PV 040/2025 - Denomina Praça Pública no Bairro Invernada (Sanga Funda).",
+  "sigla": "PV",
+  "numero": 40,
+  "ano": 2025,
+  "ementa": "Denomina Praça Pública no Bairro Invernada (Sanga Funda).",
+  "autores": [
+    {
+      "nome": "Bancada do Progressistas",
+      "partido": "PP",
+      "tipo": "bancada",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2025-08-05",
+  "ultima_movimentacao": "2026-05-07",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/18248.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/18359.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/18360.docx"
+    },
+    {
+      "nome": "Solicita Arquivamento",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560727&md5=b1259762f8ac23a263f4b23f91a3baac"
+    },
+    {
+      "nome": "Arquivado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=arquivado&url=uploads/18365.pdf"
+    },
+    {
+      "nome": "Solicita Desarquivamento",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=solicita_desarquivamento&url=uploads/20459.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/20460.docx"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_constituicao_e_justica&url=uploads/20461.doc"
+    },
+    {
+      "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/20462.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/20541.pdf"
+    },
+    {
+      "nome": "Sancionado",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=sancionado&url=uploads/20725.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-05",
+      "texto": "Cadastrado no Sistema em: 05/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560244&md5=bad4b01b7718a102aeda8e08dba839ab",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18248.pdf"
+      ]
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Protocolado em: 06/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-06",
+      "texto": "Apreciação em Plenário em: 11/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-12",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560644&md5=3b821e62aa8f34bbcb748fa072e984c4",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18359.docx"
+      ]
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560646&md5=fac6805307af96963ff536e64ec3fb71",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18360.docx"
+      ]
+    },
+    {
+      "data": "2025-08-18",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Solicita Arquivamento via Ofícios: Req. 846/25 e Req. 846/25",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560727&md5=b1259762f8ac23a263f4b23f91a3baac"
+      ]
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Arquivado via Ofícios: Req. 846/25 e Req. 846/25",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18365.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Solicita Desarquivamento via Ofício: 238",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20459.pdf"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567109&md5=b8c61e8aaa23c385ee93f8af0cc51780",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20460.docx"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Encaminhado à Comissão de Constituição e Justiça",
+      "links": []
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Parecer da Comissão de Constituição e Justiça",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=567111&md5=e6cab60c763c79cde0baeec22e5b9d0f",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20461.doc"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Encaminhado à Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": []
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Parecer da Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20462.docx"
+      ]
+    },
+    {
+      "data": "2026-04-07",
+      "texto": "Apreciação em Plenário em: 07/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-08",
+      "texto": "Pedido de Vistas por Neimar Parreira",
+      "links": []
+    },
+    {
+      "data": "2026-04-14",
+      "texto": "Apreciação em Plenário em: 14/04/2026",
+      "links": []
+    },
+    {
+      "data": "2026-04-15",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-04-16",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20541.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-07",
+      "texto": "Sancionado em: 20/04/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20725.pdf"
+      ]
+    }
+  ],
+  "situacao": "sancionada",
+  "situacao_texto": "Sancionado em: 20/04/2026",
+  "situacao_data": "2026-05-07",
+  "aprovada": true,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-11",
+    "2025-08-18",
+    "2026-04-07",
+    "2026-04-14"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:59:24"
+}

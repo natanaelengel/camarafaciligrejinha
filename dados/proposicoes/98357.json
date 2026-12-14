@@ -1,0 +1,75 @@
+{
+  "id": 98357,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98357",
+  "titulo": "VC 929/2026 - A Jaqueline Schäfer, pela busca de aperfeiçoamento em terapia capilar em Paris e por trazer a experiência adquirida para seu trabalho.",
+  "sigla": "VC",
+  "numero": 929,
+  "ano": 2026,
+  "ementa": "A Jaqueline Schäfer, pela busca de aperfeiçoamento em terapia capilar em Paris e por trazer a experiência adquirida para seu trabalho.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2026-09-22",
+  "ultima_movimentacao": "2026-09-30",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=571646&md5=0863b41d566a5f852ac72767f5e4e036"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/21969.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-09-22",
+      "texto": "Cadastrado no Sistema em: 22/09/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=571646&md5=0863b41d566a5f852ac72767f5e4e036"
+      ]
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Protocolado em: 24/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-24",
+      "texto": "Apreciação em Plenário em: 29/09/2026",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-09-30",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/21969.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-09-30",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-09-29"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:32:51"
+}

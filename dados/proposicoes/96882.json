@@ -1,0 +1,75 @@
+{
+  "id": 96882,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96882",
+  "titulo": "REQ 1122/2025 - Requer envio de ofício ao COMTRA, solicitando a implantação de quebra-molas ou redutor de velocidade, bem como a sinalização adequada alertando sobre a presença de escola e travessia de pedestres nas proximidades da EMEF Anita Garibaldi.",
+  "sigla": "REQ",
+  "numero": 1122,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício ao COMTRA, solicitando a implantação de quebra-molas ou redutor de velocidade, bem como a sinalização adequada alertando sobre a presença de escola e travessia de pedestres nas proximidades da EMEF Anita Garibaldi.",
+  "autores": [
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11658
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-10-30",
+  "ultima_movimentacao": "2025-11-06",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=562869&md5=886930f39a2f21ae62e0b9084484869d"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19175.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-10-30",
+      "texto": "Cadastrado no Sistema em: 30/10/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=562869&md5=886930f39a2f21ae62e0b9084484869d"
+      ]
+    },
+    {
+      "data": "2025-10-31",
+      "texto": "Protocolado em: 31/10/2025",
+      "links": []
+    },
+    {
+      "data": "2025-10-31",
+      "texto": "Apreciação em Plenário em: 04/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-05",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-11-06",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19175.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-11-05",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-11-04"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:39:06"
+}

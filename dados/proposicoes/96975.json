@@ -1,0 +1,76 @@
+{
+  "id": 96975,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96975",
+  "titulo": "REQ 1182/2025 - Requer envio de ofício a RGE, solicitando que adotem providências urgentes diante das constantes quedas de energia no Bairro Nova Aurora.",
+  "sigla": "REQ",
+  "numero": 1182,
+  "ano": 2025,
+  "ementa": "Requer envio de ofício a RGE, solicitando que adotem providências urgentes diante das constantes quedas de energia no Bairro Nova Aurora.",
+  "autores": [
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2025-11-25",
+  "ultima_movimentacao": "2025-12-03",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/19347.pdf"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/19431.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-11-25",
+      "texto": "Cadastrado no Sistema em: 25/11/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=563548&md5=8f94b2ea3ca6aa7cecd085e75a96d9ee",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19347.pdf"
+      ]
+    },
+    {
+      "data": "2025-11-28",
+      "texto": "Protocolado em: 28/11/2025",
+      "links": []
+    },
+    {
+      "data": "2025-11-28",
+      "texto": "Apreciação em Plenário em: 02/12/2025",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-12-03",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/19431.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-12-03",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-12-02"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:35:02"
+}

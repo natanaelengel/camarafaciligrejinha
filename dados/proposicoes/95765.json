@@ -1,0 +1,86 @@
+{
+  "id": 95765,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=95765",
+  "titulo": "PDP 285/2025 - Solicita à Secretaria de Obras que providencie a manutenção da Rua Osvaldo Schimitt.",
+  "sigla": "PDP",
+  "numero": 285,
+  "ano": 2025,
+  "ementa": "Solicita à Secretaria de Obras que providencie a manutenção da Rua Osvaldo Schimitt.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-04-01",
+  "ultima_movimentacao": "2025-04-24",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=556424&md5=5997267a1d86619ccd20962649bd325f"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/17093.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/17258.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-04-01",
+      "texto": "Cadastrado no Sistema em: 01/04/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=556424&md5=5997267a1d86619ccd20962649bd325f"
+      ]
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Protocolado em: 03/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-03",
+      "texto": "Apreciação em Plenário em: 07/04/2025",
+      "links": []
+    },
+    {
+      "data": "2025-04-08",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-04-09",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17093.pdf"
+      ]
+    },
+    {
+      "data": "2025-04-24",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17258.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-04-08",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-04-07"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:28:56"
+}

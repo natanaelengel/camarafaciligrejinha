@@ -1,0 +1,86 @@
+{
+  "id": 96486,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96486",
+  "titulo": "PDP 835/2025 - Solicita a Secretaria de Obras o recolhimento de entulhos descartados na Travessa José de Anchieta, ao lado do número 57, Bairro Centro.",
+  "sigla": "PDP",
+  "numero": 835,
+  "ano": 2025,
+  "ementa": "Solicita a Secretaria de Obras o recolhimento de entulhos descartados na Travessa José de Anchieta, ao lado do número 57, Bairro Centro.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2025-08-15",
+  "ultima_movimentacao": "2025-09-03",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=560582&md5=9f50e58cd9aa028d013f4acb2df49df6"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/18381.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/18559.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-08-15",
+      "texto": "Cadastrado no Sistema em: 15/08/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=560582&md5=9f50e58cd9aa028d013f4acb2df49df6"
+      ]
+    },
+    {
+      "data": "2025-08-15",
+      "texto": "Protocolado em: 15/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-15",
+      "texto": "Apreciação em Plenário em: 18/08/2025",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Deferido",
+      "links": []
+    },
+    {
+      "data": "2025-08-19",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18381.pdf"
+      ]
+    },
+    {
+      "data": "2025-09-03",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18559.pdf"
+      ]
+    }
+  ],
+  "situacao": "deferida",
+  "situacao_texto": "Deferido",
+  "situacao_data": "2025-08-19",
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2025-08-18"
+  ],
+  "encaminhada_executivo": true,
+  "respondida_executivo": true,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:56:40"
+}

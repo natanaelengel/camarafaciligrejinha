@@ -1,0 +1,93 @@
+{
+  "id": 96709,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96709",
+  "titulo": "VP 996/2025 - Aos familiares de Renato Paulo Muller, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "sigla": "VP",
+  "numero": 996,
+  "ano": 2025,
+  "ementa": "Aos familiares de Renato Paulo Muller, como última homenagem da Câmara de Vereadores a este cidadão.",
+  "autores": [
+    {
+      "nome": "Bancada do Progressistas",
+      "partido": "PP",
+      "tipo": "bancada",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    },
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Pesar (VP)",
+  "inicio_tramitacao": "2025-09-21",
+  "ultima_movimentacao": "2025-09-25",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=561803&md5=b3bc8063df39a71fd88b1574ecdf7426"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/18792.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-09-21",
+      "texto": "Cadastrado no Sistema em: 21/09/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=561803&md5=b3bc8063df39a71fd88b1574ecdf7426"
+      ]
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Protocolado em: 22/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-22",
+      "texto": "Apreciação em Plenário em: 23/09/2025",
+      "links": []
+    },
+    {
+      "data": "2025-09-24",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-09-25",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/18792.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-09-24",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-09-23"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:46:52"
+}

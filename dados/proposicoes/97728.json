@@ -1,0 +1,87 @@
+{
+  "id": 97728,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=97728",
+  "titulo": "ME 021/2026 - Mensagem Retificativa 021 ao PL 026/26, que Autoriza o Poder Executivo a repassar recursos a entidades, que especifica, para aplicação do Projeto de Manutenção 2026.",
+  "sigla": "ME",
+  "numero": 21,
+  "ano": 2026,
+  "ementa": "Mensagem Retificativa 021 ao PL 026/26, que Autoriza o Poder Executivo a repassar recursos a entidades, que especifica, para aplicação do Projeto de Manutenção 2026.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Mensagem (ME)",
+  "inicio_tramitacao": "2026-05-04",
+  "ultima_movimentacao": "2026-05-13",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/20709.pdf"
+    },
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_juridico&url=uploads/20783.docx"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-05-04",
+      "texto": "Cadastrado no Sistema em: 04/05/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20709.pdf"
+      ]
+    },
+    {
+      "data": "2026-05-04",
+      "texto": "Protocolado em: 04/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-04",
+      "texto": "Apreciação em Plenário em: 05/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-06",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-05-12",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=568179&md5=8520cdcfd49336a3747087ee175bb523",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/20783.docx"
+      ]
+    },
+    {
+      "data": "2026-05-12",
+      "texto": "Apreciação em Plenário em: 12/05/2026",
+      "links": []
+    },
+    {
+      "data": "2026-05-13",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-05-13",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-05-05",
+    "2026-05-12"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T15:01:07"
+}

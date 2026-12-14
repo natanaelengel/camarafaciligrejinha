@@ -1,0 +1,64 @@
+{
+  "id": 98519,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98519",
+  "titulo": "REQ 1063/2026 - Requer o cancelamento da Sessão Solene em homenagem ao aniversário da Sociedade 10 de Novembro.",
+  "sigla": "REQ",
+  "numero": 1063,
+  "ano": 2026,
+  "ementa": "Requer o cancelamento da Sessão Solene em homenagem ao aniversário da Sociedade 10 de Novembro.",
+  "autores": [
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11670
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-11-09",
+  "ultima_movimentacao": "2026-11-11",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=572681&md5=5fe412c9baf08a8ab55b429e8c1af24a"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-11-09",
+      "texto": "Cadastrado no Sistema em: 09/11/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=572681&md5=5fe412c9baf08a8ab55b429e8c1af24a"
+      ]
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Protocolado em: 09/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-09",
+      "texto": "Apreciação em Plenário em: 10/11/2026",
+      "links": []
+    },
+    {
+      "data": "2026-11-11",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-11-11",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2026-11-10"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T14:25:43"
+}

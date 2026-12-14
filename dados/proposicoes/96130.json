@@ -1,0 +1,75 @@
+{
+  "id": 96130,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=96130",
+  "titulo": "VC 564/2025 - Aos estimados 1º Tenentes José Agostinho Soares Mosseline, Marcos Vinício da Silva, Clébio Severo de Lima e Luis Eduardo Gonçalves Rodrigues, que agora ingressam na reserva remunerada da Brigada Militar do Rio Grande do Sul, após uma trajetória exemplar de serviço na 2ª Companhia Independente do CRPO das Hortênsias.",
+  "sigla": "VC",
+  "numero": 564,
+  "ano": 2025,
+  "ementa": "Aos estimados 1º Tenentes José Agostinho Soares Mosseline, Marcos Vinício da Silva, Clébio Severo de Lima e Luis Eduardo Gonçalves Rodrigues, que agora ingressam na reserva remunerada da Brigada Militar do Rio Grande do Sul, após uma trajetória exemplar de serviço na 2ª Companhia Independente do CRPO das Hortênsias.",
+  "autores": [
+    {
+      "nome": "Neimar Parreira",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Votos de Congratulações (VC)",
+  "inicio_tramitacao": "2025-06-13",
+  "ultima_movimentacao": "2025-06-17",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=558532&md5=1c3c87cd18b2829588654f47644ddeae"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/17721.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2025-06-13",
+      "texto": "Cadastrado no Sistema em: 13/06/2025",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=558532&md5=1c3c87cd18b2829588654f47644ddeae"
+      ]
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Protocolado em: 13/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-13",
+      "texto": "Apreciação em Plenário em: 16/06/2025",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2025-06-17",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/17721.pdf"
+      ]
+    }
+  ],
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2025-06-17",
+  "aprovada": true,
+  "unanimidade": true,
+  "placar": null,
+  "datas_plenario": [
+    "2025-06-16"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-10T16:12:40"
+}
