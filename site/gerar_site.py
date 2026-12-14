@@ -95,7 +95,9 @@ def gerar(saida: Path = SAIDA) -> dict:
     (saida / "vereadores").mkdir(parents=True)
     (saida / "dados").mkdir()
 
-    versao = C["D"]["execucao"].get("fim", "")[:10].replace("-", "") or "1"
+    # muda sempre que o visual muda, para o navegador não usar um estilo velho guardado
+    import hashlib
+    versao = hashlib.sha256((Path(__file__).parent / "estatico" / "estilo.css").read_bytes()).hexdigest()[:10]
     for v in C["vereadores"]:
         v["pres"] = K.pct(v["presentes"], v["na_lista"]) if v["na_lista"] else "—"
     sess = C["sessoes"]
