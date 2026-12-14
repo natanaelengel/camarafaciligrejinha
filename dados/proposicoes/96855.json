@@ -8,12 +8,6 @@
   "ementa": "Denomina via pública no Bairro Garibaldi.",
   "autores": [
     {
-      "nome": "Selecione o Proponente",
-      "partido": null,
-      "tipo": "outro",
-      "id_proponente": null
-    },
-    {
       "nome": "Neidi Ione Roos Zeni",
       "partido": "PP",
       "tipo": "vereador",
@@ -157,5 +151,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T17:55:16"
+  "coletado_em": "2026-12-14T15:11:51"
 }

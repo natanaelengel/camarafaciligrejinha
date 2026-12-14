@@ -8,12 +8,6 @@
   "ementa": "Moção de Apoio à concessão de anistia aos envolvidos em decorrência dos acontecimentos ocorridos em 8 de janeiro de 2023, em Brasília/DF.",
   "autores": [
     {
-      "nome": "Selecione o Proponente",
-      "partido": null,
-      "tipo": "outro",
-      "id_proponente": null
-    },
-    {
       "nome": "Neidi Ione Roos Zeni",
       "partido": "PP",
       "tipo": "vereador",
@@ -107,5 +101,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T17:55:30"
+  "coletado_em": "2026-12-14T15:11:54"
 }

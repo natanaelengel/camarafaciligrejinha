@@ -15103,14 +15103,6 @@
     "ano": 2026,
     "ementa": "Emenda - PV 19/2026 Altera a Lei Municipal nº 5.590, de 23 de dezembro de 2022, para incluir o Dia Municipal da Mulher Trabalhadora Rural no Compilado de Datas Comemorativas do Município de Igrejinha."
   },
-  "97795": {
-    "id": 97795,
-    "titulo": "EM 014/2026 - EEMENDA MODIFICATIVA ao Projeto de Lei do Legislativo 071/2025..",
-    "sigla": "EM",
-    "numero": 14,
-    "ano": 2026,
-    "ementa": "EEMENDA MODIFICATIVA ao Projeto de Lei do Legislativo 071/2025.."
-  },
   "97674": {
     "id": 97674,
     "titulo": "EM 014/2026 - Emenda Modificativa 014 ao PLL 027/26, que Denomina via pública na localidade de Serra Grande.",
@@ -15118,6 +15110,14 @@
     "numero": 14,
     "ano": 2026,
     "ementa": "Emenda Modificativa 014 ao PLL 027/26, que Denomina via pública na localidade de Serra Grande."
+  },
+  "97795": {
+    "id": 97795,
+    "titulo": "EM 014/2026 - EEMENDA MODIFICATIVA ao Projeto de Lei do Legislativo 071/2025..",
+    "sigla": "EM",
+    "numero": 14,
+    "ano": 2026,
+    "ementa": "EEMENDA MODIFICATIVA ao Projeto de Lei do Legislativo 071/2025.."
   },
   "97666": {
     "id": 97666,
@@ -17439,6 +17439,14 @@
     "ano": 2026,
     "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua dos Coqueiros, Bairro Bom Pastor."
   },
+  "98657": {
+    "id": 98657,
+    "titulo": "VC 1167/2026 - Ao empresário e surfista Rafael Silveira Luz, pela conquista do primeiro lugar na categoria 50+ (Master) do Circuito Gaúcho de Surf 2026.",
+    "sigla": "VC",
+    "numero": 1167,
+    "ano": 2026,
+    "ementa": "Ao empresário e surfista Rafael Silveira Luz, pela conquista do primeiro lugar na categoria 50+ (Master) do Circuito Gaúcho de Surf 2026."
+  },
   "98630": {
     "id": 98630,
     "titulo": "VC 1145/2026 - A Gabriel Scheffer Teixeira dos Santos, pela sua eleição como suplente de Autodefensor Titular em âmbito nacional das APAEs.",
@@ -18590,6 +18598,30 @@
     "numero": 64,
     "ano": 2026,
     "ementa": "Pelos 13 anos de fundação da Empresa Ambiente Verde, pelo compromisso ambiental e pela inovação na gestão de resíduos."
+  },
+  "98659": {
+    "id": 98659,
+    "titulo": "VP 1169/2026 - Aos familiares de Sebastião Dalvo da Luz Castilho, como última homenagem da Câmara de Vereadores a este cidadão",
+    "sigla": "VP",
+    "numero": 1169,
+    "ano": 2026,
+    "ementa": "Aos familiares de Sebastião Dalvo da Luz Castilho, como última homenagem da Câmara de Vereadores a este cidadão"
+  },
+  "98658": {
+    "id": 98658,
+    "titulo": "VP 1168/2026 - Aos familiares de Edo Joãosinho Bickel, como última homenagem da Câmara de Vereadores a este cidadão.",
+    "sigla": "VP",
+    "numero": 1168,
+    "ano": 2026,
+    "ementa": "Aos familiares de Edo Joãosinho Bickel, como última homenagem da Câmara de Vereadores a este cidadão."
+  },
+  "98656": {
+    "id": 98656,
+    "titulo": "VP 1166/2026 - Aos familiares de Nicanor Oliveira da Silva, como última homenagem da Câmara de Vereadores a este cidadão.",
+    "sigla": "VP",
+    "numero": 1166,
+    "ano": 2026,
+    "ementa": "Aos familiares de Nicanor Oliveira da Silva, como última homenagem da Câmara de Vereadores a este cidadão."
   },
   "98600": {
     "id": 98600,

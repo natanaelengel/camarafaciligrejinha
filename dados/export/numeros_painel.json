@@ -1,18 +1,18 @@
 {
- "proposicoes_total": 2940,
+ "proposicoes_total": 2944,
  "por_ano": {
   "2025": 1554,
-  "2026": 1386
+  "2026": 1390
  },
  "por_sigla": {
   "PDP": 973,
   "IND": 507,
   "REQ": 367,
-  "VC": 244,
+  "VC": 245,
   "PINF": 183,
   "PL": 163,
   "PV": 158,
-  "VP": 136,
+  "VP": 139,
   "EM": 99,
   "PS": 27,
   "MOC": 25,
@@ -393,14 +393,14 @@
   },
   "Neidi Ione Roos Zeni": {
    "partido": "PP",
-   "total": 816,
+   "total": 817,
    "siglas": {
     "REQ": 96,
     "PDP": 258,
     "IND": 172,
     "VP": 83,
     "PV": 36,
-    "VC": 120,
+    "VC": 121,
     "MOC": 13,
     "EM": 23,
     "PR": 6,
@@ -452,9 +452,9 @@
   },
   "Neimar Luiz Parreira": {
    "partido": "PP",
-   "total": 337,
+   "total": 340,
    "siglas": {
-    "VP": 49,
+    "VP": 52,
     "PDP": 31,
     "IND": 28,
     "REQ": 78,
