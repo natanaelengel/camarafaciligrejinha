@@ -1,67 +1,38 @@
-# Todo dia de madrugada: coleta os dados públicos, confere, guarda no repositório e publica o site.
-# Também republica o site quando o código do site muda, e pode ser rodado à mão (Actions > Run workflow).
-name: Coletar e publicar
+# Gera e publica o site sempre que chegam dados novos ou o site muda.
+# A coleta diária roda no Mac do projeto (automacao/), porque os sites da Câmara
+# recusam acessos de servidores fora do Brasil; o Mac envia os dados para cá.
+name: Publicar o site
 
 on:
-  schedule:
-    - cron: "17 6 * * *"   # 03:17 em Brasília
-  workflow_dispatch:
-    inputs:
-      coletar:
-        description: "Coletar dados antes de publicar?"
-        type: boolean
-        default: true
   push:
     branches: [main]
-    paths: ["site/**", "dados/site/**", "dados/recursos/**"]
+    paths: ["dados/**", "site/**", ".github/workflows/site.yml"]
+  workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
 concurrency:
   group: site
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   construir:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt pytest
-
       - name: Testes
         run: python -m pytest -q testes
-
-      - name: Coletar dados públicos
-        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.coletar)
-        env:
-          CAMARA_FACIL_CONTATO: ${{ secrets.CAMARA_FACIL_CONTATO }}
-        run: |
-          cp dados/export/numeros_painel.json /tmp/anterior.json || true
-          python -m coletor.coletar
-          python -m coletor.numeros_painel > /dev/null
-          python site/conferir_coleta.py /tmp/anterior.json dados/export/numeros_painel.json
-          date -u +"%Y-%m-%dT%H:%MZ" > dados/ultima_verificacao.txt
-
-      - name: Guardar dados no repositório
-        if: github.event_name != 'push'
-        run: |
-          git config user.name "coletor"
-          git config user.email "coletor@users.noreply.github.com"
-          git add dados
-          git diff --cached --quiet || git commit -m "Dados atualizados em $(date -u +%F)"
-          git push
-
       - name: Gerar o site
         env:
           SITE_URL: https://camarafaciligrejinha.com
         run: python site/gerar_site.py
-
       - uses: actions/upload-pages-artifact@v3
         with: { path: public }
 

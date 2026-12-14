@@ -95,7 +95,8 @@ O site público (camarafaciligrejinha.com) é gerado a partir dos dados, sem ser
 
 - **Ver no seu Mac:** dois cliques em `ver_site.command`. Ele gera o site na pasta `public/` e abre no navegador.
 - **Gerar à mão:** `python site/gerar_site.py`.
-- **Publicação automática:** `.github/workflows/site.yml` roda todo dia às 03:17 (Brasília): coleta, confere (`site/conferir_coleta.py` não deixa publicar se os números caírem de repente), guarda os dados no repositório e publica no GitHub Pages. Se algo falhar, o GitHub manda e-mail e o site continua com a versão anterior.
+- **Coleta diária (no Mac):** os sites da Câmara recusam acessos de servidores de fora do Brasil, então a coleta roda no Mac do projeto. Instale uma vez com dois cliques em `automacao/instalar_coleta_automatica.command`. Todo dia às 03:17 (ou quando o Mac acordar) ela coleta, confere (`site/conferir_coleta.py` não deixa enviar se os números caírem de repente) e envia os dados ao GitHub. Se algo falhar, aparece um aviso no Mac e o site continua com a versão anterior. Registro em `~/CamaraFacilColeta/coleta_automatica.log`.
+- **Publicação:** `.github/workflows/site.yml` gera e publica o site no GitHub Pages sempre que chegam dados novos ou o site muda.
 
 O que fica para editar à mão, em `dados/site/`:
 
