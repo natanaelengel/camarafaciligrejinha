@@ -5,5 +5,5 @@
 <p class="lead">As mesmas planilhas que formam este site, em CSV (abre no Excel, Numbers ou Google Planilhas). Livres para usar, citando a fonte original.</p>
 </section>
 <section class="grade g2">{% for a in arquivos %}<a class="cartao compacto" href="{{ a.arquivo }}" style="text-decoration: none; color: var(--tinta)"><b>{{ a.nome }}</b><span class="peq">{{ a.desc }}</span><span style="color: var(--acento); font-weight: 600; font-size: 14px">{{ a.arquivo }} · {{ a.tamanho }}</span></a>{% endfor %}</section>
-<p class="peq">Atualizado em {{ atualizado }}. Código e histórico completo no <a href="{{ repo_url }}">GitHub</a>.</p>
+<p class="peq">Atualizado em {{ atualizado }}.</p>
 {% endblock %}

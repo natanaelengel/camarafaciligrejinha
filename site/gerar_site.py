@@ -23,7 +23,6 @@ from coletor import config  # noqa: E402
 
 SAIDA = RAIZ / "public"
 MODELOS = RAIZ / "site" / "modelos"
-REPO_URL = "https://github.com/natanaelengel/camarafaciligrejinha"
 SITE_URL = os.environ.get("SITE_URL", "").rstrip("/")
 
 TERMOS = [
@@ -104,8 +103,8 @@ def gerar(saida: Path = SAIDA) -> dict:
     form_cfg = K._ler_json(config.DADOS / "site" / "formulario.json", {}) or {}
     chave_form = (form_cfg.get("web3forms_access_key") or "").strip()
     raiz_correcao = "{raiz}correcao.html"
-    comum = dict(atualizado=P["atualizado"], versao=versao, site_url=SITE_URL, repo_url=REPO_URL,
-                 correcao_url=raiz_correcao, correcao_github=REPO_URL + "/issues/new?template=correcao.yml", total=K.br(C["total"]))
+    comum = dict(atualizado=P["atualizado"], versao=versao, site_url=SITE_URL,
+                 correcao_url=raiz_correcao, total=K.br(C["total"]))
 
     def escrever(modelo, caminho, **ctx):
         raiz = "../" * caminho.count("/")

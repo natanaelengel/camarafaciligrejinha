@@ -180,10 +180,6 @@ def main(argv=None):
     ap.add_argument("--so-gastos", action="store_true", help="só os gastos da Câmara (dados do TCE-RS)")
     args = ap.parse_args(argv)
 
-    if not config.CONTATO and not args.so_exportar:
-        print("Aviso: sem contato configurado. Crie o arquivo contato.txt na pasta do projeto "
-              "com um e-mail (veja o README).", file=sys.stderr)
-
     anos = config.anos_da_coleta()
     _log(f"Legislatura {config.LEGISLATURA} — anos: {anos}")
     cli = Cliente()

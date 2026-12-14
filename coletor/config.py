@@ -18,7 +18,9 @@ def _contato() -> str:
 
 
 CONTATO = _contato()
-USER_AGENT = "CamaraFacilIgrejinha/0.1 (projeto cidadao de dados publicos" + (f"; contato: {CONTATO})" if CONTATO else ")")
+# Identifica o projeto pelo endereço do site (que tem formulário de contato),
+# sem expor dados pessoais de quem mantém o coletor.
+USER_AGENT = "CamaraFacilIgrejinha/0.2 (projeto cidadao de dados publicos; +https://camarafaciligrejinha.com)"
 
 # --- Ritmo -----------------------------------------------------------------
 # Segundos entre requisições (mais um pequeno sorteio). Não diminua muito.
