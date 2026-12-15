@@ -417,3 +417,13 @@ main > .abertura { order: -2; }
 a.etq-ver:hover { text-decoration: underline; }
 .etq-ver.outro { background: #fff; color: var(--meio); border: 1px solid var(--linha); }
 .is-cab { align-items: center; }
+
+/* itens da sessão em linguagem simples */
+.item-sessao { gap: 8px; }
+.is-tipo { font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--acento); }
+.is-frase { font-size: 17px !important; font-weight: 600; line-height: 1.45 !important; color: var(--tinta) !important; }
+.item-sessao.compacto .is-frase { font-size: 15px !important; font-weight: 500; }
+.is-quem { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13px; color: var(--suave); }
+.is-rodape { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; font-size: 13px; color: var(--suave); }
+.is-rodape a { color: var(--suave); }
+.is-rodape a:hover { color: var(--acento); }

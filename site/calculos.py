@@ -147,6 +147,179 @@ def resumir_pedido(e: str) -> str:
     return e
 
 
+# ------------------------------------------------------------------ linguagem simples
+
+TIPO_SIMPLES = {
+    "PV": "Projeto de lei", "PCL": "Projeto de lei", "PL": "Projeto de lei da Prefeitura", "PCE": "Projeto de lei da Prefeitura",
+    "PELO": "Mudança na Lei Orgânica, a lei principal da cidade", "EM": "Emenda: mudança em um projeto",
+    "PS": "Substitutivo: nova versão de um projeto", "ME": "Mudança da Prefeitura em um projeto dela",
+    "VTT": "Veto do prefeito", "PR": "Regra interna da Câmara", "DL": "Decisão da Câmara",
+    "PINF": "Pergunta oficial à Prefeitura", "IND": "Sugestão à Prefeitura", "PDP": "Pedido à Prefeitura",
+    "REQ": "Requerimento", "REC": "Recurso", "VC": "Parabéns da Câmara", "VP": "Pêsames da Câmara", "MOC": "Posição da Câmara",
+}
+_REF_SIGLA = {"PLL": "PV", "PL": "PL", "PLC": "PCE", "PLE": "PL", "PCL": "PCL", "PV": "PV", "PCE": "PCE"}
+
+
+_VERBOS = ("informe|providencie|verifique|estude|realize|faça|encaminhe|envie|tome|avalie|analise|disponibilize|promova|"
+           "intensifique|instale|execute|efetue|proceda|viabilize|reforce|retome|implante|crie|forneça|apresente|adote|"
+           "amplie|substitua|recupere|conserte|repare|limpe|pinte|sinalize|construa|regularize|notifique|fiscalize|"
+           "mantenha|garanta|inclua|retire|remova|realoque|desobstrua|pavimente|ilumine|coloque|melhore|atenda|responda")
+
+
+def _min(s):
+    return s[:1].lower() + s[1:] if s and not s[:2].isupper() else s
+
+
+def _limpa(e):
+    e = re.sub(r"\s+", " ", e or "").strip()
+    e = re.sub(r",?\s*e dá outras providências\.?", "", e, flags=re.I)
+    e = re.sub(r",?\s*(na forma )?que especifica(m)?\b", "", e, flags=re.I)
+    e = re.sub(r",?\s*no âmbito do Município de Igrejinha,?", "", e, flags=re.I)
+    e = re.sub(r"\s+no Município de Igrejinha", "", e)
+    e = re.sub(r"\bo [Pp]oder [Ee]xecutivo( [Mm]unicipal)?\b", "a Prefeitura", e)
+    e = re.sub(r"\bao (Poder )?Executivo( Municipal)?\b", "à Prefeitura", e)
+    e = re.sub(r"\bdo (Poder )?Executivo( Municipal)?\b", "da Prefeitura", e)
+    e = re.sub(r"\bpelo (Poder )?Executivo( Municipal)?\b", "pela Prefeitura", e)
+    return e.strip().rstrip(".").strip()
+
+
+_LEI_REF = (r"^(Altera e inclui|Altera e acrescenta|Inclui e altera|Altera|Acrescenta|Inclui|Insere|Revoga)\b.*?"
+             r"\b(?:Lei(?: Municipal| Complementar)?|LC)\s*(?:Municipal\s*)?n?[º°o.]*\s*[\d.]+(?:/\d+)?"
+             r"(?:,?\s*de\s*\d{1,2}º? de \w+ de \d{4}|,?\s*de\s*\d{2}/\d{2}/\d{4})?,?\s*")
+_RE_LEI_CITADA = re.compile(_LEI_REF + "(?:que\\s*[\u201c\"]?|[\u201c\"])(?P<x>[^\u201d\"]+)")
+
+
+def _simplifica_lei(e, apos_que=False):
+    """Troca fórmulas jurídicas comuns por frases do dia a dia. apos_que: a frase vai depois de 'projeto que'."""
+    if re.search(r"Orça a Receita e fixa a Despesa", e, re.I):
+        ano = re.search(r"exercício de (\d{4})", e)
+        a = ano[1] if ano else "o próximo ano"
+        return (f"trata do orçamento da cidade para {a} (Lei Orçamentária Anual)" if apos_que else
+                f"Orçamento da cidade para {a}: quanto a Prefeitura prevê arrecadar e gastar (Lei Orçamentária Anual)")
+    if re.search(r"diretrizes orçamentárias", e, re.I):
+        ano = re.search(r"(\d{4})", e)
+        a = " de " + ano[1] if ano else ""
+        return (f"define as regras para montar o orçamento da cidade{a} (Lei de Diretrizes Orçamentárias)" if apos_que else
+                f"Regras para montar o orçamento da cidade{a} (Lei de Diretrizes Orçamentárias)")
+    if re.search(r"Plano Plurianual", e, re.I) and re.match(r"^(Dispõe|Institui|Estabelece)", e, re.I):
+        return ("trata do plano de investimentos da cidade para quatro anos (Plano Plurianual)" if apos_que else
+                "Plano de investimentos da cidade para quatro anos (Plano Plurianual)")
+    m = _RE_LEI_CITADA.match(e)
+    if m:
+        verbo = {"altera": "Muda a lei que", "acrescenta": "Acrescenta regras à lei que", "inclui": "Acrescenta regras à lei que",
+                 "insere": "Acrescenta regras à lei que", "revoga": "Revoga um trecho da lei que"}.get(m[1].split()[0].lower(), "Muda a lei que")
+        resto = m["x"].strip().rstrip(".").strip()
+        if not resto or len(resto) < 8:
+            return e
+        resto = _simplifica_lei(resto, apos_que=True)
+        return f"{verbo} {_min(resto)}"
+    e = re.sub(r"^Denomina (via pública|rua|logradouro|estrada|travessa)\b", "Dá nome a uma rua", e, flags=re.I)
+    e = re.sub(r"^Denomina (a )?praça\b", "Dá nome a uma praça", e, flags=re.I)
+    e = re.sub(r"^Denomina\b", "Dá nome a", e)
+    e = re.sub(r"^Institui\b", "Cria", e)
+    e = re.sub(r"^Dispõe sobre (o|a|os|as)\b", lambda m: "Trata d" + m[1], e, flags=re.I)
+    e = re.sub(r"^Dispõe sobre\b", "Trata de", e, flags=re.I)
+    # leis citadas: nome conhecido no lugar do número; data por extenso vira só o ano
+    e = re.sub(r"\ba Lei (?:Municipal |Complementar )?n?[º°]?\s*[\d.]+,?\s*de\s*\d{1,2}º? de \w+ de \d{4}\s*\((Lei [^)]+)\)", r"a \1", e)
+    e = re.sub(r"\ba Lei (?:Municipal |Complementar )?n?[º°]?\s*[\d.]+,?\s*de\s*\d{1,2}º? de \w+ de \d{4}\s*\(([^)]+)\)", r"a lei “\1”", e)
+    e = re.sub(r"\bn[º°]\s*([\d.]+),?\s*de\s*\d{1,2}º? de \w+ de (\d{4})", r"\1/\2", e)
+    return e
+
+
+def _corta(e, n=230):
+    return (e[:n].rsplit(" ", 1)[0] + "…") if len(e) > n + 10 else e + "."
+
+
+def frase_simples(p, resumos=None, achar=None):
+    """Uma frase em linguagem simples dizendo o que o documento faz. achar(sigla, numero, ano) -> proposição."""
+    s, e = p.get("sigla", ""), p.get("ementa", "")
+    resumos = resumos or {}
+    if str(p.get("id")) in resumos:
+        return resumos[str(p["id"])]
+    e0 = _limpa(e)
+
+    def alvo(texto):
+        """O 'que ...' do projeto alterado: usa o resumo escrito à mão dele, se houver."""
+        m = re.search(r"\b(PLL|PLC|PLE|PL|PCL|PV|PCE)\s*n?[º°o.]*\s*0*(\d+)\s*/\s*(\d{2,4})", texto)
+        if m and achar:
+            ano = int(m[3]) + (2000 if len(m[3]) == 2 else 0)
+            ref = achar(_REF_SIGLA.get(m[1], m[1]), int(m[2]), ano)
+            if ref and str(ref["id"]) in resumos:
+                return _min(resumos[str(ref["id"])].rstrip("."))
+        m2 = re.search(r",\s*que\s+(.+)$", texto)
+        if m2:
+            return _min(_simplifica_lei(m2[1], apos_que=True))
+        if m and achar:
+            ref = achar(_REF_SIGLA.get(m[1], m[1]), int(m[2]), int(m[3]) + (2000 if len(m[3]) == 2 else 0))
+            if ref:
+                return _min(_simplifica_lei(_limpa(ref.get("ementa", "")), apos_que=True))
+        return None
+
+    if s == "EM":
+        tipo = (re.match(r"^E+MENDA\s+(\w+)", e0, re.I) or [None, ""])[1].lower()
+        verbo = {"modificativa": "Muda um trecho do projeto", "aditiva": "Acrescenta um trecho ao projeto",
+                 "supressiva": "Tira um trecho do projeto", "substitutiva": "Troca um trecho do projeto",
+                 "aglutinativa": "Junta trechos do projeto"}.get(tipo, "Muda o projeto")
+        a = alvo(e0)
+        return _corta(f"{verbo} que {a}" if a else f"{verbo} indicado no documento")
+    if s == "PS":
+        a = alvo(e0)
+        return _corta(f"Propõe uma nova versão completa do projeto que {a}" if a else "Propõe uma nova versão completa de um projeto")
+    if s == "ME":
+        tipo = (re.match(r"^Mensagem\s+(\w+)", e0, re.I) or [None, ""])[1].lower()
+        verbo = {"retificativa": "A Prefeitura corrigiu o próprio projeto", "substitutiva": "A Prefeitura enviou uma nova versão do projeto",
+                 "aditiva": "A Prefeitura acrescentou um trecho ao projeto", "supressiva": "A Prefeitura retirou um trecho do projeto"
+                 }.get(tipo, "A Prefeitura mudou o projeto")
+        a = alvo(e0)
+        return _corta(f"{verbo} que {a}" if a else verbo)
+    if s == "VTT":
+        parcial = re.search(r"parcial", e0, re.I)
+        a = alvo(e0)
+        v = "O prefeito vetou parte do projeto" if parcial else "O prefeito vetou o projeto"
+        return _corta(f"{v} que {a}" if a else v)
+    if s in ("IND", "PDP", "PINF"):
+        e1 = re.sub(r"^Sugerem? ", "Sugere ", e0)
+        e1 = re.sub(r"^Solicitam? ", "Pede ", e1)
+        e1 = re.sub(r"^Questiona(m)? à Prefeitura ", "Pergunta à Prefeitura ", e1)
+        e1 = re.sub(r"^(Pede|Sugere) à Prefeitura (que )?(" + _VERBOS + r")\b", r"\1 que a Prefeitura \3", e1)
+        e1 = re.sub(r"^(Pede|Sugere) à Prefeitura que ", r"\1 que a Prefeitura ", e1)
+        return _corta(e1)
+    if s == "REQ":
+        e1 = re.sub(r"^(Requer(em)?|Solicitam?) (o )?envio de (um )?ofício (a|ao|à|aos|às) ", r"Pede que a Câmara envie um ofício \5 ", e0)
+        e1 = re.sub(r"^Solicitam? ", "Pede ", e1)
+        e1 = re.sub(r"^Solicitam? à Mesa Diretora", "Pede à Mesa Diretora da Câmara", e1)
+        return _corta(e1)
+    if s == "VC":
+        m = re.match(r"^(Ao|À|Aos|Às|A)\s+(.+?),?\s+(pel[oa]s?\s.+)$", e0)
+        if m:
+            art = {"Ao": "o", "À": "a", "Aos": "os", "Às": "as", "A": ""}[m[1]]
+            return _corta(f"Parabeniza {art + ' ' if art else ''}{m[2]} {m[3]}")
+        return _corta("Parabeniza " + _min(e0))
+    if s == "VP":
+        m = re.match(r"^Aos familiares d[eoa]s?\s+(.+?),\s*como", e0)
+        if m:
+            return f"Lamenta a morte de {m[1]} e presta condolências à família."
+        return _corta("Lamenta " + _min(e0))
+    if s == "MOC":
+        e1 = re.sub(r"^Moção de Apoio\s+", "A Câmara declara apoio ", e0)
+        e1 = re.sub(r"^Moção de Repúdio\s+", "A Câmara declara repúdio ", e1)
+        e1 = re.sub(r"^Moção de Apelo\s+", "A Câmara faz um apelo ", e1)
+        e1 = re.sub(r"^Moção de (Aplauso|Congratulações)\s+", "A Câmara aplaude ", e1)
+        e1 = re.sub(r"^Moção de Solidariedade\s+", "A Câmara declara solidariedade ", e1)
+        return _corta(e1)
+    return _corta(_simplifica_lei(e0))
+
+
+def _indice_props(props):
+    idx = {}
+    for p in props:
+        try:
+            idx[(p["sigla"], int(p["numero"]), int(p["ano"]))] = p
+        except (KeyError, TypeError, ValueError):
+            pass
+    return lambda s, n, a: idx.get((s, n, a))
+
+
 # ------------------------------------------------------------------ cálculo principal
 
 def calcular() -> dict:
@@ -658,7 +831,7 @@ def bloco_vereador(C, v) -> dict:
                              automatico=not resumo_p, coaut=len(p.get("autores", [])) > 1))
     peds = sorted(v["pedidos"], key=lambda p: (p.get("inicio_tramitacao") or "", p["id"]), reverse=True)[:4]
     pedidos = [dict(sigla=f"{p['sigla']} {p['numero']}/{p['ano']}", url=URL_PROP.format(p["id"]),
-                    ementa=resumir_pedido(p.get("ementa", "")), status=ST_PED[npn._resposta(p)][0],
+                    ementa=frase_simples(p), status=ST_PED[npn._resposta(p)][0],
                     tipo=ST_PED[npn._resposta(p)][1]) for p in peds]
     conf = C["D"]["conferidos"]
     recursos = [dict(destino=r["destino"], valor=reais_curto(float(r["valor_anunciado"])), origem=r["parlamentar_de_origem"],
@@ -742,6 +915,7 @@ def bloco_sessoes(C) -> dict:
     n_no_dia = Counter(s["data"] for s in todas)
     mapa_curto = {v["nome"]: v["cfg"]["curto"] for v in C["vereadores"]}
     ver_por_nome = {v["nome"]: v for v in C["vereadores"]}
+    achar = _indice_props(D["props"])
     grupo_de = {sig: k for k, _, sigs in GRUPOS_SESSAO for sig in sigs}
     hoje = C["hoje"].isoformat()
     def canon(nome):
@@ -763,10 +937,9 @@ def bloco_sessoes(C) -> dict:
                 # o placar vale para a última votação do projeto: só aparece na sessão em que ela aconteceu
                 ultima = max(p.get("datas_plenario") or [s["data"]])
                 placar = (p.get("placar") or "").lower().replace("x", " a ") if ultima == s["data"] else ""
-                resumo = D["resumos"].get(str(p["id"]))
                 linhas.append(dict(
                     sigla=f"{p['sigla']} {p['numero']}/{p['ano']}", url=URL_PROP.format(p["id"]),
-                    texto=resumo or resumir_ementa(p.get("ementa", "")), autores=_autores(p, ver_por_nome, canon),
+                    texto=frase_simples(p, D["resumos"], achar), tipo=TIPO_SIMPLES.get(p["sigla"], p.get("tipo", "")), autores=_autores(p, ver_por_nome, canon),
                     situacao=(p.get("situacao_texto") or "").strip().rstrip("."), placar=placar,
                     dividida=bool(placar) and not placar.endswith(" a 0")))
             grupos.append(dict(k=k, nome=nome, n=len(linhas), linhas=linhas))

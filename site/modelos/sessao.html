@@ -46,22 +46,24 @@
 <div class="cartao">
 <h3>{{ g.nome }} <span class="peq">({{ g.n }})</span></h3>
 <div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao">
-<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{{ etiquetas(l.autores) }}{% if l.placar %}<span class="chip {{ 'neg' if l.dividida else 'pos' }}">Placar {{ l.placar }}</span>{% endif %}</div>
-<p>{{ l.texto }}</p>
-{% if l.situacao %}<span class="peq">Situação hoje: {{ l.situacao }}</span>{% endif %}
+<span class="is-tipo">{{ l.tipo }}</span>
+<p class="is-frase">{{ l.texto }}</p>
+{% if l.autores %}<div class="is-quem"><span>Proposto por</span>{{ etiquetas(l.autores) }}</div>{% endif %}
+<div class="is-rodape">{% if l.placar %}<span class="chip {{ 'neg' if l.dividida else 'pos' }}">Placar {{ l.placar }}</span>{% endif %}{% if l.situacao %}<span>Situação hoje: {{ l.situacao }}</span>{% endif %}<a href="{{ l.url }}" rel="noopener">{{ l.sigla }}: ver documento oficial</a></div>
 </div>{% endfor %}</div>
 </div>
 {% else %}
 <details class="cartao grupo-sessao">
 <summary><b>{{ g.nome }}</b> <span class="peq">({{ g.n }})</span></summary>
 <div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao compacto">
-<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{{ etiquetas(l.autores) }}</div>
-<p>{{ l.texto }}</p>
+<p class="is-frase">{{ l.texto }}</p>
+{% if l.autores %}<div class="is-quem"><span>Proposto por</span>{{ etiquetas(l.autores) }}</div>{% endif %}
+<div class="is-rodape"><a href="{{ l.url }}" rel="noopener">{{ l.sigla }}: ver documento oficial</a></div>
 </div>{% endfor %}</div>
 </details>
 {% endif %}
 {% endfor %}
-<p class="peq">A "situação hoje" é a do sistema de proposições da Câmara e pode ter mudado depois desta sessão. O placar aparece quando a Câmara registra a contagem de votos; o sistema não informa quem votou como.</p>
+<p class="peq">Os textos acima são uma versão em linguagem simples da descrição oficial de cada documento; o texto oficial está no link de cada item. A "situação hoje" é a do sistema de proposições da Câmara e pode ter mudado depois desta sessão. O placar aparece quando a Câmara registra a contagem de votos; o sistema não informa quem votou como.</p>
 </section>
 
 <nav class="sessao-nav" aria-label="Outras sessões">
