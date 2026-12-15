@@ -1,5 +1,5 @@
 {
- "_leia": "Vereadores mostrados no site. Quem está no mandato é descoberto sozinho pela lista de presença da sessão mais recente: quem está na lista está em exercício. 'suplente': true marca quem assumiu como suplente. 'licenca': motivo de licença, mostrado quando a pessoa não está na lista. 'situacao' só vale se ainda não houver lista de presença.",
+ "_leia": "Vereadores mostrados no site. Quem está no mandato é descoberto sozinho pela lista de presença da sessão mais recente: quem está na lista está em exercício. 'suplente': true marca quem assumiu como suplente. 'licenca': motivo de licença, mostrado quando a pessoa não está na lista. 'situacao' só vale se ainda não houver lista de presença. 'cor': fundo e texto da etiqueta com o nome do vereador (cores neutras, sem relação com partidos).",
  "vereadores": [
   {
    "slug": "eliton",
@@ -7,7 +7,11 @@
    "curto": "Eliton",
    "genero": "M",
    "foto": "eliton.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#DCE8FA",
+    "#1B4A87"
+   ]
   },
   {
    "slug": "neidi",
@@ -15,7 +19,11 @@
    "curto": "Neidi",
    "genero": "F",
    "foto": "neidi.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#F7E0EE",
+    "#86285D"
+   ]
   },
   {
    "slug": "atila",
@@ -23,7 +31,11 @@
    "curto": "Atila",
    "genero": "M",
    "foto": "atila.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#DDF0E2",
+    "#1D6636"
+   ]
   },
   {
    "slug": "patricia",
@@ -31,7 +43,11 @@
    "curto": "Patricia",
    "genero": "F",
    "foto": "patricia.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#FBE6D3",
+    "#874511"
+   ]
   },
   {
    "slug": "maxwel",
@@ -39,7 +55,11 @@
    "curto": "Maxwel",
    "genero": "M",
    "foto": "maxwel.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#E7E1F7",
+    "#47378A"
+   ]
   },
   {
    "slug": "neimar",
@@ -47,7 +67,11 @@
    "curto": "Neimar",
    "genero": "M",
    "foto": "neimar.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#D8EFF1",
+    "#0D5D63"
+   ]
   },
   {
    "slug": "douglas",
@@ -55,7 +79,11 @@
    "curto": "Douglas",
    "genero": "M",
    "foto": "douglas.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#FADDDD",
+    "#932828"
+   ]
   },
   {
    "slug": "silvestre",
@@ -63,7 +91,11 @@
    "curto": "Silvestre",
    "genero": "M",
    "foto": "silvestre.jpg",
-   "situacao": "ativo"
+   "situacao": "ativo",
+   "cor": [
+    "#EEEAD6",
+    "#5A4E1C"
+   ]
   },
   {
    "slug": "ana-maria",
@@ -72,7 +104,11 @@
    "genero": "F",
    "foto": "ana-maria.jpg",
    "situacao": "ativo",
-   "suplente": true
+   "suplente": true,
+   "cor": [
+    "#E1E9EC",
+    "#2C4A55"
+   ]
   },
   {
    "slug": "dirceu",
@@ -81,7 +117,11 @@
    "genero": "M",
    "foto": "dirceu.jpg",
    "situacao": "licenciado",
-   "licenca": "secretário municipal"
+   "licenca": "secretário municipal",
+   "cor": [
+    "#FCEFC7",
+    "#735400"
+   ]
   }
  ]
 }

@@ -410,3 +410,10 @@ main > .abertura { order: -2; }
 .sessao-nav a { display: flex; flex-direction: column; background: #fff; border-radius: 12px; padding: 12px 16px; color: var(--tinta); text-decoration: none; font-weight: 600; font-size: 15px; }
 .sessao-nav a.dir { text-align: right; margin-left: auto; }
 .sessao-nav small { font-size: 12px; color: var(--suave); font-weight: 500; }
+
+/* etiquetas de autoria, uma cor por vereador */
+.autores { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+.etq-ver { display: inline-block; font-size: 13px; font-weight: 600; line-height: 1.2; padding: 4px 10px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+a.etq-ver:hover { text-decoration: underline; }
+.etq-ver.outro { background: #fff; color: var(--meio); border: 1px solid var(--linha); }
+.is-cab { align-items: center; }

@@ -711,16 +711,22 @@ def _hora(t: str | None) -> str:
     return f"{int(m[1])}h{int(m[2]):02d}" if m and m[2] else (f"{int(m[1])}h" if m else "")
 
 
-def _autores_txt(p, mapa_curto, canon) -> str:
-    nomes_ = []
+def _autores(p, ver_por_nome, canon) -> list[dict]:
+    """Autores como etiquetas: vereador com a cor dele; Prefeitura, Mesa, comissões e bancadas em cinza."""
+    out, vistos = [], set()
     for a in p.get("autores", []):
         if a.get("tipo") == "executivo":
-            nomes_.append("Prefeitura")
+            e = dict(nome="Prefeitura", cor=None, slug=None)
         elif a.get("tipo") == "vereador":
-            nomes_.append(mapa_curto.get(canon(a["nome"]), a["nome"]))
+            v = ver_por_nome.get(canon(a["nome"]))
+            e = (dict(nome=v["cfg"]["curto"], cor=v["cfg"].get("cor"), slug=v["slug"], completo=v["nome"]) if v
+                 else dict(nome=a["nome"], cor=None, slug=None))
         else:
-            nomes_.append(a.get("nome") or a.get("tipo", "").capitalize())
-    return lista_pt(list(dict.fromkeys(nomes_))) if nomes_ else ""
+            e = dict(nome=a.get("nome") or a.get("tipo", "").capitalize(), cor=None, slug=None)
+        if e["nome"] not in vistos:
+            vistos.add(e["nome"])
+            out.append(e)
+    return out
 
 
 def bloco_sessoes(C) -> dict:
@@ -735,6 +741,7 @@ def bloco_sessoes(C) -> dict:
             por_dia[d].append(p)
     n_no_dia = Counter(s["data"] for s in todas)
     mapa_curto = {v["nome"]: v["cfg"]["curto"] for v in C["vereadores"]}
+    ver_por_nome = {v["nome"]: v for v in C["vereadores"]}
     grupo_de = {sig: k for k, _, sigs in GRUPOS_SESSAO for sig in sigs}
     hoje = C["hoje"].isoformat()
     def canon(nome):
@@ -759,7 +766,7 @@ def bloco_sessoes(C) -> dict:
                 resumo = D["resumos"].get(str(p["id"]))
                 linhas.append(dict(
                     sigla=f"{p['sigla']} {p['numero']}/{p['ano']}", url=URL_PROP.format(p["id"]),
-                    texto=resumo or resumir_ementa(p.get("ementa", "")), autores=_autores_txt(p, mapa_curto, canon),
+                    texto=resumo or resumir_ementa(p.get("ementa", "")), autores=_autores(p, ver_por_nome, canon),
                     situacao=(p.get("situacao_texto") or "").strip().rstrip("."), placar=placar,
                     dividida=bool(placar) and not placar.endswith(" a 0")))
             grupos.append(dict(k=k, nome=nome, n=len(linhas), linhas=linhas))

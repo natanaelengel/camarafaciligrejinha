@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% macro etiquetas(autores) %}{% if autores %}<span class="autores">{% for a in autores %}{% if a.slug %}<a class="etq-ver" href="{{ raiz }}vereadores/{{ a.slug }}.html" style="background: {{ a.cor[0] }}; color: {{ a.cor[1] }}" title="{{ a.completo }}">{{ a.nome }}</a>{% else %}<span class="etq-ver outro">{{ a.nome }}</span>{% endif %}{% endfor %}</span>{% endif %}{% endmacro %}
 {% block conteudo %}
 <section class="abertura">
 <p class="migalha"><a href="{{ raiz }}sessoes.html">← Todas as sessões</a></p>
@@ -45,16 +46,16 @@
 <div class="cartao">
 <h3>{{ g.nome }} <span class="peq">({{ g.n }})</span></h3>
 <div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao">
-<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{% if l.placar %}<span class="chip {{ 'neg' if l.dividida else 'pos' }}">Placar {{ l.placar }}</span>{% endif %}</div>
+<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{{ etiquetas(l.autores) }}{% if l.placar %}<span class="chip {{ 'neg' if l.dividida else 'pos' }}">Placar {{ l.placar }}</span>{% endif %}</div>
 <p>{{ l.texto }}</p>
-<span class="peq">{% if l.autores %}Autoria: {{ l.autores }}{% endif %}{% if l.situacao %}{{ ' · ' if l.autores else '' }}Situação hoje: {{ l.situacao }}{% endif %}</span>
+{% if l.situacao %}<span class="peq">Situação hoje: {{ l.situacao }}</span>{% endif %}
 </div>{% endfor %}</div>
 </div>
 {% else %}
 <details class="cartao grupo-sessao">
 <summary><b>{{ g.nome }}</b> <span class="peq">({{ g.n }})</span></summary>
 <div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao compacto">
-<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{% if l.autores %}<span class="peq">{{ l.autores }}</span>{% endif %}</div>
+<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{{ etiquetas(l.autores) }}</div>
 <p>{{ l.texto }}</p>
 </div>{% endfor %}</div>
 </details>
