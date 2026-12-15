@@ -1,0 +1,59 @@
+{
+  "id": 98672,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98672",
+  "titulo": "IND 1182/2026 - Sugere ao Executivo realizar pavimentação asfáltica na Rua Osvaldo Schmidtt, Localidade de Solitária, na altura de sua primeira curva a direita.",
+  "sigla": "IND",
+  "numero": 1182,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua Osvaldo Schmidtt, Localidade de Solitária, na altura de sua primeira curva a direita.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573602&md5=e7ebaea294e5bc71f96d70ddcfb2011f"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-14",
+      "texto": "Cadastrado no Sistema em: 14/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573602&md5=e7ebaea294e5bc71f96d70ddcfb2011f"
+      ]
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Protocolado em: 14/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-15T06:08:47"
+}

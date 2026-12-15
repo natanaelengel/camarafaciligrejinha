@@ -1,0 +1,59 @@
+{
+  "id": 98667,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98667",
+  "titulo": "IND 1178/2026 - Sugere ao Executivo implantar uma calçada, compartilhada para pedestres e ciclistas, interligando a Rua Alfredo Hofmann à Rua Ruben Eugen Müller.",
+  "sigla": "IND",
+  "numero": 1178,
+  "ano": 2026,
+  "ementa": "Sugere ao Executivo implantar uma calçada, compartilhada para pedestres e ciclistas, interligando a Rua Alfredo Hofmann à Rua Ruben Eugen Müller.",
+  "autores": [
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Indicação (IND)",
+  "inicio_tramitacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573597&md5=a6c6b1a4ff9e01c7aa1068897dfe0ba5"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-14",
+      "texto": "Cadastrado no Sistema em: 14/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573597&md5=a6c6b1a4ff9e01c7aa1068897dfe0ba5"
+      ]
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Protocolado em: 14/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-15T06:19:54"
+}

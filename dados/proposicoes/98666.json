@@ -1,0 +1,59 @@
+{
+  "id": 98666,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98666",
+  "titulo": "PDP 1177/2026 - Solicita ao Executivo a recolocação da parada de ônibus na Rua Independência, próximo ao número 4086.",
+  "sigla": "PDP",
+  "numero": 1177,
+  "ano": 2026,
+  "ementa": "Solicita ao Executivo a recolocação da parada de ônibus na Rua Independência, próximo ao número 4086.",
+  "autores": [
+    {
+      "nome": "Maxwel Luis de Matos",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11672
+    }
+  ],
+  "tipo": "Pedido de Providências (PDP)",
+  "inicio_tramitacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-14",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573596&md5=ee8a1173ac2a812924a5f48eceb8765b"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-14",
+      "texto": "Cadastrado no Sistema em: 14/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573596&md5=ee8a1173ac2a812924a5f48eceb8765b"
+      ]
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Protocolado em: 14/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-15T06:19:57"
+}

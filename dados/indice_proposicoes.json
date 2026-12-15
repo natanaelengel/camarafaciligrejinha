@@ -13655,6 +13655,14 @@
     "ano": 2026,
     "ementa": "Denomina via pública no Bairro Garibaldi."
   },
+  "98664": {
+    "id": 98664,
+    "titulo": "REQ 1176/2026 - Requer envio de ofício à RGE, solicitando a substituição do poste de energia localizado na Estrada Velha para Lajeadinho, bem como a avaliação da necessidade de realocação da estrutura.",
+    "sigla": "REQ",
+    "numero": 1176,
+    "ano": 2026,
+    "ementa": "Requer envio de ofício à RGE, solicitando a substituição do poste de energia localizado na Estrada Velha para Lajeadinho, bem como a avaliação da necessidade de realocação da estrutura."
+  },
   "98631": {
     "id": 98631,
     "titulo": "REQ 1146/2026 - Solicita à Mesa Diretora a retirada do Projeto de Lei do Legislativo n° 070/25.",
@@ -15223,6 +15231,22 @@
     "ano": 2026,
     "ementa": "Emenda Modificativa 001 ao PLL 001/26, que Denomina via pública no Bairro Garibaldi."
   },
+  "98661": {
+    "id": 98661,
+    "titulo": "PINF 1173/2026 - Solicita ao Executivo cópias dos documentos relativos ao fechamento da Rua Ary Delmar Koppe e à utilização de espaços públicos na região.",
+    "sigla": "PINF",
+    "numero": 1173,
+    "ano": 2026,
+    "ementa": "Solicita ao Executivo cópias dos documentos relativos ao fechamento da Rua Ary Delmar Koppe e à utilização de espaços públicos na região."
+  },
+  "98660": {
+    "id": 98660,
+    "titulo": "PINF 1172/2026 - Solicita ao Executivo informações acerca da área de terra identificada pela matrícula nº 15.465, a qual consta como doada à instituição IENH.",
+    "sigla": "PINF",
+    "numero": 1172,
+    "ano": 2026,
+    "ementa": "Solicita ao Executivo informações acerca da área de terra identificada pela matrícula nº 15.465, a qual consta como doada à instituição IENH."
+  },
   "98637": {
     "id": 98637,
     "titulo": "PINF 1153/2026 - Questiona ao Executivo quantas crianças com idade inferior a um ano estiveram na fila de espera por vagas na Educação Infantil em 2026.",
@@ -15886,6 +15910,78 @@
     "numero": 58,
     "ano": 2026,
     "ementa": "Solicita informações ao Poder Executivo acerca dos contratos emergenciais de professores e dos critérios adotados para a escolha de quais profissionais permanecem em exercício."
+  },
+  "98674": {
+    "id": 98674,
+    "titulo": "IND 1184/2026 - Sugere ao Executivo a construção de uma calçada na Rua Plínio Salgado, no sentido Centro – ERS-020, quando da realização das obras de manutenção geral.",
+    "sigla": "IND",
+    "numero": 1184,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo a construção de uma calçada na Rua Plínio Salgado, no sentido Centro – ERS-020, quando da realização das obras de manutenção geral."
+  },
+  "98673": {
+    "id": 98673,
+    "titulo": "IND 1183/2026 - Sugere ao Executivo realizar pavimentação asfáltica na Rua da Laranjeira, Bairro Rothmann, na altura do término do campinho de areia.",
+    "sigla": "IND",
+    "numero": 1183,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua da Laranjeira, Bairro Rothmann, na altura do término do campinho de areia."
+  },
+  "98672": {
+    "id": 98672,
+    "titulo": "IND 1182/2026 - Sugere ao Executivo realizar pavimentação asfáltica na Rua Osvaldo Schmidtt, Localidade de Solitária, na altura de sua primeira curva a direita.",
+    "sigla": "IND",
+    "numero": 1182,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo realizar pavimentação asfáltica na Rua Osvaldo Schmidtt, Localidade de Solitária, na altura de sua primeira curva a direita."
+  },
+  "98670": {
+    "id": 98670,
+    "titulo": "IND 1181/2026 - Sugere ao Executivo realizar a pavimentação asfáltica em trecho da Rua Armindo Lauffer, no Loteamento Müller.",
+    "sigla": "IND",
+    "numero": 1181,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo realizar a pavimentação asfáltica em trecho da Rua Armindo Lauffer, no Loteamento Müller."
+  },
+  "98669": {
+    "id": 98669,
+    "titulo": "IND 1180/2026 - Sugere ao Executivo realizar a pavimentação asfáltica em trecho da Rua da Independência, junto ao Loteamento Müller, no Bairro Moinho.",
+    "sigla": "IND",
+    "numero": 1180,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo realizar a pavimentação asfáltica em trecho da Rua da Independência, junto ao Loteamento Müller, no Bairro Moinho."
+  },
+  "98671": {
+    "id": 98671,
+    "titulo": "IND 1179/2026 - Sugere ao Executivo a instalação de placas de sinalização, com advertência sobre a proibição de descarte irregular de lixo, no final da Rua Alfredo Hoffmann e nas áreas baldias próximas à área verde do arroio.",
+    "sigla": "IND",
+    "numero": 1179,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo a instalação de placas de sinalização, com advertência sobre a proibição de descarte irregular de lixo, no final da Rua Alfredo Hoffmann e nas áreas baldias próximas à área verde do arroio."
+  },
+  "98667": {
+    "id": 98667,
+    "titulo": "IND 1178/2026 - Sugere ao Executivo implantar uma calçada, compartilhada para pedestres e ciclistas, interligando a Rua Alfredo Hofmann à Rua Ruben Eugen Müller.",
+    "sigla": "IND",
+    "numero": 1178,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo implantar uma calçada, compartilhada para pedestres e ciclistas, interligando a Rua Alfredo Hofmann à Rua Ruben Eugen Müller."
+  },
+  "98662": {
+    "id": 98662,
+    "titulo": "IND 1174/2026 - Sugere ao Executivo instalar uma lixeira coletiva no encontro da Rua Jasmin com a Rua Maravilha.",
+    "sigla": "IND",
+    "numero": 1174,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo instalar uma lixeira coletiva no encontro da Rua Jasmin com a Rua Maravilha."
+  },
+  "98655": {
+    "id": 98655,
+    "titulo": "IND 1171/2026 - Sugere ao Executivo instalar uma academia ao ar livre na praça localizada no Loteamento Sossego, Bairro Bom Pastor.",
+    "sigla": "IND",
+    "numero": 1171,
+    "ano": 2026,
+    "ementa": "Sugere ao Executivo instalar uma academia ao ar livre na praça localizada no Loteamento Sossego, Bairro Bom Pastor."
   },
   "98651": {
     "id": 98651,
@@ -19262,6 +19358,30 @@
     "numero": 1,
     "ano": 2026,
     "ementa": "Aos familiares de Leoni Bender, como última homenagem da Câmara de Vereadores a esta cidadã."
+  },
+  "98666": {
+    "id": 98666,
+    "titulo": "PDP 1177/2026 - Solicita ao Executivo a recolocação da parada de ônibus na Rua Independência, próximo ao número 4086.",
+    "sigla": "PDP",
+    "numero": 1177,
+    "ano": 2026,
+    "ementa": "Solicita ao Executivo a recolocação da parada de ônibus na Rua Independência, próximo ao número 4086."
+  },
+  "98663": {
+    "id": 98663,
+    "titulo": "PDP 1175/2026 - Solicita ao Executivo a instalação de lixeiras coletivas de maior capacidade no encontro da Rua Plínio Salgado com a RS-020.",
+    "sigla": "PDP",
+    "numero": 1175,
+    "ano": 2026,
+    "ementa": "Solicita ao Executivo a instalação de lixeiras coletivas de maior capacidade no encontro da Rua Plínio Salgado com a RS-020."
+  },
+  "98654": {
+    "id": 98654,
+    "titulo": "PDP 1170/2026 - Solicita ao Executivo melhorias na praça localizada no Loteamento Sossego, Bairro Bom Pastor.",
+    "sigla": "PDP",
+    "numero": 1170,
+    "ano": 2026,
+    "ementa": "Solicita ao Executivo melhorias na praça localizada no Loteamento Sossego, Bairro Bom Pastor."
   },
   "98649": {
     "id": 98649,

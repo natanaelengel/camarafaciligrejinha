@@ -1,0 +1,60 @@
+{
+  "id": 98664,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98664",
+  "titulo": "REQ 1176/2026 - Requer envio de ofício à RGE, solicitando a substituição do poste de energia localizado na Estrada Velha para Lajeadinho, bem como a avaliação da necessidade de realocação da estrutura.",
+  "sigla": "REQ",
+  "numero": 1176,
+  "ano": 2026,
+  "ementa": "Requer envio de ofício à RGE, solicitando a substituição do poste de energia localizado na Estrada Velha para Lajeadinho, bem como a avaliação da necessidade de realocação da estrutura.",
+  "autores": [
+    {
+      "nome": "Eliton Juliano Freitag",
+      "partido": "MDB",
+      "tipo": "vereador",
+      "id_proponente": 11669
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-14",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22543.jpeg"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-14",
+      "texto": "Cadastrado no Sistema em: 14/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573594&md5=2d04cdb2f8e8c09bba875962739938d7",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22543.jpeg"
+      ]
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Protocolado em: 14/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-14",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-15T06:20:00"
+}
