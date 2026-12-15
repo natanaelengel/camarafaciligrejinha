@@ -1,0 +1,86 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<p class="migalha"><a href="{{ raiz }}sessoes.html">← Todas as sessões</a></p>
+<h1>{{ s.titulo }}</h1>
+<p class="lead">{{ s.dia|capitalize }}{% if s.horario %}, {{ s.horario }}{% endif %}{% if s.duracao %} ({{ s.duracao }}){% endif %}.</p>
+</section>
+
+<div class="sessao-grade">
+<div class="sessao-video">
+{% if s.video %}
+<div class="video-facade" data-video="{{ s.video }}">
+<button type="button" class="video-play" aria-label="Assistir ao vídeo da {{ s.titulo }}"><svg width="68" height="48" viewBox="0 0 68 48" aria-hidden="true"><rect width="68" height="48" rx="12" fill="#C4302B"/><path d="M27 15v18l16-9z" fill="#fff"/></svg><span>Assistir à sessão</span></button>
+<p class="video-nota">Ao clicar, o vídeo é carregado do YouTube, no modo sem cookies. <a href="https://www.youtube.com/watch?v={{ s.video }}" rel="noopener">Abrir no YouTube</a></p>
+</div>
+{% elif s.futura %}
+<div class="video-vazio"><p><b>Esta sessão ainda não aconteceu.</b> A transmissão ao vivo fica no <a href="https://www.youtube.com/@camaraigrejinha" rel="noopener">canal da Câmara no YouTube</a>.</p></div>
+{% else %}
+<div class="video-vazio"><p>O vídeo desta sessão não está publicado na página da Câmara.</p></div>
+{% endif %}
+</div>
+<aside class="sessao-lado">
+<div class="cartao compacto">
+<b>Presença</b>
+{% if s.n_lista %}<div class="kpi-p">{{ s.n_presentes }} de {{ s.n_lista }}</div>
+<p class="peq">{% if s.faltas %}Faltou: {{ s.faltas|join(', ') }}.{% else %}Todos os vereadores da lista estiveram presentes.{% endif %}</p>
+{% else %}<p class="peq">A lista de presença ainda não foi publicada pela Câmara.</p>{% endif %}
+</div>
+<div class="cartao compacto">
+<b>Documentos oficiais</b>
+<ul class="docs-lista">
+{% if s.pauta %}<li><a href="{{ s.pauta }}" rel="noopener">Pauta (PDF)</a></li>{% endif %}
+{% if s.ata %}<li><a href="{{ s.ata }}" rel="noopener">Ata (PDF)</a></li>{% elif not s.futura %}<li class="peq">Ata ainda não publicada</li>{% endif %}
+<li><a href="{{ s.url }}" rel="noopener">Página da sessão no site da Câmara</a></li>
+</ul>
+</div>
+</aside>
+</div>
+
+<section class="secao">
+<div class="secao-cab"><div><h2>{% if s.futura %}Na pauta{% else %}O que foi apreciado{% endif %}</h2><p class="sub">{{ s.n_itens }} {{ 'item' if s.n_itens == 1 else 'itens' }} com apreciação em plenário nesta data, segundo o sistema da Câmara.{% if s.dia_duplo %} Neste dia houve mais de uma sessão; os itens podem ter sido apreciados em qualquer uma delas.{% endif %}</p></div></div>
+{% if not s.grupos %}<p class="caixa-cinza">Nenhum item registrado com apreciação nesta data.</p>{% endif %}
+{% for g in s.grupos %}
+{% if g.k == 'leis' %}
+<div class="cartao">
+<h3>{{ g.nome }} <span class="peq">({{ g.n }})</span></h3>
+<div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao">
+<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{% if l.placar %}<span class="chip {{ 'neg' if l.dividida else 'pos' }}">Placar {{ l.placar }}</span>{% endif %}</div>
+<p>{{ l.texto }}</p>
+<span class="peq">{% if l.autores %}Autoria: {{ l.autores }}{% endif %}{% if l.situacao %}{{ ' · ' if l.autores else '' }}Situação hoje: {{ l.situacao }}{% endif %}</span>
+</div>{% endfor %}</div>
+</div>
+{% else %}
+<details class="cartao grupo-sessao">
+<summary><b>{{ g.nome }}</b> <span class="peq">({{ g.n }})</span></summary>
+<div class="itens-sessao">{% for l in g.linhas %}<div class="item-sessao compacto">
+<div class="is-cab"><a href="{{ l.url }}" rel="noopener"><b>{{ l.sigla }}</b></a>{% if l.autores %}<span class="peq">{{ l.autores }}</span>{% endif %}</div>
+<p>{{ l.texto }}</p>
+</div>{% endfor %}</div>
+</details>
+{% endif %}
+{% endfor %}
+<p class="peq">A "situação hoje" é a do sistema de proposições da Câmara e pode ter mudado depois desta sessão. O placar aparece quando a Câmara registra a contagem de votos; o sistema não informa quem votou como.</p>
+</section>
+
+<nav class="sessao-nav" aria-label="Outras sessões">
+{% if s.anterior %}<a href="{{ s.anterior.id }}.html"><small>Anterior</small>{{ s.anterior.titulo }} · {{ s.anterior.data_br }}</a>{% else %}<span></span>{% endif %}
+{% if s.seguinte %}<a class="dir" href="{{ s.seguinte.id }}.html"><small>Seguinte</small>{{ s.seguinte.titulo }} · {{ s.seguinte.data_br }}</a>{% endif %}
+</nav>
+
+<script>
+(function () {
+  var f = document.querySelector('.video-facade'); if (!f) return;
+  f.querySelector('.video-play').addEventListener('click', function () {
+    var id = f.getAttribute('data-video');
+    var i = document.createElement('iframe');
+    i.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0';
+    i.title = 'Vídeo da {{ s.titulo }}';
+    i.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    i.allowFullscreen = true;
+    i.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.innerHTML = ''; f.appendChild(i); f.classList.add('tocando');
+  });
+})();
+</script>
+{% endblock %}

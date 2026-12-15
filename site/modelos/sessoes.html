@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block conteudo %}
+<section class="abertura">
+<h1>Sessões da Câmara</h1>
+<p class="lead">Todas as {{ S.n }} sessões desde 2025, com o vídeo da transmissão, quem esteve presente, a pauta, a ata e o que foi votado em cada dia.</p>
+</section>
+{% for s in S.proximas %}<a class="cartao chamada-papel" href="sessoes/{{ s.id }}.html"><div><b>Próxima: {{ s.titulo }}</b><span>{{ s.dia|capitalize }}{% if s.horario %}, às {{ s.horario }}{% endif %}. Ao vivo pelo canal da Câmara no YouTube.</span></div><span class="botao claro">Ver a pauta</span></a>
+{% endfor %}
+<div class="grade g3">
+<div class="cartao compacto"><div class="kpi-p">{{ S.n }}</div><span class="peq">sessões e reuniões realizadas</span></div>
+<div class="cartao compacto"><div class="kpi-p">{{ S.com_video }}</div><span class="peq">com vídeo da transmissão</span></div>
+<div class="cartao compacto"><div class="kpi-p">{{ S.horas }} h</div><span class="peq">de sessões, pelos horários registrados</span></div>
+</div>
+<p class="caixa-cinza">As atas da Câmara registram só o resultado das votações e quem falou. O que cada vereador disse, e quem votou contra quando a votação não é unânime, aparece apenas no vídeo.</p>
+{% for m in S.meses %}<section class="secao">
+<h2 class="mes-tit">{{ m.mes }}</h2>
+<div class="lista-sessoes">
+{% for s in m.sessoes %}<a class="sessao-linha" href="sessoes/{{ s.id }}.html">
+<span class="sl-data"><b>{{ s.data_br[:5] }}</b><small>{{ s.dia.split(',')[0] }}</small></span>
+<span class="sl-tit"><strong>{{ s.titulo }}</strong><small>{% if s.duracao %}{{ s.duracao }} · {% endif %}{% if s.n_lista %}{{ s.n_presentes }} de {{ s.n_lista }} presentes{% else %}presença não publicada{% endif %} · {{ s.n_itens }} {{ 'item' if s.n_itens == 1 else 'itens' }}{% if s.divididas %} · {{ s.divididas }} {{ 'votação dividida' if s.divididas == 1 else 'votações divididas' }}{% endif %}</small></span>
+{% if s.video %}<span class="sl-video" aria-label="Tem vídeo">▶ Vídeo</span>{% endif %}
+</a>
+{% endfor %}</div>
+</section>
+{% endfor %}
+<p class="peq">Fonte: páginas das sessões no site da Câmara (igrejinha.rs.leg.br) e sistema de proposições. Os vídeos são do canal oficial da Câmara no YouTube.</p>
+{% endblock %}

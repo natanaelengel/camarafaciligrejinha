@@ -112,6 +112,7 @@ def gerar(saida: Path = SAIDA) -> dict:
         raiz = "../" * caminho.count("/")
         dados_pag = dict(comum, correcao_url=comum["correcao_url"].format(raiz=raiz))
         html = env.get_template(modelo).render(**dados_pag, raiz=raiz, caminho=caminho, **ctx)
+        (saida / caminho).parent.mkdir(parents=True, exist_ok=True)
         (saida / caminho).write_text(html, encoding="utf-8")
 
     termos = [dict(termo=t, def_=d) for t, d in TERMOS]
@@ -127,6 +128,12 @@ def gerar(saida: Path = SAIDA) -> dict:
              K=RK, cols=cols, cores=dict(cols), fotos={v["slug"]: v["cfg"]["foto"] for v in C["vereadores"]})
     escrever("recursos.html", "recursos.html", titulo="Recursos anunciados pelos vereadores", menu="painel",
              descricao="Verbas de deputados e senadores anunciadas pelos vereadores de Igrejinha. Não são dados oficiais.", R=R)
+    SS = K.bloco_sessoes(C)
+    escrever("sessoes.html", "sessoes.html", titulo="Sessões da Câmara", menu="sessoes", S=SS,
+             descricao="Todas as sessões da Câmara de Igrejinha desde 2025: vídeo, presença, pauta, ata e o que foi votado.")
+    for s_ in SS["todas"]:
+        escrever("sessao.html", f"sessoes/{s_['id']}.html", titulo=f"{s_['titulo']} · {s_['data_br']}", menu="sessoes", s=s_,
+                 descricao=f"{s_['titulo']} da Câmara de Igrejinha, {s_['data_br']}: vídeo, presença, pauta, ata e itens apreciados.")
     escrever("papel.html", "papel.html", titulo="O papel do vereador", menu="papel",
              descricao="O que a lei manda o vereador fazer, o que não é função dele e como acompanhar a Câmara de Igrejinha.")
     escrever("termos.html", "termos.html", titulo="Entenda os termos", menu="termos",

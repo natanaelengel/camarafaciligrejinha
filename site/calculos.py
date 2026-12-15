@@ -680,3 +680,110 @@ def bloco_vereador(C, v) -> dict:
         coautoria=f"{'dos ' + str(ltot) + ': ' if rua else ''}{v['sozinho']} só {dele}, {ltot - v['sozinho']} com outros vereadores",
         pedidos=pedidos, recursos=recursos, recursos_total=reais_curto(v["recursos_total"]) if v["recursos_total"] else "",
     )
+
+
+# ------------------------------------------------------------------ sessões
+
+GRUPOS_SESSAO = [
+    ("leis", "Projetos de lei, vetos e mudanças em leis", {"PV", "PCL", "PELO", "PL", "PCE", "PR", "DL", "VTT", "EM", "PS", "ME"}),
+    ("perguntas", "Perguntas oficiais à Prefeitura", {"PINF"}),
+    ("conserto", "Pedidos de conserto e serviço", {"PDP", "IND"}),
+    ("requerimentos", "Requerimentos", {"REQ", "REC"}),
+    ("homenagens", "Homenagens e moções", {"VC", "VP", "MOC"}),
+]
+DIAS_SEMANA = ["segunda-feira", "terça-feira", "quarta-feira", "quinta-feira", "sexta-feira", "sábado", "domingo"]
+
+
+def _video_id(url: str | None) -> str | None:
+    import re
+    m = re.search(r"(?:embed/|v=|youtu\.be/)([A-Za-z0-9_-]{11})", url or "")
+    return m[1] if m else None
+
+
+def _titulo_sessao(t: str) -> str:
+    import re
+    return re.sub(r"(\d+)\s*[º°o]\s", r"\1ª ", t or "").strip()
+
+
+def _hora(t: str | None) -> str:
+    import re
+    m = re.match(r"\s*(\d{1,2})h(?:\s*(\d{1,2}))?", t or "")
+    return f"{int(m[1])}h{int(m[2]):02d}" if m and m[2] else (f"{int(m[1])}h" if m else "")
+
+
+def _autores_txt(p, mapa_curto, canon) -> str:
+    nomes_ = []
+    for a in p.get("autores", []):
+        if a.get("tipo") == "executivo":
+            nomes_.append("Prefeitura")
+        elif a.get("tipo") == "vereador":
+            nomes_.append(mapa_curto.get(canon(a["nome"]), a["nome"]))
+        else:
+            nomes_.append(a.get("nome") or a.get("tipo", "").capitalize())
+    return lista_pt(list(dict.fromkeys(nomes_))) if nomes_ else ""
+
+
+def bloco_sessoes(C) -> dict:
+    """Todas as sessões coletadas, com vídeo, presença, documentos e itens apreciados no dia."""
+    from datetime import date
+    D = C["D"]
+    todas = [s for s in npn._carregar(config.PASTA_SESSOES) if s.get("data")]
+    todas.sort(key=lambda s: (s["data"], s["id"]))
+    por_dia = defaultdict(list)
+    for p in D["props"]:
+        for d in p.get("datas_plenario") or []:
+            por_dia[d].append(p)
+    n_no_dia = Counter(s["data"] for s in todas)
+    mapa_curto = {v["nome"]: v["cfg"]["curto"] for v in C["vereadores"]}
+    grupo_de = {sig: k for k, _, sigs in GRUPOS_SESSAO for sig in sigs}
+    hoje = C["hoje"].isoformat()
+    def canon(nome):
+        return D["mapa"].get(nome, nome)
+    lista = []
+    for s in todas:
+        d = date.fromisoformat(s["data"])
+        pres = s.get("presencas") or []
+        presentes = [x for x in pres if x.get("status") == "presente"]
+        faltas = [mapa_curto.get(canon(x["nome"]), x["nome"]) for x in pres if x.get("status") != "presente"]
+        itens = por_dia.get(s["data"], [])
+        grupos = []
+        for k, nome, _ in GRUPOS_SESSAO:
+            ps = sorted((p for p in itens if grupo_de.get(p["sigla"]) == k), key=lambda p: (p["sigla"], p["numero"]))
+            if not ps:
+                continue
+            linhas = []
+            for p in ps:
+                # o placar vale para a última votação do projeto: só aparece na sessão em que ela aconteceu
+                ultima = max(p.get("datas_plenario") or [s["data"]])
+                placar = (p.get("placar") or "").lower().replace("x", " a ") if ultima == s["data"] else ""
+                resumo = D["resumos"].get(str(p["id"]))
+                linhas.append(dict(
+                    sigla=f"{p['sigla']} {p['numero']}/{p['ano']}", url=URL_PROP.format(p["id"]),
+                    texto=resumo or resumir_ementa(p.get("ementa", "")), autores=_autores_txt(p, mapa_curto, canon),
+                    situacao=(p.get("situacao_texto") or "").strip().rstrip("."), placar=placar,
+                    dividida=bool(placar) and not placar.endswith(" a 0")))
+            grupos.append(dict(k=k, nome=nome, n=len(linhas), linhas=linhas))
+        dur = npn._duracao(s)
+        hi, hf = _hora(s.get("hora_inicial")), _hora(s.get("hora_final"))
+        lista.append(dict(
+            id=s["id"], titulo=_titulo_sessao(s.get("titulo")), tipo=s.get("tipo", ""), data=s["data"],
+            data_br=data_br(s["data"]), dia=f"{DIAS_SEMANA[d.weekday()]}, {d.day} de {MESES_LONGOS[d.month - 1]} de {d.year}",
+            mes=f"{MESES_LONGOS[d.month - 1].capitalize()} de {d.year}", ano=d.year,
+            horario=(f"{hi} às {hf}" if hi and hf else hi), duracao=(f"{int(dur)}h{round(60 * (dur % 1)):02d}" if dur else ""),
+            video=_video_id(s.get("video")), url=s.get("url"), pauta=s.get("pauta_pdf"), ata=s.get("ata_pdf"),
+            n_lista=len(pres), n_presentes=len(presentes), faltas=faltas,
+            realizada=bool(pres) or s["data"] < hoje, futura=s["data"] >= hoje and not pres,
+            grupos=grupos, n_itens=sum(g["n"] for g in grupos), divididas=sum(1 for g in grupos for l in g["linhas"] if l["dividida"]),
+            dia_duplo=n_no_dia[s["data"]] > 1))
+    for i, s in enumerate(lista):
+        s["anterior"] = lista[i - 1] if i > 0 else None
+        s["seguinte"] = lista[i + 1] if i + 1 < len(lista) else None
+    passadas = [s for s in lista if not s["futura"]]
+    meses = []
+    for s in reversed(passadas):
+        if not meses or meses[-1]["mes"] != s["mes"]:
+            meses.append(dict(mes=s["mes"], sessoes=[]))
+        meses[-1]["sessoes"].append(s)
+    return dict(todas=lista, meses=meses, proximas=[s for s in lista if s["futura"]],
+                n=len(passadas), com_video=sum(1 for s in passadas if s["video"]),
+                horas=round(sum(npn._duracao(s) for s in todas)))
