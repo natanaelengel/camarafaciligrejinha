@@ -127,6 +127,8 @@ def gerar(saida: Path = SAIDA) -> dict:
              K=RK, cols=cols, cores=dict(cols), fotos={v["slug"]: v["cfg"]["foto"] for v in C["vereadores"]})
     escrever("recursos.html", "recursos.html", titulo="Recursos anunciados pelos vereadores", menu="painel",
              descricao="Verbas de deputados e senadores anunciadas pelos vereadores de Igrejinha. Não são dados oficiais.", R=R)
+    escrever("papel.html", "papel.html", titulo="O papel do vereador", menu="papel",
+             descricao="O que a lei manda o vereador fazer, o que não é função dele e como acompanhar a Câmara de Igrejinha.")
     escrever("termos.html", "termos.html", titulo="Entenda os termos", menu="termos",
              descricao="O que quer dizer cada palavra da Câmara, sem juridiquês.", termos=termos)
     escrever("fontes.html", "fontes.html", titulo="Fontes e método", menu="fontes",

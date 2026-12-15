@@ -2,7 +2,7 @@
 {% block conteudo %}
 <section class="abertura">
 <h1>Entenda os termos</h1>
-<p class="lead">O que cada palavra da Câmara quer dizer, sem juridiquês.</p>
+<p class="lead">O que cada palavra da Câmara quer dizer, sem juridiquês. Para entender o que o vereador faz e o que não é função dele, veja <a href="papel.html">O papel do vereador</a>.</p>
 </section>
 <dl class="termos" style="margin: 0">{% for t in termos %}<div class="termo"><dt>{{ t.termo }}</dt><dd>{{ t.def }}</dd></div>{% endfor %}</dl>
 {% endblock %}
