@@ -1,0 +1,71 @@
+{
+  "id": 98675,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98675",
+  "titulo": "REQ 1185/2026 - Informa à Mesa Diretora a inscrição da chapa para o exercício do ano de 2027, sendo: Presidente: Dirceu Linden Junior; Vice-Presidente: Patricia Silvana Wallauer; Secretária: Neidi Ione Ross Zeni.",
+  "sigla": "REQ",
+  "numero": 1185,
+  "ano": 2026,
+  "ementa": "Informa à Mesa Diretora a inscrição da chapa para o exercício do ano de 2027, sendo: Presidente: Dirceu Linden Junior; Vice-Presidente: Patricia Silvana Wallauer; Secretária: Neidi Ione Ross Zeni.",
+  "autores": [
+    {
+      "nome": "Dirceu Valdir Linden Junior",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 1662
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "partido": "PL",
+      "tipo": "vereador",
+      "id_proponente": 11671
+    }
+  ],
+  "tipo": "Requerimento (REQ)",
+  "inicio_tramitacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573611&md5=2908a262d13916d6259ca249a6fa412c"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-14",
+      "texto": "Cadastrado no Sistema em: 14/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573611&md5=2908a262d13916d6259ca249a6fa412c"
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Protocolado em: 15/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-16T05:38:51"
+}

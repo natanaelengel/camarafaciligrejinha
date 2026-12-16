@@ -1,0 +1,59 @@
+{
+  "id": 98682,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98682",
+  "titulo": "PL 073/2026 - Autoriza o Poder Executivo a repassar recursos ao Conselho de Pais e Mestres (CPM) da EMEI Igrejinhense para aplicação do Projeto INVENTÁRIO – Espaço de Formação, Referência e Experimentação no ano de 2027.",
+  "sigla": "PL",
+  "numero": 73,
+  "ano": 2026,
+  "ementa": "Autoriza o Poder Executivo a repassar recursos ao Conselho de Pais e Mestres (CPM) da EMEI Igrejinhense para aplicação do Projeto INVENTÁRIO – Espaço de Formação, Referência e Experimentação no ano de 2027.",
+  "autores": [
+    {
+      "nome": "Executivo Municipal",
+      "partido": null,
+      "tipo": "executivo",
+      "id_proponente": null
+    }
+  ],
+  "tipo": "Projeto de Lei do Executivo (PL)",
+  "inicio_tramitacao": "2026-12-15",
+  "ultima_movimentacao": "2026-12-15",
+  "documentos": [
+    {
+      "nome": "Redação Original",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22548.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-15",
+      "texto": "Cadastrado no Sistema em: 15/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22548.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Protocolado em: 15/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-16T05:32:42"
+}

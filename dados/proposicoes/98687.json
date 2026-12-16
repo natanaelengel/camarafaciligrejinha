@@ -1,0 +1,78 @@
+{
+  "id": 98687,
+  "url": "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98687",
+  "titulo": "PV 084/2026 - Concede a revisão geral anual dos vencimentos dos servidores públicos da Câmara de Vereadores de Igrejinha.",
+  "sigla": "PV",
+  "numero": 84,
+  "ano": 2026,
+  "ementa": "Concede a revisão geral anual dos vencimentos dos servidores públicos da Câmara de Vereadores de Igrejinha.",
+  "autores": [
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "partido": "PP",
+      "tipo": "vereador",
+      "id_proponente": 11653
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "partido": "PSB",
+      "tipo": "vereador",
+      "id_proponente": 11656
+    },
+    {
+      "nome": "Mesa Diretora",
+      "partido": null,
+      "tipo": "mesa",
+      "id_proponente": null
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "partido": "PSDB",
+      "tipo": "vereador",
+      "id_proponente": 11673
+    }
+  ],
+  "tipo": "Projeto de Lei do Legislativo (PV)",
+  "inicio_tramitacao": "2026-12-15",
+  "ultima_movimentacao": "2026-12-15",
+  "documentos": [
+    {
+      "nome": "Anexo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22553.pdf"
+    }
+  ],
+  "tramitacao": [
+    {
+      "data": "2026-12-15",
+      "texto": "Cadastrado no Sistema em: 15/12/2026",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573668&md5=9f0b18fadca63c53ecd93b580e1c6799",
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22553.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Protocolado em: 15/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    }
+  ],
+  "situacao": "em_tramitacao",
+  "situacao_texto": null,
+  "situacao_data": null,
+  "aprovada": false,
+  "unanimidade": false,
+  "placar": null,
+  "datas_plenario": [
+    "2026-12-15"
+  ],
+  "encaminhada_executivo": false,
+  "respondida_executivo": null,
+  "legislatura": "2025-2028",
+  "versao_dados": 2,
+  "coletado_em": "2026-12-16T05:26:48"
+}

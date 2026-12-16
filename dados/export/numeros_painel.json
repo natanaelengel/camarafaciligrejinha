@@ -1,19 +1,19 @@
 {
- "proposicoes_total": 2959,
+ "proposicoes_total": 2972,
  "por_ano": {
   "2025": 1554,
-  "2026": 1405
+  "2026": 1418
  },
  "por_sigla": {
   "PDP": 976,
   "IND": 516,
-  "REQ": 368,
+  "REQ": 369,
   "VC": 245,
   "PINF": 185,
-  "PL": 163,
-  "PV": 158,
+  "PL": 171,
+  "PV": 159,
   "VP": 139,
-  "EM": 99,
+  "EM": 102,
   "PS": 27,
   "MOC": 25,
   "ME": 15,
@@ -27,17 +27,17 @@
  },
  "leis": {
   "camara": {
-   "total": 164,
+   "total": 165,
    "aprovados": 95,
    "retirados": 47,
    "vetados": 3,
-   "em_votacao": 19
+   "em_votacao": 20
   },
   "prefeitura": {
-   "total": 172,
+   "total": 180,
    "aprovados": 164,
    "retirados": 4,
-   "em_votacao": 4
+   "em_votacao": 12
   }
  },
  "leis_camara_so_nome_de_rua": 59,
@@ -138,14 +138,14 @@
   },
   "Atila Rodrigo de Souza": {
    "partido": "PSDB",
-   "total": 279,
+   "total": 280,
    "siglas": {
     "IND": 46,
     "REQ": 32,
     "VP": 6,
     "PDP": 113,
     "MOC": 17,
-    "PV": 21,
+    "PV": 22,
     "EM": 14,
     "PS": 7,
     "PR": 1,
@@ -154,11 +154,11 @@
     "DL": 1
    },
    "leis": {
-    "total": 21,
+    "total": 22,
     "aprovados": 7,
     "retirados": 10,
     "nome_de_rua": 1,
-    "em_votacao": 4
+    "em_votacao": 5
    },
    "respostas": {
     "pedidos_conserto": {
@@ -192,9 +192,9 @@
   },
   "Dirceu Valdir Linden Junior": {
    "partido": "PSB",
-   "total": 3,
+   "total": 4,
    "siglas": {
-    "REQ": 1,
+    "REQ": 2,
     "MOC": 2
    },
    "leis": {},
@@ -213,14 +213,14 @@
   },
   "Douglas Rodrigues Percoski": {
    "partido": "PSB",
-   "total": 226,
+   "total": 227,
    "siglas": {
     "PDP": 98,
     "REQ": 32,
     "VP": 2,
     "MOC": 13,
     "IND": 41,
-    "PV": 20,
+    "PV": 21,
     "PS": 6,
     "PR": 1,
     "EM": 5,
@@ -228,10 +228,10 @@
     "DL": 1
    },
    "leis": {
-    "total": 20,
+    "total": 21,
     "aprovados": 5,
     "retirados": 11,
-    "em_votacao": 4
+    "em_votacao": 5
    },
    "respostas": {
     "pedidos_conserto": {
@@ -343,7 +343,7 @@
   },
   "Maxwel Luis de Matos": {
    "partido": "PSB",
-   "total": 337,
+   "total": 340,
    "siglas": {
     "VP": 4,
     "MOC": 17,
@@ -355,7 +355,7 @@
     "PINF": 2,
     "PR": 4,
     "PS": 1,
-    "EM": 11,
+    "EM": 14,
     "DL": 1,
     "PELO": 1
    },
@@ -395,13 +395,13 @@
   },
   "Neidi Ione Roos Zeni": {
    "partido": "PP",
-   "total": 819,
+   "total": 821,
    "siglas": {
-    "REQ": 96,
+    "REQ": 97,
     "PDP": 259,
     "IND": 173,
     "VP": 83,
-    "PV": 36,
+    "PV": 37,
     "VC": 121,
     "MOC": 13,
     "EM": 23,
@@ -411,10 +411,11 @@
     "PINF": 1
    },
    "leis": {
-    "total": 37,
+    "total": 38,
     "retirados": 12,
     "aprovados": 25,
-    "nome_de_rua": 10
+    "nome_de_rua": 10,
+    "em_votacao": 1
    },
    "respostas": {
     "pedidos_conserto": {
@@ -455,14 +456,14 @@
   },
   "Neimar Luiz Parreira": {
    "partido": "PP",
-   "total": 340,
+   "total": 342,
    "siglas": {
     "VP": 52,
     "PDP": 31,
     "IND": 28,
     "REQ": 78,
     "MOC": 16,
-    "EM": 16,
+    "EM": 18,
     "PV": 61,
     "VC": 51,
     "PR": 2,
@@ -503,15 +504,15 @@
   },
   "Patricia Silvana Wallauer": {
    "partido": "PL",
-   "total": 273,
+   "total": 276,
    "siglas": {
-    "REQ": 44,
+    "REQ": 45,
     "VP": 18,
     "MOC": 21,
     "PDP": 66,
     "PV": 11,
     "IND": 39,
-    "EM": 21,
+    "EM": 23,
     "VC": 45,
     "PR": 3,
     "PELO": 2,
