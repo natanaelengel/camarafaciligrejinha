@@ -1,8 +1,8 @@
 {
- "proposicoes_total": 2972,
+ "proposicoes_total": 2973,
  "por_ano": {
   "2025": 1554,
-  "2026": 1418
+  "2026": 1419
  },
  "por_sigla": {
   "PDP": 976,
@@ -13,7 +13,7 @@
   "PL": 171,
   "PV": 159,
   "VP": 139,
-  "EM": 102,
+  "EM": 103,
   "PS": 27,
   "MOC": 25,
   "ME": 15,
@@ -275,12 +275,12 @@
   },
   "Eliton Juliano Freitag": {
    "partido": "MDB",
-   "total": 679,
+   "total": 680,
    "siglas": {
     "IND": 85,
     "PDP": 227,
     "REQ": 80,
-    "EM": 34,
+    "EM": 35,
     "VP": 8,
     "PINF": 179,
     "MOC": 16,
