@@ -907,6 +907,7 @@ def bloco_sessoes(C) -> dict:
     from datetime import date
     D = C["D"]
     todas = [s for s in npn._carregar(config.PASTA_SESSOES) if s.get("data")]
+    manuais = (_ler_json(config.DADOS / "site" / "videos_manuais.json", {}) or {}).get("videos", {})
     todas.sort(key=lambda s: (s["data"], s["id"]))
     por_dia = defaultdict(list)
     for p in D["props"]:
@@ -950,7 +951,7 @@ def bloco_sessoes(C) -> dict:
             data_br=data_br(s["data"]), dia=f"{DIAS_SEMANA[d.weekday()]}, {d.day} de {MESES_LONGOS[d.month - 1]} de {d.year}",
             mes=f"{MESES_LONGOS[d.month - 1].capitalize()} de {d.year}", ano=d.year,
             horario=(f"{hi} às {hf}" if hi and hf else hi), duracao=(f"{int(dur)}h{round(60 * (dur % 1)):02d}" if dur else ""),
-            video=_video_id(s.get("video")), url=s.get("url"), pauta=s.get("pauta_pdf"), ata=s.get("ata_pdf"),
+            video=_video_id(s.get("video")) or _video_id(manuais.get(str(s["id"]))), url=s.get("url"), pauta=s.get("pauta_pdf"), ata=s.get("ata_pdf"),
             n_lista=len(pres), n_presentes=len(presentes), faltas=faltas,
             realizada=bool(pres) or s["data"] < hoje, futura=s["data"] >= hoje and not pres,
             grupos=grupos, n_itens=sum(g["n"] for g in grupos), divididas=sum(1 for g in grupos for l in g["linhas"] if l["dividida"]),

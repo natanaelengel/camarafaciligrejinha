@@ -144,7 +144,10 @@ def coletar_sessoes(cli: Cliente, anos: list[int], completo: bool, limite: int |
             salvo = _ler_json(config.PASTA_SESSOES / f"{s['id']}.json")
             recente = bool(salvo and salvo.get("data")) and \
                 (date.today() - date.fromisoformat(salvo["data"])).days <= config.RELER_SESSOES_RECENTES_DIAS
-            incompleta = bool(salvo) and (not salvo.get("ata_pdf") or not salvo.get("presencas"))
+            # relê enquanto faltar ata ou presença; o vídeo, só nos últimos 60 dias (algumas sessões antigas não têm)
+            idade = (date.today() - date.fromisoformat(salvo["data"])).days if salvo and salvo.get("data") else 0
+            incompleta = bool(salvo) and (not salvo.get("ata_pdf") or not salvo.get("presencas")
+                                          or (not salvo.get("video") and idade <= 60))
             if completo or not salvo or recente or incompleta:
                 fila.append(s)
     if limite:
