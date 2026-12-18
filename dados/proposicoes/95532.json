@@ -107,10 +107,10 @@
       "links": []
     }
   ],
-  "situacao": "em_tramitacao",
-  "situacao_texto": null,
-  "situacao_data": null,
-  "aprovada": false,
+  "situacao": "aprovada_por_substitutivo",
+  "situacao_texto": "Prejudicado por Aprovação do Substitutivo 001/25",
+  "situacao_data": "2025-04-29",
+  "aprovada": true,
   "unanimidade": false,
   "placar": null,
   "datas_plenario": [
@@ -123,5 +123,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T16:39:18"
+  "coletado_em": "2026-12-18T09:05:17"
 }

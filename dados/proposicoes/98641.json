@@ -52,11 +52,15 @@
   ],
   "tipo": "Moção (MOC)",
   "inicio_tramitacao": "2026-12-07",
-  "ultima_movimentacao": "2026-12-09",
+  "ultima_movimentacao": "2026-12-10",
   "documentos": [
     {
       "nome": "Redação Original",
       "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573463&md5=20f6e25995667646ab7488e6b424269c"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22521.pdf"
     }
   ],
   "tramitacao": [
@@ -81,6 +85,13 @@
       "data": "2026-12-09",
       "texto": "Aprovado por unanimidade",
       "links": []
+    },
+    {
+      "data": "2026-12-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22521.pdf"
+      ]
     }
   ],
   "situacao": "aprovada",
@@ -96,5 +107,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:20:19"
+  "coletado_em": "2026-12-18T07:00:33"
 }

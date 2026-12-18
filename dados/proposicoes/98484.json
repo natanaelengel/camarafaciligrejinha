@@ -16,7 +16,7 @@
   ],
   "tipo": "Projeto de Lei do Executivo (PL)",
   "inicio_tramitacao": "2026-10-30",
-  "ultima_movimentacao": "2026-12-09",
+  "ultima_movimentacao": "2026-12-10",
   "documentos": [
     {
       "nome": "Redação Original",
@@ -29,6 +29,10 @@
     {
       "nome": "Anexo",
       "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_de_orcamento_financas_e_contas_publicas&url=uploads/22508.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22535.pdf"
     }
   ],
   "tramitacao": [
@@ -84,6 +88,13 @@
       "data": "2026-12-09",
       "texto": "Aprovado por unanimidade",
       "links": []
+    },
+    {
+      "data": "2026-12-10",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22535.pdf"
+      ]
     }
   ],
   "situacao": "aprovada",
@@ -100,5 +111,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:27:08"
+  "coletado_em": "2026-12-18T08:32:17"
 }

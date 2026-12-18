@@ -16,7 +16,7 @@
   ],
   "tipo": "Pedido de Providências (PDP)",
   "inicio_tramitacao": "2026-11-11",
-  "ultima_movimentacao": "2026-11-17",
+  "ultima_movimentacao": "2026-12-17",
   "documentos": [
     {
       "nome": "Redação Original",
@@ -25,6 +25,10 @@
     {
       "nome": "Encaminhado para o Executivo",
       "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22331.pdf"
+    },
+    {
+      "nome": "Resposta",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=resposta&url=uploads/22559.pdf"
     }
   ],
   "tramitacao": [
@@ -56,6 +60,13 @@
       "links": [
         "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22331.pdf"
       ]
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Resposta",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22559.pdf"
+      ]
     }
   ],
   "situacao": "deferida",
@@ -68,8 +79,8 @@
     "2026-11-16"
   ],
   "encaminhada_executivo": true,
-  "respondida_executivo": false,
+  "respondida_executivo": true,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:25:17"
+  "coletado_em": "2026-12-18T08:15:52"
 }

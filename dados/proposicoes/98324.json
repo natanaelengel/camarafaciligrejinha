@@ -16,11 +16,23 @@
   ],
   "tipo": "Projeto de Lei do Legislativo (PV)",
   "inicio_tramitacao": "2026-09-14",
-  "ultima_movimentacao": "2026-09-16",
+  "ultima_movimentacao": "2026-12-17",
   "documentos": [
     {
       "nome": "Anexo",
       "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/21824.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573690&md5=62528086566443a55d79452f6c729c5d"
+    },
+    {
+      "nome": "Redação Final",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_final&url=uploads/22596.pdf"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22597.pdf"
     }
   ],
   "tramitacao": [
@@ -53,20 +65,57 @@
       "links": [
         "https://igrejinha.votacaoeletronica.inf.br/?sec=proposicao&id=98632"
       ]
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573690&md5=62528086566443a55d79452f6c729c5d"
+      ]
+    },
+    {
+      "data": "2026-12-15",
+      "texto": "Apreciação em Plenário em: 15/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-16",
+      "texto": "Aprovado por unanimidade com emenda",
+      "links": []
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Encaminhado para Redação Final",
+      "links": []
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Redação Final",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22596.pdf"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22597.pdf"
+      ]
     }
   ],
-  "situacao": "em_tramitacao",
-  "situacao_texto": null,
-  "situacao_data": null,
-  "aprovada": false,
-  "unanimidade": false,
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade com emenda",
+  "situacao_data": "2026-12-16",
+  "aprovada": true,
+  "unanimidade": true,
   "placar": null,
   "datas_plenario": [
-    "2026-09-15"
+    "2026-09-15",
+    "2026-12-15"
   ],
   "encaminhada_executivo": false,
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:34:27"
+  "coletado_em": "2026-12-18T08:39:40"
 }

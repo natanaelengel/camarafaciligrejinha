@@ -22,7 +22,7 @@
   ],
   "tipo": "Projeto de Lei do Legislativo (PV)",
   "inicio_tramitacao": "2026-11-04",
-  "ultima_movimentacao": "2026-12-09",
+  "ultima_movimentacao": "2026-12-10",
   "documentos": [
     {
       "nome": "Anexo",
@@ -31,6 +31,10 @@
     {
       "nome": "Parecer Jurídico",
       "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573503&md5=364aca188e560a5db3da1da8beb2d1ea"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22539.pdf"
     }
   ],
   "tramitacao": [
@@ -73,6 +77,13 @@
       "data": "2026-12-09",
       "texto": "Aprovado por unanimidade",
       "links": []
+    },
+    {
+      "data": "2026-12-10",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22539.pdf"
+      ]
     }
   ],
   "situacao": "aprovada",
@@ -89,5 +100,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:26:44"
+  "coletado_em": "2026-12-18T08:31:53"
 }

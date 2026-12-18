@@ -16,11 +16,15 @@
   ],
   "tipo": "Votos de Congratulações (VC)",
   "inicio_tramitacao": "2026-12-01",
-  "ultima_movimentacao": "2026-12-09",
+  "ultima_movimentacao": "2026-12-10",
   "documentos": [
     {
       "nome": "Redação Original",
       "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573332&md5=3d499eef57a2a673f67f87cca2385cb5"
+    },
+    {
+      "nome": "Encaminhado para o Destinatário",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_destinatario&url=uploads/22532.pdf"
     }
   ],
   "tramitacao": [
@@ -45,6 +49,13 @@
       "data": "2026-12-09",
       "texto": "Aprovado por unanimidade",
       "links": []
+    },
+    {
+      "data": "2026-12-10",
+      "texto": "Encaminhado para o Destinatário",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22532.pdf"
+      ]
     }
   ],
   "situacao": "aprovada",
@@ -60,5 +71,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:20:57"
+  "coletado_em": "2026-12-18T07:11:55"
 }

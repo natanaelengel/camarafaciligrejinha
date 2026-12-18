@@ -1,8 +1,8 @@
 {
- "proposicoes_total": 2973,
+ "proposicoes_total": 2976,
  "por_ano": {
   "2025": 1554,
-  "2026": 1419
+  "2026": 1422
  },
  "por_sigla": {
   "PDP": 976,
@@ -13,7 +13,7 @@
   "PL": 171,
   "PV": 159,
   "VP": 139,
-  "EM": 103,
+  "EM": 106,
   "PS": 27,
   "MOC": 25,
   "ME": 15,
@@ -28,16 +28,17 @@
  "leis": {
   "camara": {
    "total": 165,
-   "aprovados": 95,
+   "aprovados": 96,
    "retirados": 47,
    "vetados": 3,
-   "em_votacao": 20
+   "em_votacao": 19
   },
   "prefeitura": {
    "total": 180,
-   "aprovados": 164,
+   "aprovados": 167,
    "retirados": 4,
-   "em_votacao": 12
+   "rejeitados": 1,
+   "em_votacao": 8
   }
  },
  "leis_camara_so_nome_de_rua": 59,
@@ -45,31 +46,31 @@
   "pedidos_conserto": {
    "total": 976,
    "retirados": 5,
-   "respondidos": 937,
-   "sem_resposta": 22,
+   "respondidos": 947,
+   "sem_resposta": 21,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 12,
+   "nao_enviados": 3,
    "dias_ate_resposta_mediana": 20,
-   "respondidos_em_ate_30_dias": 720
+   "respondidos_em_ate_30_dias": 730
   },
   "perguntas_oficiais": {
    "total": 185,
    "respondidos": 175,
    "retirados": 1,
-   "sem_resposta": 6,
-   "nao_enviados": 3,
+   "sem_resposta": 7,
+   "nao_enviados": 2,
    "dias_ate_resposta_mediana": 21,
    "respondidos_em_ate_30_dias": 119
   },
   "indicacoes": {
    "total": 516,
-   "respondidos": 486,
+   "respondidos": 493,
    "retirados": 3,
    "sem_resposta": 11,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 16,
+   "nao_enviados": 9,
    "dias_ate_resposta_mediana": 19,
-   "respondidos_em_ate_30_dias": 393
+   "respondidos_em_ate_30_dias": 400
   }
  },
  "sessoes": {
@@ -163,9 +164,8 @@
    "respostas": {
     "pedidos_conserto": {
      "total": 113,
-     "respondidos": 107,
-     "sem_resposta": 5,
-     "nao_enviados": 1
+     "respondidos": 110,
+     "sem_resposta": 3
     },
     "perguntas_oficiais": {
      "total": 2,
@@ -173,8 +173,8 @@
     },
     "indicacoes": {
      "total": 46,
-     "respondidos": 42,
-     "sem_resposta": 2,
+     "respondidos": 43,
+     "sem_resposta": 1,
      "retirados": 2
     }
    },
@@ -229,24 +229,22 @@
    },
    "leis": {
     "total": 21,
-    "aprovados": 5,
+    "aprovados": 6,
     "retirados": 11,
-    "em_votacao": 5
+    "em_votacao": 4
    },
    "respostas": {
     "pedidos_conserto": {
      "total": 98,
-     "respondidos": 94,
+     "respondidos": 95,
      "retirados": 1,
-     "sem_resposta": 1,
-     "nao_enviados": 2
+     "sem_resposta": 2
     },
     "perguntas_oficiais": {},
     "indicacoes": {
      "total": 41,
-     "respondidos": 39,
-     "sem_resposta": 1,
-     "nao_enviados": 1
+     "respondidos": 40,
+     "sem_resposta": 1
     }
    },
    "presenca": {
@@ -275,12 +273,12 @@
   },
   "Eliton Juliano Freitag": {
    "partido": "MDB",
-   "total": 680,
+   "total": 682,
    "siglas": {
     "IND": 85,
     "PDP": 227,
     "REQ": 80,
-    "EM": 35,
+    "EM": 37,
     "VP": 8,
     "PINF": 179,
     "MOC": 16,
@@ -303,21 +301,21 @@
      "total": 227,
      "retirados": 3,
      "respondidos": 216,
-     "sem_resposta": 4,
-     "nao_enviados": 4
+     "sem_resposta": 7,
+     "nao_enviados": 1
     },
     "perguntas_oficiais": {
      "total": 179,
      "respondidos": 169,
      "retirados": 1,
-     "sem_resposta": 6,
-     "nao_enviados": 3
+     "sem_resposta": 7,
+     "nao_enviados": 2
     },
     "indicacoes": {
      "total": 85,
      "respondidos": 80,
-     "sem_resposta": 1,
-     "nao_enviados": 4
+     "sem_resposta": 4,
+     "nao_enviados": 1
     }
    },
    "presenca": {
@@ -420,9 +418,9 @@
    "respostas": {
     "pedidos_conserto": {
      "total": 259,
-     "respondidos": 251,
-     "sem_resposta": 6,
-     "nao_enviados": 2
+     "respondidos": 256,
+     "sem_resposta": 2,
+     "nao_enviados": 1
     },
     "perguntas_oficiais": {
      "total": 1,
@@ -430,8 +428,8 @@
     },
     "indicacoes": {
      "total": 173,
-     "respondidos": 167,
-     "sem_resposta": 5,
+     "respondidos": 171,
+     "sem_resposta": 1,
      "nao_enviados": 1
     }
    },
@@ -456,14 +454,14 @@
   },
   "Neimar Luiz Parreira": {
    "partido": "PP",
-   "total": 342,
+   "total": 343,
    "siglas": {
     "VP": 52,
     "PDP": 31,
     "IND": 28,
     "REQ": 78,
     "MOC": 16,
-    "EM": 18,
+    "EM": 19,
     "PV": 61,
     "VC": 51,
     "PR": 2,
@@ -487,7 +485,7 @@
     "indicacoes": {
      "total": 28,
      "respondidos": 27,
-     "nao_enviados": 1
+     "sem_resposta": 1
     }
    },
    "presenca": {
@@ -504,7 +502,7 @@
   },
   "Patricia Silvana Wallauer": {
    "partido": "PL",
-   "total": 276,
+   "total": 277,
    "siglas": {
     "REQ": 45,
     "VP": 18,
@@ -512,7 +510,7 @@
     "PDP": 66,
     "PV": 11,
     "IND": 39,
-    "EM": 23,
+    "EM": 24,
     "VC": 45,
     "PR": 3,
     "PELO": 2,
@@ -529,15 +527,14 @@
     "pedidos_conserto": {
      "total": 66,
      "respondidos": 62,
-     "sem_resposta": 3,
-     "nao_enviados": 1
+     "sem_resposta": 4
     },
     "perguntas_oficiais": {},
     "indicacoes": {
      "total": 39,
-     "respondidos": 33,
-     "sem_resposta": 2,
-     "nao_enviados": 4
+     "respondidos": 34,
+     "sem_resposta": 3,
+     "nao_enviados": 2
     }
    },
    "presenca": {
@@ -584,9 +581,8 @@
    "respostas": {
     "pedidos_conserto": {
      "total": 32,
-     "respondidos": 30,
-     "sem_resposta": 1,
-     "nao_enviados": 1
+     "respondidos": 31,
+     "sem_resposta": 1
     },
     "perguntas_oficiais": {
      "total": 1,

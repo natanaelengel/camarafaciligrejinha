@@ -22,7 +22,7 @@
   ],
   "tipo": "Projeto de Lei do Legislativo (PV)",
   "inicio_tramitacao": "2026-08-21",
-  "ultima_movimentacao": "2026-12-09",
+  "ultima_movimentacao": "2026-12-10",
   "documentos": [
     {
       "nome": "Anexo",
@@ -39,6 +39,10 @@
     {
       "nome": "Parecer da Comissão Comissão Permanente de Infraestrutura, Desenvolvimento, Educação, Bem-Estar Social e Saúde – CIDEBS",
       "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=parecer_da_comissao_comissao_permanente_de_infraestrutura_desenvolvimento_educacao_bem-estar_social_e_saude_–_cidebs&url=uploads/22387.docx"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22536.pdf"
     }
   ],
   "tramitacao": [
@@ -117,6 +121,13 @@
       "data": "2026-12-09",
       "texto": "Aprovado por unanimidade",
       "links": []
+    },
+    {
+      "data": "2026-12-10",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22536.pdf"
+      ]
     }
   ],
   "situacao": "aprovada",
@@ -134,5 +145,5 @@
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-10T14:39:01"
+  "coletado_em": "2026-12-18T08:44:23"
 }
