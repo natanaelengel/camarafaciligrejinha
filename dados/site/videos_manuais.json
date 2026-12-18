@@ -1,4 +1,6 @@
 {
  "_leia": "Links de vídeo do YouTube para sessões cuja página no site da Câmara ainda não tem o vídeo. Chave: número da sessão no site da Câmara (o mesmo do endereço do Câmara Fácil, ex.: sessoes/1435.html). Quando a Câmara publicar o vídeo na página dela, o dela passa a valer.",
- "videos": {}
+ "videos": {
+  "1435": "https://www.youtube.com/watch?v=UhVegctPU2g"
+ }
 }
