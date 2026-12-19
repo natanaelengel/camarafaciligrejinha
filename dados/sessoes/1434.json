@@ -12,20 +12,8 @@
   "video": "https://www.youtube.com/embed/ADgbVvyQeOo",
   "presencas": [
     {
-      "nome": "Maxwel Luis de Matos",
-      "id_vereador_site": 1044,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Neidi Ione Roos Zeni",
-      "id_vereador_site": 1019,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Silvestre de Oliveira Garcia",
-      "id_vereador_site": 1014,
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -36,20 +24,26 @@
       "status_texto": "Compareceu"
     },
     {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
       "nome": "Dirceu Valdir Linden Junior",
       "id_vereador_site": 1004,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Patricia Silvana Wallauer",
-      "id_vereador_site": 1045,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Eliton Juliano Freitag",
-      "id_vereador_site": 1041,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -60,13 +54,19 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Atila Rodrigo de Souza",
-      "id_vereador_site": 1042,
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
       "status": "presente",
       "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "9/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-18T09:05:39"
+  "coletado_em": "2026-12-19T06:04:41"
 }

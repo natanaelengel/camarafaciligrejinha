@@ -1,12 +1,12 @@
 {
-  "inicio": "2026-12-18T03:22:24",
+  "inicio": "2026-12-19T03:20:05",
   "anos": [
     2025,
     2026
   ],
-  "proposicoes_lidas": 802,
+  "proposicoes_lidas": 0,
   "proposicoes_erros": 0,
-  "sessoes_lidas": 7,
+  "sessoes_lidas": 6,
   "sessoes_erros": 0,
   "gastos_anos": [
     2025,
@@ -15,6 +15,6 @@
   "exportadas_proposicoes": 2976,
   "exportadas_sessoes": 96,
   "vereadores_no_resumo": 11,
-  "fim": "2026-12-18T09:06:00",
-  "requisicoes": 961
+  "fim": "2026-12-19T06:25:29",
+  "requisicoes": 158
 }
