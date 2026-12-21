@@ -18,6 +18,12 @@
       "status_texto": "Não compareceu"
     },
     {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
       "nome": "Silvestre de Oliveira Garcia",
       "id_vereador_site": 1014,
       "status": "ausente",
@@ -26,6 +32,12 @@
     {
       "nome": "Neimar Luiz Parreira",
       "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -42,20 +54,8 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Maxwel Luis de Matos",
-      "id_vereador_site": 1044,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
       "nome": "Eliton Juliano Freitag",
       "id_vereador_site": 1041,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Douglas Rodrigues Percoski",
-      "id_vereador_site": 1017,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -68,5 +68,5 @@
   ],
   "presentes_resumo": "7/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-20T05:33:32"
+  "coletado_em": "2026-12-21T08:14:22"
 }

@@ -12,8 +12,8 @@
   "video": "https://www.youtube.com/embed/PzU_ZgyunaA",
   "presencas": [
     {
-      "nome": "Ana Maria de Oliveira de Sá",
-      "id_vereador_site": 1043,
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -24,20 +24,20 @@
       "status_texto": "Compareceu"
     },
     {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "ausente",
+      "status_texto": "Não compareceu"
+    },
+    {
       "nome": "Atila Rodrigo de Souza",
       "id_vereador_site": 1042,
       "status": "presente",
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Eliton Juliano Freitag",
-      "id_vereador_site": 1041,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Silvestre de Oliveira Garcia",
-      "id_vereador_site": 1014,
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -54,19 +54,19 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Douglas Rodrigues Percoski",
-      "id_vereador_site": 1017,
-      "status": "ausente",
-      "status_texto": "Não compareceu"
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
     },
     {
-      "nome": "Patricia Silvana Wallauer",
-      "id_vereador_site": 1045,
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
       "status": "presente",
       "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "8/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-20T05:28:07"
+  "coletado_em": "2026-12-21T08:14:14"
 }
