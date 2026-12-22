@@ -47,9 +47,9 @@
    "total": 976,
    "retirados": 5,
    "respondidos": 947,
-   "sem_resposta": 21,
+   "sem_resposta": 23,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 3,
+   "nao_enviados": 1,
    "dias_ate_resposta_mediana": 20,
    "respondidos_em_ate_30_dias": 730
   },
@@ -57,8 +57,7 @@
    "total": 185,
    "respondidos": 175,
    "retirados": 1,
-   "sem_resposta": 7,
-   "nao_enviados": 2,
+   "sem_resposta": 9,
    "dias_ate_resposta_mediana": 21,
    "respondidos_em_ate_30_dias": 119
   },
@@ -66,9 +65,9 @@
    "total": 516,
    "respondidos": 493,
    "retirados": 3,
-   "sem_resposta": 11,
+   "sem_resposta": 19,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 9,
+   "nao_enviados": 1,
    "dias_ate_resposta_mediana": 19,
    "respondidos_em_ate_30_dias": 400
   }
@@ -81,9 +80,9 @@
    "faltas": 16
   },
   "2026": {
-   "sessoes": 45,
-   "horas": 112.7,
-   "presenca_media": 96.8,
+   "sessoes": 46,
+   "horas": 116.9,
+   "presenca_media": 96.9,
    "faltas": 13
   }
  },
@@ -184,8 +183,8 @@
      "presente": 50
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 45
+     "na_lista": 46,
+     "presente": 46
     }
    },
    "faltas": {}
@@ -205,8 +204,8 @@
    },
    "presenca": {
     "2026": {
-     "na_lista": 1,
-     "presente": 1
+     "na_lista": 2,
+     "presente": 2
     }
    },
    "faltas": {}
@@ -253,8 +252,8 @@
      "presente": 46
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 42
+     "na_lista": 46,
+     "presente": 43
     }
    },
    "faltas": {
@@ -301,21 +300,18 @@
      "total": 227,
      "retirados": 3,
      "respondidos": 216,
-     "sem_resposta": 7,
-     "nao_enviados": 1
+     "sem_resposta": 8
     },
     "perguntas_oficiais": {
      "total": 179,
      "respondidos": 169,
      "retirados": 1,
-     "sem_resposta": 7,
-     "nao_enviados": 2
+     "sem_resposta": 9
     },
     "indicacoes": {
      "total": 85,
      "respondidos": 80,
-     "sem_resposta": 4,
-     "nao_enviados": 1
+     "sem_resposta": 5
     }
    },
    "presenca": {
@@ -324,8 +320,8 @@
      "presente": 47
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 44
+     "na_lista": 46,
+     "presente": 45
     }
    },
    "faltas": {
@@ -366,8 +362,7 @@
     "pedidos_conserto": {
      "total": 142,
      "respondidos": 139,
-     "sem_resposta": 2,
-     "nao_enviados": 1
+     "sem_resposta": 3
     },
     "perguntas_oficiais": {
      "total": 2,
@@ -376,7 +371,7 @@
     "indicacoes": {
      "total": 62,
      "respondidos": 57,
-     "nao_enviados": 5
+     "sem_resposta": 5
     }
    },
    "presenca": {
@@ -385,8 +380,8 @@
      "presente": 50
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 45
+     "na_lista": 46,
+     "presente": 46
     }
    },
    "faltas": {}
@@ -439,8 +434,8 @@
      "presente": 49
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 44
+     "na_lista": 46,
+     "presente": 45
     }
    },
    "faltas": {
@@ -494,8 +489,8 @@
      "presente": 50
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 45
+     "na_lista": 46,
+     "presente": 46
     }
    },
    "faltas": {}
@@ -533,8 +528,7 @@
     "indicacoes": {
      "total": 39,
      "respondidos": 34,
-     "sem_resposta": 3,
-     "nao_enviados": 2
+     "sem_resposta": 5
     }
    },
    "presenca": {
@@ -543,8 +537,8 @@
      "presente": 49
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 44
+     "na_lista": 46,
+     "presente": 45
     }
    },
    "faltas": {
@@ -599,8 +593,8 @@
      "presente": 43
     },
     "2026": {
-     "na_lista": 45,
-     "presente": 38
+     "na_lista": 46,
+     "presente": 39
     }
    },
    "faltas": {
