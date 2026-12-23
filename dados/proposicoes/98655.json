@@ -16,11 +16,15 @@
   ],
   "tipo": "Indicação (IND)",
   "inicio_tramitacao": "2026-12-09",
-  "ultima_movimentacao": "2026-12-14",
+  "ultima_movimentacao": "2026-12-17",
   "documentos": [
     {
       "nome": "Redação Original",
       "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573549&md5=d30dd8462b6faf90715c0749a89acf80"
+    },
+    {
+      "nome": "Encaminhado para o Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_o_executivo&url=uploads/22588.pdf"
     }
   ],
   "tramitacao": [
@@ -40,6 +44,13 @@
       "data": "2026-12-14",
       "texto": "Apreciação em Plenário em: 15/12/2026",
       "links": []
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Encaminhado para o Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22588.pdf"
+      ]
     }
   ],
   "situacao": "em_tramitacao",
@@ -51,9 +62,9 @@
   "datas_plenario": [
     "2026-12-15"
   ],
-  "encaminhada_executivo": false,
-  "respondida_executivo": null,
+  "encaminhada_executivo": true,
+  "respondida_executivo": false,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-15T06:36:59"
+  "coletado_em": "2026-12-23T05:08:54"
 }

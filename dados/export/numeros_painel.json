@@ -47,9 +47,8 @@
    "total": 976,
    "retirados": 5,
    "respondidos": 947,
-   "sem_resposta": 23,
+   "sem_resposta": 24,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 1,
    "dias_ate_resposta_mediana": 20,
    "respondidos_em_ate_30_dias": 730
   },
@@ -65,9 +64,8 @@
    "total": 516,
    "respondidos": 493,
    "retirados": 3,
-   "sem_resposta": 19,
+   "sem_resposta": 20,
    "sem_resposta_ha_mais_de_30_dias": 1,
-   "nao_enviados": 1,
    "dias_ate_resposta_mediana": 19,
    "respondidos_em_ate_30_dias": 400
   }
@@ -414,8 +412,7 @@
     "pedidos_conserto": {
      "total": 259,
      "respondidos": 256,
-     "sem_resposta": 2,
-     "nao_enviados": 1
+     "sem_resposta": 3
     },
     "perguntas_oficiais": {
      "total": 1,
@@ -424,8 +421,7 @@
     "indicacoes": {
      "total": 173,
      "respondidos": 171,
-     "sem_resposta": 1,
-     "nao_enviados": 1
+     "sem_resposta": 2
     }
    },
    "presenca": {
