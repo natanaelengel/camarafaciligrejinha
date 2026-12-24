@@ -28,17 +28,16 @@
  "leis": {
   "camara": {
    "total": 165,
-   "aprovados": 96,
+   "aprovados": 97,
    "retirados": 47,
    "vetados": 3,
-   "em_votacao": 19
+   "em_votacao": 18
   },
   "prefeitura": {
    "total": 180,
-   "aprovados": 167,
+   "aprovados": 175,
    "retirados": 4,
-   "rejeitados": 1,
-   "em_votacao": 8
+   "rejeitados": 1
   }
  },
  "leis_camara_so_nome_de_rua": 59,
@@ -153,10 +152,10 @@
    },
    "leis": {
     "total": 22,
-    "aprovados": 7,
+    "aprovados": 8,
     "retirados": 10,
     "nome_de_rua": 1,
-    "em_votacao": 5
+    "em_votacao": 4
    },
    "respostas": {
     "pedidos_conserto": {
@@ -226,9 +225,9 @@
    },
    "leis": {
     "total": 21,
-    "aprovados": 6,
+    "aprovados": 7,
     "retirados": 11,
-    "em_votacao": 4
+    "em_votacao": 3
    },
    "respostas": {
     "pedidos_conserto": {
@@ -404,9 +403,8 @@
    "leis": {
     "total": 38,
     "retirados": 12,
-    "aprovados": 25,
-    "nome_de_rua": 10,
-    "em_votacao": 1
+    "aprovados": 26,
+    "nome_de_rua": 10
    },
    "respostas": {
     "pedidos_conserto": {

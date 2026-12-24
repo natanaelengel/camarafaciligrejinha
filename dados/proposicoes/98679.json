@@ -16,11 +16,19 @@
   ],
   "tipo": "Projeto de Lei do Executivo (PL)",
   "inicio_tramitacao": "2026-12-15",
-  "ultima_movimentacao": "2026-12-15",
+  "ultima_movimentacao": "2026-12-21",
   "documentos": [
     {
       "nome": "Redação Original",
       "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=redacao_original&url=uploads/22545.pdf"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573749&md5=adfdfc48547a91b9d6c0352174b01d86"
+    },
+    {
+      "nome": "Encaminhado para Sanção pelo Executivo",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=encaminhado_para_sancao_pelo_executivo&url=uploads/22599.pdf"
     }
   ],
   "tramitacao": [
@@ -40,20 +48,50 @@
       "data": "2026-12-15",
       "texto": "Apreciação em Plenário em: 15/12/2026",
       "links": []
+    },
+    {
+      "data": "2026-12-16",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573749&md5=adfdfc48547a91b9d6c0352174b01d86"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Apreciação em Plenário em: 17/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-18",
+      "texto": "Aprovado por unanimidade",
+      "links": []
+    },
+    {
+      "data": "2026-12-21",
+      "texto": "Encaminhado para Sanção pelo Executivo",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/pdf.view.php?filename=Arquivo&url=uploads/22599.pdf"
+      ]
     }
   ],
-  "situacao": "em_tramitacao",
-  "situacao_texto": null,
-  "situacao_data": null,
-  "aprovada": false,
-  "unanimidade": false,
+  "situacao": "aprovada",
+  "situacao_texto": "Aprovado por unanimidade",
+  "situacao_data": "2026-12-18",
+  "aprovada": true,
+  "unanimidade": true,
   "placar": null,
   "datas_plenario": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
   ],
   "encaminhada_executivo": false,
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-16T05:32:51"
+  "coletado_em": "2026-12-24T05:09:46"
 }

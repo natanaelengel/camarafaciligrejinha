@@ -18,12 +18,6 @@
       "status_texto": "Não compareceu"
     },
     {
-      "nome": "Eliton Juliano Freitag",
-      "id_vereador_site": 1041,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
       "nome": "Atila Rodrigo de Souza",
       "id_vereador_site": 1042,
       "status": "presente",
@@ -38,6 +32,18 @@
     {
       "nome": "Neidi Ione Roos Zeni",
       "id_vereador_site": 1019,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -58,15 +64,9 @@
       "id_vereador_site": 1044,
       "status": "presente",
       "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Ana Maria de Oliveira de Sá",
-      "id_vereador_site": 1043,
-      "status": "presente",
-      "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "8/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-23T05:15:03"
+  "coletado_em": "2026-12-24T05:28:55"
 }

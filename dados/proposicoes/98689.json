@@ -34,11 +34,15 @@
   ],
   "tipo": "Emenda (EM)",
   "inicio_tramitacao": "2026-12-15",
-  "ultima_movimentacao": "2026-12-15",
+  "ultima_movimentacao": "2026-12-18",
   "documentos": [
     {
       "nome": "Redação Original",
       "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573672&md5=c67509c1637cb975c99dda273de1f0e0"
+    },
+    {
+      "nome": "Parecer Jurídico",
+      "url": "https://igrejinha.votacaoeletronica.inf.br/view.php?id=573745&md5=adfdfc48547a91b9d6c0352174b01d86"
     }
   ],
   "tramitacao": [
@@ -58,20 +62,43 @@
       "data": "2026-12-15",
       "texto": "Apreciação em Plenário em: 15/12/2026",
       "links": []
+    },
+    {
+      "data": "2026-12-16",
+      "texto": "Encaminha à Procuradoria Jurídica",
+      "links": []
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Parecer Jurídico",
+      "links": [
+        "https://igrejinha.votacaoeletronica.inf.br/tramitacao.texto.php?id=573745&md5=adfdfc48547a91b9d6c0352174b01d86"
+      ]
+    },
+    {
+      "data": "2026-12-17",
+      "texto": "Apreciação em Plenário em: 17/12/2026",
+      "links": []
+    },
+    {
+      "data": "2026-12-18",
+      "texto": "Rejeitado",
+      "links": []
     }
   ],
-  "situacao": "em_tramitacao",
-  "situacao_texto": null,
-  "situacao_data": null,
+  "situacao": "rejeitada",
+  "situacao_texto": "Rejeitado",
+  "situacao_data": "2026-12-18",
   "aprovada": false,
   "unanimidade": false,
   "placar": null,
   "datas_plenario": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
   ],
   "encaminhada_executivo": false,
   "respondida_executivo": null,
   "legislatura": "2025-2028",
   "versao_dados": 2,
-  "coletado_em": "2026-12-16T05:26:42"
+  "coletado_em": "2026-12-24T05:03:25"
 }

@@ -12,44 +12,14 @@
   "video": "https://www.youtube.com/embed/qV9N8d5Ifaw",
   "presencas": [
     {
-      "nome": "Atila Rodrigo de Souza",
-      "id_vereador_site": 1042,
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
       "status": "presente",
       "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Maxwel Luis de Matos",
-      "id_vereador_site": 1044,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Eliton Juliano Freitag",
-      "id_vereador_site": 1041,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Neidi Ione Roos Zeni",
-      "id_vereador_site": 1019,
-      "status": "ausente",
-      "status_texto": "Não compareceu"
     },
     {
       "nome": "Douglas Rodrigues Percoski",
       "id_vereador_site": 1017,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Ana Maria de Oliveira de Sá",
-      "id_vereador_site": 1043,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Patricia Silvana Wallauer",
-      "id_vereador_site": 1045,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -64,9 +34,39 @@
       "id_vereador_site": 1014,
       "status": "ausente",
       "status_texto": "Não compareceu"
+    },
+    {
+      "nome": "Maxwel Luis de Matos",
+      "id_vereador_site": 1044,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
+      "status": "ausente",
+      "status_texto": "Não compareceu"
+    },
+    {
+      "nome": "Eliton Juliano Freitag",
+      "id_vereador_site": 1041,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "7/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-23T05:15:11"
+  "coletado_em": "2026-12-24T05:34:19"
 }
