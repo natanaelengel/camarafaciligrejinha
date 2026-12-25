@@ -18,20 +18,14 @@
       "status_texto": "Compareceu"
     },
     {
+      "nome": "Neimar Luiz Parreira",
+      "id_vereador_site": 1006,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
       "nome": "Patricia Silvana Wallauer",
       "id_vereador_site": 1045,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Silvestre de Oliveira Garcia",
-      "id_vereador_site": 1014,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Douglas Rodrigues Percoski",
-      "id_vereador_site": 1017,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -42,14 +36,26 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Atila Rodrigo de Souza",
-      "id_vereador_site": 1042,
+      "nome": "Neidi Ione Roos Zeni",
+      "id_vereador_site": 1019,
       "status": "presente",
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Neidi Ione Roos Zeni",
-      "id_vereador_site": 1019,
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -58,15 +64,9 @@
       "id_vereador_site": 1044,
       "status": "presente",
       "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Neimar Luiz Parreira",
-      "id_vereador_site": 1006,
-      "status": "presente",
-      "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "9/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-24T05:16:29"
+  "coletado_em": "2026-12-25T05:36:46"
 }
