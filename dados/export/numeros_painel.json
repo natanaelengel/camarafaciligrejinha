@@ -47,7 +47,7 @@
    "retirados": 5,
    "respondidos": 947,
    "sem_resposta": 24,
-   "sem_resposta_ha_mais_de_30_dias": 1,
+   "sem_resposta_ha_mais_de_30_dias": 12,
    "dias_ate_resposta_mediana": 20,
    "respondidos_em_ate_30_dias": 730
   },
@@ -56,6 +56,7 @@
    "respondidos": 175,
    "retirados": 1,
    "sem_resposta": 9,
+   "sem_resposta_ha_mais_de_30_dias": 6,
    "dias_ate_resposta_mediana": 21,
    "respondidos_em_ate_30_dias": 119
   },
@@ -64,7 +65,7 @@
    "respondidos": 493,
    "retirados": 3,
    "sem_resposta": 20,
-   "sem_resposta_ha_mais_de_30_dias": 1,
+   "sem_resposta_ha_mais_de_30_dias": 4,
    "dias_ate_resposta_mediana": 19,
    "respondidos_em_ate_30_dias": 400
   }
