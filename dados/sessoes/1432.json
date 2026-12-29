@@ -12,24 +12,6 @@
   "video": "https://www.youtube.com/embed/PzU_ZgyunaA",
   "presencas": [
     {
-      "nome": "Patricia Silvana Wallauer",
-      "id_vereador_site": 1045,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Atila Rodrigo de Souza",
-      "id_vereador_site": 1042,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
-      "nome": "Silvestre de Oliveira Garcia",
-      "id_vereador_site": 1014,
-      "status": "presente",
-      "status_texto": "Compareceu"
-    },
-    {
       "nome": "Neidi Ione Roos Zeni",
       "id_vereador_site": 1019,
       "status": "presente",
@@ -42,10 +24,10 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Douglas Rodrigues Percoski",
-      "id_vereador_site": 1017,
-      "status": "ausente",
-      "status_texto": "Não compareceu"
+      "nome": "Ana Maria de Oliveira de Sá",
+      "id_vereador_site": 1043,
+      "status": "presente",
+      "status_texto": "Compareceu"
     },
     {
       "nome": "Neimar Luiz Parreira",
@@ -54,8 +36,8 @@
       "status_texto": "Compareceu"
     },
     {
-      "nome": "Ana Maria de Oliveira de Sá",
-      "id_vereador_site": 1043,
+      "nome": "Atila Rodrigo de Souza",
+      "id_vereador_site": 1042,
       "status": "presente",
       "status_texto": "Compareceu"
     },
@@ -64,9 +46,27 @@
       "id_vereador_site": 1044,
       "status": "presente",
       "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Silvestre de Oliveira Garcia",
+      "id_vereador_site": 1014,
+      "status": "presente",
+      "status_texto": "Compareceu"
+    },
+    {
+      "nome": "Douglas Rodrigues Percoski",
+      "id_vereador_site": 1017,
+      "status": "ausente",
+      "status_texto": "Não compareceu"
+    },
+    {
+      "nome": "Patricia Silvana Wallauer",
+      "id_vereador_site": 1045,
+      "status": "presente",
+      "status_texto": "Compareceu"
     }
   ],
   "presentes_resumo": "8/9",
   "legislatura": "2025-2028",
-  "coletado_em": "2026-12-28T09:27:11"
+  "coletado_em": "2026-12-29T05:06:40"
 }
